@@ -64,7 +64,7 @@ Decided by the project owner on 2026-12-08:
 
 ### Pages in the book
 
-Every page below is required. The order is the Producer's working draft; the Storyboarder and Layout & Publisher set the final order within the rules above.
+Every page below is required. This is the working order the Storyboarder, Layout & Publisher and Producer agreed on, with the dictionary right after the story while the words are fresh. The owner can still swap pages.
 
 | Pages | Content |
 |---|---|
@@ -74,13 +74,23 @@ Every page below is required. The order is the Producer's working draft; the Sto
 | 4–5 | Dedication · How to read this book together |
 | 6–25 | The story: 10 spreads |
 | 26–27 | Wordless spread: the town at night under the first star |
-| 28–31 | Two coloring and activity spreads (reserved, brief to come) |
-| 32–33 | Словничок · Little Dictionary |
+| 28–29 | Словничок · Little Dictionary |
+| 30–31 | Activity spread 1: *Знайди та розфарбуй: Свята Вечеря!* · Find & Color: Holy Supper! |
+| 32–33 | Activity spread 2: *Знайди та розфарбуй: Різдвяна коляда!* · Find & Color: Christmas Caroling! |
 | 34–35 | About Свят Вечір · Free language tools in both directions |
 | 36–37 | About the authors: one page each, with a headshot |
 | 38 | Closing pattern, matching the opening |
 
 38 pages in all, above the printer's 24-page minimum, with no blank or filler pages.
+
+### The two activity spreads
+
+The owner wrote both activity spreads: headers, intro, rhyming riddles, a picture checklist, notes for the illustrator, and bilingual cultural notes for parents.
+
+- [`1. rizdvyana-shukalka.md`](<1. rizdvyana-shukalka.md>): Свята Вечеря (Holy Supper), an indoor seek-and-find with 8 hidden objects
+- [`2. rizdvyana-shukalka.md`](<2. rizdvyana-shukalka.md>): Коляда (caroling), an outdoor village seek-and-find with 8 hidden objects
+
+These are the owner's own text, in both languages. The team does not edit them. Anything that looks off (a clue that differs between the languages, a line that doesn't rhyme, a cultural detail worth checking) is reported to the owner, who decides.
 
 ## The one rule: the story text never changes
 

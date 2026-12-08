@@ -4,46 +4,117 @@
     "Page text is cut from source/locked.md by script, never retyped. Breaks only at sentence or paragraph ends; no bold term is split.",
     "Art style is PENDING in settings.json; briefs are style-neutral.",
     "Every look detail in the bible is marked 'text' (stated or plainly implied by the story) or 'design choice' (the Storyboarder's suggestion, open to change).",
-    "11 pages carry text: 1 title + 10 story pages.",
     "Owner decisions 2026-12-08: page plan approved; whole family (three generations) at the last table; Ukrainian touches added but kept subtle (see each 'avoid'); plain case forms of bold words are intentional.",
-    "extra_pages lists front and back matter that carries no locked text. It sits outside 'pages' on purpose so the text checks and page numbers do not change; Layout places them."
+    "11 pages carry text: 1 title + 10 story pages. Page numbers in 'pages' (n) are text-page numbers; 'flatplan' gives the printed page numbers.",
+    "Owner decision 2026-12-08: the whole book is two-page spreads; each spread gets its own layout, with the text placed where it fits the picture rather than in a fixed spot. 38 printed pages, see 'flatplan'.",
+    "Spread rules (all story spreads): one picture runs across both facing pages, 17.25 x 8.75 in with bleed, about 2:1. Ukrainian is always set on the left page and English on the right page, so a reader always knows where to look; where on the page, and in what shape, changes from spread to spread and follows the picture. The text sits in a calm part of the picture (sky, wall, snow, tablecloth) that the picture is drawn to leave open; avoid boxes laid over busy art. Keep faces, hands and key objects at least 0.75 in from the fold (a glued paperback swallows the middle); keep text 0.75 in from the fold and 0.375 in from the trim. Each zone below is a design choice for the Illustrator and Layout to refine together; the story is told by the picture first.",
+    "extra_pages and flatplan carry no locked text. They sit outside 'pages' so the text checks do not change; Layout places them."
   ],
   "extra_pages": [
     {
-      "id": "author-bio",
-      "status": "placeholder (owner asked for it)",
-      "content": "About the author: bio text TBD by the owner; headshot photo TBD (square, at least 1200 x 1200 px).",
-      "carries_locked_text": false
+      "id": "pattern-pages",
+      "pages": [
+        1,
+        38
+      ],
+      "status": "owner approved",
+      "carries_locked_text": false,
+      "content": "Opening (page 1, right) and closing (page 38, left) pattern pages, like endpapers. Traditional Ukrainian embroidery (vyshyvka): geometric cross-stitch, red and black on white or linen, with holiday-friendly motifs such as the eight-pointed star and the tree of life. Design choice: reuse the same pattern family for the embroidered runner and shirts inside the story so the book feels of one piece. Avoid Russian folk styles (Khokhloma, Gzhel) and any Soviet ornament. A Ukrainian speaker or the Ukrainian author should approve the motif."
     },
     {
-      "id": "headshot",
-      "status": "placeholder (owner asked for it)",
-      "content": "Author headshot frame on the bio page.",
-      "carries_locked_text": false
-    },
-    {
-      "id": "language-tools",
-      "status": "suggested",
-      "content": "Free language tools for both directions (Ukrainian speakers learning English; English speakers learning Ukrainian), with one QR code to a page the owner controls so links can be updated without reprinting.",
-      "carries_locked_text": false
-    },
-    {
-      "id": "sviat-vechir-note",
-      "status": "suggested",
-      "content": "A short grown-up note on the customs in the pictures: first star, didukh, kolach and candle, kutia, carols. Text by the owner or author.",
-      "carries_locked_text": false
-    },
-    {
-      "id": "how-to-read",
-      "status": "suggested",
-      "content": "How to read this book together: Ukrainian first, English below, bold words are in the glossary.",
-      "carries_locked_text": false
+      "id": "copyright-credits",
+      "pages": [
+        2
+      ],
+      "status": "owner approved",
+      "carries_locked_text": false,
+      "content": "Copyright and credits. Two authors (owner, 2026-12-08): the Ukrainian language tutor who wrote the story, and the English-speaking American who worked with the Ukrainian author on the English translation. Names and exact credit wording from the owner."
     },
     {
       "id": "dedication",
-      "status": "suggested",
-      "content": "Dedication, text by the author.",
-      "carries_locked_text": false
+      "pages": [
+        4
+      ],
+      "status": "owner approved, text to come",
+      "carries_locked_text": false,
+      "content": "Dedication, text by the authors."
+    },
+    {
+      "id": "how-to-read",
+      "pages": [
+        5
+      ],
+      "status": "owner approved",
+      "carries_locked_text": false,
+      "content": "How to read this book together: Ukrainian on the left page, English on the right; bold words are in the Little Dictionary; a plain word in a different form is the same word in another case."
+    },
+    {
+      "id": "wordless-first-star",
+      "pages": [
+        26,
+        27
+      ],
+      "status": "owner approved",
+      "carries_locked_text": false,
+      "content": "Wordless spread after the last story spread: the view pulls out of the family's window to the whole town at night under the first star. The family's window glows (one of many); tiny carolers with their star walk down the street; the snow has stopped; the first star sits high in the left page sky, well clear of the fold. No text, no faces large enough to need detail. Design choice: it echoes the faint star in the memory window (spread 12-13) and the first star that by custom opens Sviat Vechir."
+    },
+    {
+      "id": "glossary",
+      "pages": [
+        28,
+        29
+      ],
+      "status": "owner approved",
+      "carries_locked_text": false,
+      "content": "Словничок · Little Dictionary, 23 words over two pages (from translation.json)."
+    },
+    {
+      "id": "activity-1",
+      "pages": [
+        30,
+        31
+      ],
+      "status": "reserved by the owner, brief to come",
+      "carries_locked_text": false,
+      "content": "Coloring and activity spread 1."
+    },
+    {
+      "id": "activity-2",
+      "pages": [
+        32,
+        33
+      ],
+      "status": "reserved by the owner, brief to come",
+      "carries_locked_text": false,
+      "content": "Coloring and activity spread 2."
+    },
+    {
+      "id": "sviat-vechir-note",
+      "pages": [
+        34
+      ],
+      "status": "owner approved, text to come",
+      "carries_locked_text": false,
+      "content": "About Sviat Vechir: a short grown-up note on the customs in the pictures (first star, didukh, kolach and candle, kutia, carols)."
+    },
+    {
+      "id": "language-tools",
+      "pages": [
+        35
+      ],
+      "status": "owner approved",
+      "carries_locked_text": false,
+      "content": "Free language tools in both directions, with one QR code to a page the owner controls so links can change without reprinting. Each link checked before print."
+    },
+    {
+      "id": "about-the-authors",
+      "pages": [
+        36,
+        37
+      ],
+      "status": "owner approved, bios and photos to come",
+      "carries_locked_text": false,
+      "content": "About the authors, one per page: the Ukrainian author (left page) and the American co-author (right page), each with a round headshot (square photo, at least 1200 x 1200 px) and a short bio. Design choice: each bio in both languages, or each in its own language; owner decides."
     }
   ],
   "characters": [
@@ -338,8 +409,26 @@
         "characters": [],
         "place": "town",
         "mood": "Hushed, expectant, blue evening light with warm golden lights in the distance; gentle snowfall.",
-        "composition": "Wide, calm view. Upper area holds the picture; leave a large quiet sky or snowfield where the bilingual title is set by layout. Stacked bilingual page: art fills the top 58 percent; the bottom 42 percent stays quiet (plain snow, floor, tablecloth or soft sky) for the Ukrainian text with the English below it. Keep faces and key objects above that line and inside the 0.125 in bleed safety margin.",
-        "avoid": "Do not draw the title or the 🎄 emoji as lettering. Do not introduce Olena's face yet (optional: a tiny figure from behind). No letters, words, numbers or signs drawn anywhere in the picture (text is set by layout). No Soviet or Russian holiday imagery: no Ded Moroz or Snegurochka, no red-star tree topper, no Kremlin or Moscow-style onion domes, no Soviet New Year symbols."
+        "composition": "Design choice, spread layout \"Single right page, small spot picture\": A small picture under the title, so the big spreads that follow feel even bigger. A small vignette (about a third of the page) under the title: one house in the snow with a single lit window and a little tree glowing inside. The rest of the page is quiet paper or soft sky for the Ukrainian title, with the English title under it. Ukrainian text: right page, upper third, centered, over plain paper or soft sky (title size). English text: right page, under the Ukrainian title, over plain paper (smaller title size).",
+        "avoid": "Do not draw the title or the 🎄 emoji as lettering. Do not introduce Olena's face yet (optional: a tiny figure from behind). No letters, words, numbers or signs drawn anywhere in the picture (text is set by layout). No Soviet or Russian holiday imagery: no Ded Moroz or Snegurochka, no red-star tree topper, no Kremlin or Moscow-style onion domes, no Soviet New Year symbols.",
+        "spread": {
+          "pages": [
+            3
+          ],
+          "layout": "Single right page, small spot picture",
+          "uk_text": {
+            "page": "right",
+            "zone": "upper third, centered",
+            "over": "plain paper or soft sky",
+            "treatment": "title size"
+          },
+          "en_text": {
+            "page": "right",
+            "zone": "under the Ukrainian title",
+            "over": "plain paper",
+            "treatment": "smaller title size"
+          }
+        }
       }
     },
     {
@@ -352,8 +441,28 @@
         "characters": [],
         "place": "town",
         "mood": "Still, magical, cold evening; blue dusk, snow sparkle, first lit windows.",
-        "composition": "Establishing street view of the town under fresh snow; snow-laden trees; one frosted window in the foreground or a corner with clear frost patterns. Snow-covered ground forms the quiet text area. Stacked bilingual page: art fills the top 58 percent; the bottom 42 percent stays quiet (plain snow, floor, tablecloth or soft sky) for the Ukrainian text with the English below it. Keep faces and key objects above that line and inside the 0.125 in bleed safety margin.",
-        "avoid": "No Christmas market yet (it appears on the next page). No main character needed. Not a village: this is a town (місто). No letters, words, numbers or signs drawn anywhere in the picture (text is set by layout). No Soviet or Russian holiday imagery: no Ded Moroz or Snegurochka, no red-star tree topper, no Kremlin or Moscow-style onion domes, no Soviet New Year symbols."
+        "composition": "Design choice, spread layout \"Panorama, high view\": Open wide: the whole town under fresh snow, the reader arrives from the sky. High, wide view over snowy pitched roofs, street lamps and snow-laden trees, the street curving from the left page into the right. Right page foreground: one large frosted window seen up close at the outer edge, frost ferns drawn across its glass, so the frost of the text has its own close-up. Left page upper half: a big calm evening sky with a few large snowflakes. Ukrainian text: left page, upper outer, over open evening sky above the roofs (no panel; dark text on pale sky or light text on deep blue, Layout checks contrast). English text: right page, lower middle, over smooth snowbank under the frosted window (no panel). Fold: The street and rooftops run across the fold; nothing important on it.",
+        "avoid": "No Christmas market yet (it appears on the next page). No main character needed. Not a village: this is a town (місто). No letters, words, numbers or signs drawn anywhere in the picture (text is set by layout). No Soviet or Russian holiday imagery: no Ded Moroz or Snegurochka, no red-star tree topper, no Kremlin or Moscow-style onion domes, no Soviet New Year symbols.",
+        "spread": {
+          "pages": [
+            6,
+            7
+          ],
+          "layout": "Panorama, high view",
+          "uk_text": {
+            "page": "left",
+            "zone": "upper outer",
+            "over": "open evening sky above the roofs",
+            "treatment": "no panel; dark text on pale sky or light text on deep blue, Layout checks contrast"
+          },
+          "en_text": {
+            "page": "right",
+            "zone": "lower middle",
+            "over": "smooth snowbank under the frosted window",
+            "treatment": "no panel"
+          },
+          "fold": "The street and rooftops run across the fold; nothing important on it."
+        }
       }
     },
     {
@@ -369,8 +478,28 @@
         ],
         "place": "market",
         "mood": "Bustling, joyful, warm lights against the snowy evening; steam rising from tea cups.",
-        "composition": "Street-level view of people walking toward the glowing market; garlands and lights strung over wooden stalls; a gingerbread stall and a steaming tea stall visible. Design choice: Olena is one figure in the crowd, seen from behind in her outdoor clothes, so readers meet her coat before her name. Stacked bilingual page: art fills the top 58 percent; the bottom 42 percent stays quiet (plain snow, floor, tablecloth or soft sky) for the Ukrainian text with the English below it. Keep faces and key objects above that line and inside the 0.125 in bleed safety margin.",
-        "avoid": "Olena is not yet named in the text, so she must not be the focus. No letters, words, numbers or signs drawn anywhere in the picture (text is set by layout). No Soviet or Russian holiday imagery: no Ded Moroz or Snegurochka, no red-star tree topper, no Kremlin or Moscow-style onion domes, no Soviet New Year symbols."
+        "composition": "Design choice, spread layout \"Moving crowd, left to right\": Everyone hurries the same way the page is read, toward the lights. Low street-level view. Left page: townspeople walking briskly to the right, scarves flying. Right page: the glowing market, wooden stalls with snowy roofs, garlands strung in swags across the top of both pages. Steam rises from a tea stall on the right page and drifts up in a soft warm cloud. Design choice: Olena is one small figure in the crowd, seen from behind in her green coat; the text has not named her yet. Ukrainian text: left page, top, under the dip of the garland swag, over dark evening sky framed by the lights (light text, no panel). English text: right page, upper inner-to-middle, over the soft cloud of steam from the tea stall (dark text on the pale steam). Fold: The garland swag may cross the fold; stalls and faces stay clear of it.",
+        "avoid": "Olena is not yet named in the text, so she must not be the focus. No letters, words, numbers or signs drawn anywhere in the picture (text is set by layout). No Soviet or Russian holiday imagery: no Ded Moroz or Snegurochka, no red-star tree topper, no Kremlin or Moscow-style onion domes, no Soviet New Year symbols.",
+        "spread": {
+          "pages": [
+            8,
+            9
+          ],
+          "layout": "Moving crowd, left to right",
+          "uk_text": {
+            "page": "left",
+            "zone": "top, under the dip of the garland swag",
+            "over": "dark evening sky framed by the lights",
+            "treatment": "light text, no panel"
+          },
+          "en_text": {
+            "page": "right",
+            "zone": "upper inner-to-middle",
+            "over": "the soft cloud of steam from the tea stall",
+            "treatment": "dark text on the pale steam"
+          },
+          "fold": "The garland swag may cross the fold; stalls and faces stay clear of it."
+        }
       }
     },
     {
@@ -386,8 +515,29 @@
         ],
         "place": "market",
         "mood": "Tender, wistful, a quiet pause inside the bustle; soft glow around her.",
-        "composition": "Medium shot, Olena in the center, stopped in her tracks with a soft, faraway smile. Design choice: something childlike catches her eye (a family with a small child at a stall, or a toy snowman), hinting at the memory on the next page. Stacked bilingual page: art fills the top 58 percent; the bottom 42 percent stays quiet (plain snow, floor, tablecloth or soft sky) for the Ukrainian text with the English below it. Keep faces and key objects above that line and inside the 0.125 in bleed safety margin.",
-        "avoid": "No tangerines or shopping yet. Do not show the memory scene itself here; the page turn opens it. No letters, words, numbers or signs drawn anywhere in the picture (text is set by layout). No Soviet or Russian holiday imagery: no Ded Moroz or Snegurochka, no red-star tree topper, no Kremlin or Moscow-style onion domes, no Soviet New Year symbols."
+        "composition": "Design choice, spread layout \"A pause: lots of air\": Time stops for Olena. The busy market shrinks to a soft band and the page goes quiet. Page turn into the memory. The market crowd becomes a soft, blurred band of color along the bottom of both pages. Right page: Olena, the only sharp figure, stands still in the snow and looks up; snow falls slowly. Design choice: near her, a small child at a stall holds a toy snowman, a hint of the memory on the next page. The upper two-thirds of both pages are open, snowy evening air. Ukrainian text: left page, middle, centered in the open air, over falling snow (set a little smaller with wide margins, to feel quiet). English text: right page, upper outer, above and away from Olena's head, over falling snow (no panel). Fold: Only the blurred crowd band crosses the fold. Page turn: the next spread opens the memory.",
+        "avoid": "No tangerines or shopping yet. Do not show the memory scene itself here; the page turn opens it. No letters, words, numbers or signs drawn anywhere in the picture (text is set by layout). No Soviet or Russian holiday imagery: no Ded Moroz or Snegurochka, no red-star tree topper, no Kremlin or Moscow-style onion domes, no Soviet New Year symbols.",
+        "spread": {
+          "pages": [
+            10,
+            11
+          ],
+          "layout": "A pause: lots of air",
+          "uk_text": {
+            "page": "left",
+            "zone": "middle, centered in the open air",
+            "over": "falling snow",
+            "treatment": "set a little smaller with wide margins, to feel quiet"
+          },
+          "en_text": {
+            "page": "right",
+            "zone": "upper outer, above and away from Olena's head",
+            "over": "falling snow",
+            "treatment": "no panel"
+          },
+          "fold": "Only the blurred crowd band crosses the fold.",
+          "page_turn": "Page turn: the next spread opens the memory."
+        }
       }
     },
     {
@@ -403,8 +553,28 @@
         ],
         "place": "childhood-home",
         "mood": "Warm, golden, dreamlike; the feel of a cherished memory.",
-        "composition": "Mark it clearly as a memory (for example a soft-edged vignette or a lighter palette than the present-day pages, kept within whatever art style is chosen). One picture: inside, little Olena and her parents hang ornaments on the tree; through the window the snowman they built stands in the yard; little Olena gazes out, waiting. Design choice (subtle Ukrainian touch, owner-approved): an embroidered rushnyk towel draped over one framed photo on the wall. Stacked bilingual page: art fills the top 58 percent; the bottom 42 percent stays quiet (plain snow, floor, tablecloth or soft sky) for the Ukrainian text with the English below it. Keep faces and key objects above that line and inside the 0.125 in bleed safety margin.",
-        "avoid": "Adult Olena does not appear inside the memory. Ukrainian touches stay quiet and true to a real modern family home, never a costume or a postcard: at most two or three per picture, small and partly in the background. No sharovary, no flower crowns (vinok) at the table, no folk-costume poses, no overloaded ornament. No letters, words, numbers or signs drawn anywhere in the picture (text is set by layout). No Soviet or Russian holiday imagery: no Ded Moroz or Snegurochka, no red-star tree topper, no Kremlin or Moscow-style onion domes, no Soviet New Year symbols."
+        "composition": "Design choice, spread layout \"Memory vignette with the text in the corners\": Like an old family photo: a soft oval picture fading into the paper, the text in the white corners. One large soft-edged oval vignette across both pages, fading into plain warm paper; lighter palette than the present-day spreads. Left side of the oval: little Olena and her young parents hanging ornaments on the tree; the rushnyk over a framed photo on the wall (subtle touch, owner-approved). Right side: a window; outside it the snowman they built stands in the yard, and little Olena kneels on a chair at the window, waiting. Design choice: one faint star in the dark sky through the window, the waiting for a miracle (it returns on the wordless first-star spread). Ukrainian text: left page, top-left corner, outside the oval, over plain warm paper (no panel). English text: right page, bottom-right corner, outside the oval, over plain warm paper (no panel; the diagonal from top-left to bottom-right reads like a photo album). Fold: The wall between the tree and the window sits on the fold.",
+        "avoid": "Adult Olena does not appear inside the memory. Ukrainian touches stay quiet and true to a real modern family home, never a costume or a postcard: at most two or three per picture, small and partly in the background. No sharovary, no flower crowns (vinok) at the table, no folk-costume poses, no overloaded ornament. No letters, words, numbers or signs drawn anywhere in the picture (text is set by layout). No Soviet or Russian holiday imagery: no Ded Moroz or Snegurochka, no red-star tree topper, no Kremlin or Moscow-style onion domes, no Soviet New Year symbols.",
+        "spread": {
+          "pages": [
+            12,
+            13
+          ],
+          "layout": "Memory vignette with the text in the corners",
+          "uk_text": {
+            "page": "left",
+            "zone": "top-left corner, outside the oval",
+            "over": "plain warm paper",
+            "treatment": "no panel"
+          },
+          "en_text": {
+            "page": "right",
+            "zone": "bottom-right corner, outside the oval",
+            "over": "plain warm paper",
+            "treatment": "no panel; the diagonal from top-left to bottom-right reads like a photo album"
+          },
+          "fold": "The wall between the tree and the window sits on the fold."
+        }
       }
     },
     {
@@ -420,8 +590,29 @@
         ],
         "place": "market",
         "mood": "Bright, cheerful, a small adventure; orange tangerines glowing in the lights.",
-        "composition": "Tangerine stall in the foreground; Olena holding her bag of tangerines, turning toward the half-open door of a small shop spilling warm light. The open door is the page-turn moment. Stacked bilingual page: art fills the top 58 percent; the bottom 42 percent stays quiet (plain snow, floor, tablecloth or soft sky) for the Ukrainian text with the English below it. Keep faces and key objects above that line and inside the 0.125 in bleed safety margin.",
-        "avoid": "Do not show the inside of the shop yet. No letters, words, numbers or signs drawn anywhere in the picture (text is set by layout). No Soviet or Russian holiday imagery: no Ded Moroz or Snegurochka, no red-star tree topper, no Kremlin or Moscow-style onion domes, no Soviet New Year symbols."
+        "composition": "Design choice, spread layout \"Stall to doorway, a diagonal pull\": Bright tangerines up close on the left, a warm open door at the far right pulling the page forward. Page turn into the shop. Left page, close up: a stall heaped with bright tangerines with leaves, Olena's mittened hands taking a paper bag of them. Right page: the snowy street continues to a small shop at the outer edge, its door half open and spilling warm light onto the snow; a small bell over the door. Ukrainian text: left page, lower outer, over the trampled snow in front of the stall (no panel). English text: right page, upper middle, over the dark sky above the shop roof (light text). Fold: Snowy street only on the fold. Page turn: the open door leads into the shop.",
+        "avoid": "Do not show the inside of the shop yet. No letters, words, numbers or signs drawn anywhere in the picture (text is set by layout). No Soviet or Russian holiday imagery: no Ded Moroz or Snegurochka, no red-star tree topper, no Kremlin or Moscow-style onion domes, no Soviet New Year symbols.",
+        "spread": {
+          "pages": [
+            14,
+            15
+          ],
+          "layout": "Stall to doorway, a diagonal pull",
+          "uk_text": {
+            "page": "left",
+            "zone": "lower outer",
+            "over": "the trampled snow in front of the stall",
+            "treatment": "no panel"
+          },
+          "en_text": {
+            "page": "right",
+            "zone": "upper middle",
+            "over": "the dark sky above the shop roof",
+            "treatment": "light text"
+          },
+          "fold": "Snowy street only on the fold.",
+          "page_turn": "Page turn: the open door leads into the shop."
+        }
       }
     },
     {
@@ -437,8 +628,28 @@
         ],
         "place": "shop",
         "mood": "Cozy, delighted, full of color; a small happy discovery.",
-        "composition": "Olena among shelves of wrapped gifts with bright paper and ribbons, looking around with a pleased, thoughtful smile. Design choice: she picks up one small wrapped gift (this links to the gift she later puts in her mama's stocking). The shopkeeper may be a small background figure. Stacked bilingual page: art fills the top 58 percent; the bottom 42 percent stays quiet (plain snow, floor, tablecloth or soft sky) for the Ukrainian text with the English below it. Keep faces and key objects above that line and inside the 0.125 in bleed safety margin.",
-        "avoid": "No speech or thought bubbles, no writing on gift tags. No letters, words, numbers or signs drawn anywhere in the picture (text is set by layout). No Soviet or Russian holiday imagery: no Ded Moroz or Snegurochka, no red-star tree topper, no Kremlin or Moscow-style onion domes, no Soviet New Year symbols."
+        "composition": "Design choice, spread layout \"Shelf frieze, text below the counter\": Gifts fill the top of the spread like a frieze; the words sit low, where the eye rests after looking at them. Inside the little shop: wooden shelves of gifts in bright paper and ribbons run across the top half of both pages. Right page: Olena (outer third) holds up one small wrapped gift with a thoughtful, pleased smile; the shopkeeper is a small figure behind the counter on the left page. The lower third of both pages is the plain wooden counter front and floor. Ukrainian text: left page, bottom, across the counter front, over plain wood (both paragraphs in one block; keep the blank line and the dash of the thought exactly as written). English text: right page, bottom, beside Olena's feet, under the counter line, over plain wood floor (same block shape as the Ukrainian). Fold: Shelves cross the fold; no gift that matters to the story sits on it.",
+        "avoid": "No speech or thought bubbles, no writing on gift tags. No letters, words, numbers or signs drawn anywhere in the picture (text is set by layout). No Soviet or Russian holiday imagery: no Ded Moroz or Snegurochka, no red-star tree topper, no Kremlin or Moscow-style onion domes, no Soviet New Year symbols.",
+        "spread": {
+          "pages": [
+            16,
+            17
+          ],
+          "layout": "Shelf frieze, text below the counter",
+          "uk_text": {
+            "page": "left",
+            "zone": "bottom, across the counter front",
+            "over": "plain wood",
+            "treatment": "both paragraphs in one block; keep the blank line and the dash of the thought exactly as written"
+          },
+          "en_text": {
+            "page": "right",
+            "zone": "bottom, beside Olena's feet, under the counter line",
+            "over": "plain wood floor",
+            "treatment": "same block shape as the Ukrainian"
+          },
+          "fold": "Shelves cross the fold; no gift that matters to the story sits on it."
+        }
       }
     },
     {
@@ -453,8 +664,28 @@
         ],
         "place": "home",
         "mood": "Welcoming, warm, glowing; the hush of coming in from the cold.",
-        "composition": "View from inside the room: the door with the wreath, Olena stepping in with snow on her shoulders and her bag of tangerines; the decorated, lit tree and the table with burning candles in view. Candles are already lit (text); nobody is shown lighting them. Design choice (owner asked about the custom): a man's winter coat and hat already on the hook by the door, a quiet hint that tato is home. On Sviat Vechir the head of the household (hospodar, usually the father) traditionally says the prayer and lights the Christmas candle, so the hint says who lit them without a word. Design choice (subtle Ukrainian touch, owner-approved): a didukh (decorated wheat sheaf) in the corner under the icon shelf and an embroidered runner on the table. Stacked bilingual page: art fills the top 58 percent; the bottom 42 percent stays quiet (plain snow, floor, tablecloth or soft sky) for the Ukrainian text with the English below it. Keep faces and key objects above that line and inside the 0.125 in bleed safety margin.",
-        "avoid": "Olena is not yet in her Christmas sweater (she puts it on next page). The table is not set with food yet. Text does not say who else is home: show no other person, only the coat on the hook. Ukrainian touches stay quiet and true to a real modern family home, never a costume or a postcard: at most two or three per picture, small and partly in the background. No sharovary, no flower crowns (vinok) at the table, no folk-costume poses, no overloaded ornament. No letters, words, numbers or signs drawn anywhere in the picture (text is set by layout). No Soviet or Russian holiday imagery: no Ded Moroz or Snegurochka, no red-star tree topper, no Kremlin or Moscow-style onion domes, no Soviet New Year symbols."
+        "composition": "Design choice, spread layout \"Doorway into the glow\": We stand inside the room as Olena comes in from the cold: cool blue at the door, warm gold in the room. Left page: the door with the Christmas wreath, Olena stepping in with snow on her shoulders and her bag of tangerines; on the hook beside the door a man's coat and hat, the quiet hint that tato is home and lit the candles. Right page: the warm room, the lit and decorated tree, the table with burning candles and the embroidered runner, the didukh in the corner (subtle touches, owner-approved); a dark window behind the table. Ukrainian text: left page, upper middle, over plain wall above the coat hooks (no panel). English text: right page, upper inner, over the dark night window above the table (light text reversed out of the window; Layout checks contrast). Fold: A plain stretch of wall sits on the fold; the candles stay on the right page.",
+        "avoid": "Olena is not yet in her Christmas sweater (she puts it on next page). The table is not set with food yet. Text does not say who else is home: show no other person, only the coat on the hook. Ukrainian touches stay quiet and true to a real modern family home, never a costume or a postcard: at most two or three per picture, small and partly in the background. No sharovary, no flower crowns (vinok) at the table, no folk-costume poses, no overloaded ornament. No letters, words, numbers or signs drawn anywhere in the picture (text is set by layout). No Soviet or Russian holiday imagery: no Ded Moroz or Snegurochka, no red-star tree topper, no Kremlin or Moscow-style onion domes, no Soviet New Year symbols.",
+        "spread": {
+          "pages": [
+            18,
+            19
+          ],
+          "layout": "Doorway into the glow",
+          "uk_text": {
+            "page": "left",
+            "zone": "upper middle",
+            "over": "plain wall above the coat hooks",
+            "treatment": "no panel"
+          },
+          "en_text": {
+            "page": "right",
+            "zone": "upper inner",
+            "over": "the dark night window above the table",
+            "treatment": "light text reversed out of the window; Layout checks contrast"
+          },
+          "fold": "A plain stretch of wall sits on the fold; the candles stay on the right page."
+        }
       }
     },
     {
@@ -469,8 +700,28 @@
         ],
         "place": "home",
         "mood": "Busy, happy, homey; candlelight and tree lights.",
-        "composition": "Olena in her Christmas sweater placing a plate of baking on the table; tangerines and gingerbread already on it; tree glowing behind. Design choice (subtle Ukrainian touch, owner-approved): among the homemade baking, a round braided kolach loaf in the middle of the table, its candle not lit yet. Keep the tabletop above the 58 percent line; the front edge of the tablecloth can run into the quiet text area. Stacked bilingual page: art fills the top 58 percent; the bottom 42 percent stays quiet (plain snow, floor, tablecloth or soft sky) for the Ukrainian text with the English below it. Keep faces and key objects above that line and inside the 0.125 in bleed safety margin.",
-        "avoid": "No guests yet. Food on the table follows the text (tangerines, gingerbread, homemade Christmas baking); any extra dishes are a design choice and must stay secondary. Ukrainian touches stay quiet and true to a real modern family home, never a costume or a postcard: at most two or three per picture, small and partly in the background. No sharovary, no flower crowns (vinok) at the table, no folk-costume poses, no overloaded ornament. No letters, words, numbers or signs drawn anywhere in the picture (text is set by layout). No Soviet or Russian holiday imagery: no Ded Moroz or Snegurochka, no red-star tree topper, no Kremlin or Moscow-style onion domes, no Soviet New Year symbols."
+        "composition": "Design choice, spread layout \"Bird's-eye table\": A view from straight above: the festive table as a pattern of plates, with the words resting on the tablecloth. Seen from above, the long festive table runs across both pages on a white tablecloth with the embroidered runner. Olena in her red sweater reaches in from the left edge, setting down a plate of baking (we see her head, braid and sweater sleeves). Tangerines, gingerbread and homemade baking in clusters; the braided kolach with its candle not yet lit on the right page (subtle touch, owner-approved). The two ends of the tablecloth stay empty. Ukrainian text: left page, middle, on the empty left end of the tablecloth, over white tablecloth (no panel). English text: right page, middle, on the empty right end of the tablecloth, over white tablecloth (no panel). Fold: Only tablecloth and the runner cross the fold; the kolach is on the right page.",
+        "avoid": "No guests yet. Food on the table follows the text (tangerines, gingerbread, homemade Christmas baking); any extra dishes are a design choice and must stay secondary. Ukrainian touches stay quiet and true to a real modern family home, never a costume or a postcard: at most two or three per picture, small and partly in the background. No sharovary, no flower crowns (vinok) at the table, no folk-costume poses, no overloaded ornament. No letters, words, numbers or signs drawn anywhere in the picture (text is set by layout). No Soviet or Russian holiday imagery: no Ded Moroz or Snegurochka, no red-star tree topper, no Kremlin or Moscow-style onion domes, no Soviet New Year symbols.",
+        "spread": {
+          "pages": [
+            20,
+            21
+          ],
+          "layout": "Bird's-eye table",
+          "uk_text": {
+            "page": "left",
+            "zone": "middle, on the empty left end of the tablecloth",
+            "over": "white tablecloth",
+            "treatment": "no panel"
+          },
+          "en_text": {
+            "page": "right",
+            "zone": "middle, on the empty right end of the tablecloth",
+            "over": "white tablecloth",
+            "treatment": "no panel"
+          },
+          "fold": "Only tablecloth and the runner cross the fold; the kolach is on the right page."
+        }
       }
     },
     {
@@ -485,8 +736,28 @@
         ],
         "place": "home",
         "mood": "Secret, loving, gentle; firelight.",
-        "composition": "Close shot: Olena's hands (and her sweater sleeve) placing the small wrapped gift into the stocking by the fireplace; her face in profile with a small smile. Stacked bilingual page: art fills the top 58 percent; the bottom 42 percent stays quiet (plain snow, floor, tablecloth or soft sky) for the Ukrainian text with the English below it. Keep faces and key objects above that line and inside the 0.125 in bleed safety margin.",
-        "avoid": "Mama is not in this picture (the gift is a surprise). No name or writing on the stocking. No letters, words, numbers or signs drawn anywhere in the picture (text is set by layout). No Soviet or Russian holiday imagery: no Ded Moroz or Snegurochka, no red-star tree topper, no Kremlin or Moscow-style onion domes, no Soviet New Year symbols."
+        "composition": "Design choice, spread layout \"Close-up and quiet\": The smallest moment in the book, drawn the closest: a hush before the big last spread. Left page: mostly a warm, plain wall lit by the fire, with the edge of the mantel. Right page: close up, the stocking hanging from the mantel and Olena's hands in her red sleeves slipping the small wrapped gift into it; her face in profile at the outer edge, a small smile. Ukrainian text: left page, center, over plain fire-lit wall (slightly larger type, lots of space around it). English text: right page, lower inner, over the plain hearth below the stocking (no panel). Fold: Plain wall on the fold.",
+        "avoid": "Mama is not in this picture (the gift is a surprise). No name or writing on the stocking. No letters, words, numbers or signs drawn anywhere in the picture (text is set by layout). No Soviet or Russian holiday imagery: no Ded Moroz or Snegurochka, no red-star tree topper, no Kremlin or Moscow-style onion domes, no Soviet New Year symbols.",
+        "spread": {
+          "pages": [
+            22,
+            23
+          ],
+          "layout": "Close-up and quiet",
+          "uk_text": {
+            "page": "left",
+            "zone": "center",
+            "over": "plain fire-lit wall",
+            "treatment": "slightly larger type, lots of space around it"
+          },
+          "en_text": {
+            "page": "right",
+            "zone": "lower inner",
+            "over": "the plain hearth below the stocking",
+            "treatment": "no panel"
+          },
+          "fold": "Plain wall on the fold."
+        }
       }
     },
     {
@@ -504,9 +775,220 @@
         ],
         "place": "home",
         "mood": "Together, peaceful, glowing; the quiet miracle of the evening.",
-        "composition": "The whole family around the festive table, three generations (owner's decision): Olena, mama, tato at the head of the table, and the rest of the family (see the 'family' entry). The kolach in the middle now has its candle lit; candles and tree lit; a large window behind them with snow falling. Design choice (subtle Ukrainian touches, owner-approved): some of the family wear embroidered shirts as their best clothes, the embroidered runner and the didukh from page 8 are still there, a bowl of kutia sits among the dishes, and tiny distant carolers with a carolers' star on a pole walk far down the street to show the carols. Olena's red sweater keeps her easy to find. Stacked bilingual page: art fills the top 58 percent; the bottom 42 percent stays quiet (plain snow, floor, tablecloth or soft sky) for the Ukrainian text with the English below it. Keep faces and key objects above that line and inside the 0.125 in bleed safety margin.",
-        "avoid": "Carolers stay small and far away (the text says far away). Not everyone in embroidery: mix it with ordinary festive clothes. Do not crowd the table edge into the text area. Ukrainian touches stay quiet and true to a real modern family home, never a costume or a postcard: at most two or three per picture, small and partly in the background. No sharovary, no flower crowns (vinok) at the table, no folk-costume poses, no overloaded ornament. No letters, words, numbers or signs drawn anywhere in the picture (text is set by layout). No Soviet or Russian holiday imagery: no Ded Moroz or Snegurochka, no red-star tree topper, no Kremlin or Moscow-style onion domes, no Soviet New Year symbols."
+        "composition": "Design choice, spread layout \"Window across the top, the long table below\": The biggest picture: the whole family at one table, the snowy night and the far carols in the window above them. The long table runs across both pages: tato at the head on the left page, Olena in her red sweater on the right, mama and the rest of the family between. The kolach candle is lit (right page); kutia among the dishes; some embroidered shirts mixed with ordinary best clothes; didukh in the corner (subtle touches, owner-approved). Across the top of both pages a wide window with falling snow; far down the street, tiny carolers with a carolers' star (right page). Design choice: the window's middle frame sits exactly on the fold, so the fold becomes part of the room. Ukrainian text: left page, top, in the left pane of the window, over snowy night sky (light text). English text: right page, top, in the right pane of the window, over snowy night sky, away from the carolers (light text). Fold: The window's middle frame is on the fold; the table there holds only the cloth between two place settings.",
+        "avoid": "Carolers stay small and far away (the text says far away). Not everyone in embroidery: mix it with ordinary festive clothes. Do not crowd the table edge into the text zones. Ukrainian touches stay quiet and true to a real modern family home, never a costume or a postcard: at most two or three per picture, small and partly in the background. No sharovary, no flower crowns (vinok) at the table, no folk-costume poses, no overloaded ornament. No letters, words, numbers or signs drawn anywhere in the picture (text is set by layout). No Soviet or Russian holiday imagery: no Ded Moroz or Snegurochka, no red-star tree topper, no Kremlin or Moscow-style onion domes, no Soviet New Year symbols.",
+        "spread": {
+          "pages": [
+            24,
+            25
+          ],
+          "layout": "Window across the top, the long table below",
+          "uk_text": {
+            "page": "left",
+            "zone": "top, in the left pane of the window",
+            "over": "snowy night sky",
+            "treatment": "light text"
+          },
+          "en_text": {
+            "page": "right",
+            "zone": "top, in the right pane of the window",
+            "over": "snowy night sky, away from the carolers",
+            "treatment": "light text"
+          },
+          "fold": "The window's middle frame is on the fold; the table there holds only the cloth between two place settings."
+        }
       }
+    }
+  ],
+  "flatplan": [
+    {
+      "pages": [
+        1
+      ],
+      "content": "Opening pattern page",
+      "kind": "pattern",
+      "note": "Traditional Ukrainian embroidery pattern (see extra_pages: pattern-pages)."
+    },
+    {
+      "pages": [
+        2
+      ],
+      "content": "Copyright and credits",
+      "kind": "front",
+      "note": "Credits for two authors, illustration and translation; placeholders until the owner fills them."
+    },
+    {
+      "pages": [
+        3
+      ],
+      "content": "Title page",
+      "kind": "title",
+      "note": "Story page 1 (locked title) with the English title under it."
+    },
+    {
+      "pages": [
+        4
+      ],
+      "content": "Dedication",
+      "kind": "front",
+      "note": "Placeholder, text by the authors."
+    },
+    {
+      "pages": [
+        5
+      ],
+      "content": "How to read this book together",
+      "kind": "front",
+      "note": "Ukrainian on the left page, English on the right; bold words are in the Little Dictionary."
+    },
+    {
+      "pages": [
+        6,
+        7
+      ],
+      "content": "Snowy town (story page 2)",
+      "kind": "story"
+    },
+    {
+      "pages": [
+        8,
+        9
+      ],
+      "content": "Christmas market (story page 3)",
+      "kind": "story"
+    },
+    {
+      "pages": [
+        10,
+        11
+      ],
+      "content": "Olena pauses (story page 4), page turn",
+      "kind": "story"
+    },
+    {
+      "pages": [
+        12,
+        13
+      ],
+      "content": "Childhood memory (story page 5)",
+      "kind": "story"
+    },
+    {
+      "pages": [
+        14,
+        15
+      ],
+      "content": "Tangerines, shop door (story page 6), page turn",
+      "kind": "story"
+    },
+    {
+      "pages": [
+        16,
+        17
+      ],
+      "content": "Gift shop (story page 7)",
+      "kind": "story"
+    },
+    {
+      "pages": [
+        18,
+        19
+      ],
+      "content": "Coming home (story page 8)",
+      "kind": "story"
+    },
+    {
+      "pages": [
+        20,
+        21
+      ],
+      "content": "Festive table (story page 9)",
+      "kind": "story"
+    },
+    {
+      "pages": [
+        22,
+        23
+      ],
+      "content": "Stocking (story page 10)",
+      "kind": "story"
+    },
+    {
+      "pages": [
+        24,
+        25
+      ],
+      "content": "Whole family, carols (story page 11)",
+      "kind": "story"
+    },
+    {
+      "pages": [
+        26,
+        27
+      ],
+      "content": "Wordless: the town at night under the first star",
+      "kind": "wordless",
+      "note": "See extra_pages: wordless-first-star."
+    },
+    {
+      "pages": [
+        28,
+        29
+      ],
+      "content": "Словничок · Little Dictionary",
+      "kind": "back",
+      "note": "23 words over two pages."
+    },
+    {
+      "pages": [
+        30,
+        31
+      ],
+      "content": "Activity spread 1 (reserved)",
+      "kind": "activity",
+      "note": "Coloring and activity, brief to come from the owner."
+    },
+    {
+      "pages": [
+        32,
+        33
+      ],
+      "content": "Activity spread 2 (reserved)",
+      "kind": "activity",
+      "note": "Coloring and activity, brief to come from the owner."
+    },
+    {
+      "pages": [
+        34
+      ],
+      "content": "About Sviat Vechir",
+      "kind": "back",
+      "note": "Grown-up note on the customs in the pictures."
+    },
+    {
+      "pages": [
+        35
+      ],
+      "content": "Free language tools, both directions",
+      "kind": "back",
+      "note": "One QR code to a page the owner controls."
+    },
+    {
+      "pages": [
+        36,
+        37
+      ],
+      "content": "About the authors",
+      "kind": "back",
+      "note": "Two authors, two headshots: Ukrainian author on the left page, American co-author on the right."
+    },
+    {
+      "pages": [
+        38
+      ],
+      "content": "Closing pattern page",
+      "kind": "pattern",
+      "note": "Same embroidery family as page 1, mirrored or a variant."
     }
   ]
 }

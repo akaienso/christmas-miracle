@@ -27,9 +27,9 @@ The story also teaches holiday vocabulary: 23 words and phrases are set in **bol
 | Stage | State |
 |---|---|
 | 1. Story locked, settings written | ✅ Done (2026-12-08) |
-| 2. Page plan and picture briefs | ⏳ Written and checked, waiting for approval |
-| 3. English translation | Waiting for stage 2 approval |
-| 4. Character sheet, then page art | Waiting for stage 2 approval |
+| 2. Page plan and picture briefs | ✅ Approved (2026-12-08). Visual storyboard in Paper |
+| 3. English translation | Ready to start |
+| 4. Character sheet, then page art | Waiting for the art style |
 | 5. Proof PDF | Not started |
 | 6. Final print files | Not started |
 
@@ -53,6 +53,8 @@ All of these live in [`settings.json`](settings.json), which every later step re
 ## The one rule: the story text never changes
 
 The Ukrainian text is the author's, and it is printed exactly as written. Not a word, letter, apostrophe (’), dash (—), emoji or bold mark changes, at any stage, for any reason. The bold words are the vocabulary words and stay bold.
+
+A bold word is written exactly as it appears in the vocabulary list. When the same word shows up in another grammatical case (for example *різдвяні вогники* on page 3 next to **різдвяними вогниками** on page 8), it is left plain on purpose. That is the author's choice, not a missing mark.
 
 How that is enforced:
 

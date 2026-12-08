@@ -1,0 +1,151 @@
+# 🎄 Різдвяне диво · Christmas Miracle
+
+A bilingual Ukrainian–English picture book for children aged 4 to 7, made to be read aloud by a grown-up.
+
+One winter evening, snow covers the town. Olena wanders through the Christmas market, and the lights, the smell of gingerbread and the bright little gifts take her back to her own childhood. She finds a present for her mother, comes home to a decorated tree, sets a festive table, and everyone sits down together while carols drift in from far away.
+
+The story also teaches holiday vocabulary: 23 words and phrases are set in **bold** on every page and collected in a picture dictionary at the end of the book, *Словничок · Little Dictionary*.
+
+---
+
+## Contents
+
+- [Status](#status)
+- [The book at a glance](#the-book-at-a-glance)
+- [The one rule: the story text never changes](#the-one-rule-the-story-text-never-changes)
+- [How the book is made](#how-the-book-is-made)
+- [What is in this repository](#what-is-in-this-repository)
+- [Checking the text yourself](#checking-the-text-yourself)
+- [Contributing](#contributing)
+- [Credits](#credits)
+- [License](#license)
+
+---
+
+## Status
+
+| Stage | State |
+|---|---|
+| 1. Story locked, settings written | ✅ Done (2026-12-08) |
+| 2. Page plan and picture briefs | ⏳ In progress |
+| 3. English translation | Waiting for stage 2 approval |
+| 4. Character sheet, then page art | Waiting for stage 2 approval |
+| 5. Proof PDF | Not started |
+| 6. Final print files | Not started |
+
+The work log in [`log.md`](log.md) records every hand-off with its text-check result.
+
+## The book at a glance
+
+| Setting | Value |
+|---|---|
+| Title | 🎄 Різдвяне диво (Christmas Miracle) |
+| Edition | Bilingual: Ukrainian above English on each page |
+| Page size | 8.5 × 8.5 in square, with 0.125 in bleed on every edge for print |
+| Readers | Ages 4 to 7, read aloud by a grown-up |
+| Font | [Andika](https://software.sil.org/andika/) (SIL), designed for beginning readers, with full Cyrillic |
+| Back matter | Picture dictionary: *Словничок · Little Dictionary* |
+| Art style | To be decided |
+| Story length | A title and 9 paragraphs, 189 words in all (title included) |
+
+All of these live in [`settings.json`](settings.json), which every later step reads.
+
+## The one rule: the story text never changes
+
+The Ukrainian text is the author's, and it is printed exactly as written. Not a word, letter, apostrophe (’), dash (—), emoji or bold mark changes, at any stage, for any reason. The bold words are the vocabulary words and stay bold.
+
+How that is enforced:
+
+1. The author's file, [`rizdviane-dyvo.md`](rizdviane-dyvo.md), is never edited. A byte-for-byte copy sits in [`source/original.md`](source/original.md).
+2. The text is **locked** into [`source/locked.md`](source/locked.md), with its SHA-256 fingerprint in [`source/locked.json`](source/locked.json). Nobody edits either file.
+3. Every later file that carries the story (the page plan, the HTML layout, every PDF) is compared against the locked text, character by character, before anyone is asked to approve it. A failed check stops the work.
+4. Line and page breaks are free: the story can be split across pages in any way. Everything else must match exactly.
+
+One note on formatting: the first line of the author's file is a Markdown heading (`# 🎄 Різдвяне диво`). The `# ` is Markdown's way of saying "this is the title", not part of the text, so the locked copy keeps the title without it. Nothing else differs.
+
+**Spotted what looks like a typo in the Ukrainian?** Please don't fix it. Open an issue describing where it is and what you think it should be. Only the author can change the story.
+
+## How the book is made
+
+Each stage has one owner, and the book only moves forward after the project owner approves it at the marked gates.
+
+```mermaid
+flowchart TD
+    A[1. Lock the story<br/>write settings] --> B[2. Page plan<br/>picture brief per page<br/>character list]
+    B --> G1{Owner approves<br/>the page plan}
+    G1 --> C[3. English translation<br/>stays a draft]
+    G1 --> D[4a. Art cost estimate]
+    D --> G2{Owner approves<br/>the estimate}
+    G2 --> E[4b. Main character sheet]
+    E --> G3{Owner approves<br/>the character}
+    G3 --> F[4c. Page art and cover]
+    C --> R{Fluent reader<br/>approves the English}
+    R --> L[5. Layout: proof PDF<br/>every text check passes]
+    F --> L
+    L --> G4{Owner approves<br/>the proof}
+    G4 --> P[6. Final print files]
+```
+
+1. **Lock.** The story is copied and locked, and the book settings are written.
+2. **Page plan.** The story is split into read-aloud pages, a few sentences each, at natural pauses for a young listener. Each page gets a picture brief: the moment to show, who is in it, the place, the mood and the composition. A character and place list keeps Olena, her family, the market and the house looking the same on every page. **Gate:** the owner approves the plan before any art is made, because art costs money.
+3. **Translation.** A faithful, read-aloud American English version is written page by page, with the matching vocabulary words in bold and a glossary for the Little Dictionary. It stays marked **draft** until a fluent Ukrainian–English reader named by the owner approves it. A bilingual book does not go to print with a draft translation.
+4. **Art.** First a cost estimate, then the main character sheet, approved before any page art, so Olena looks the same throughout. Then the page art and the cover.
+5. **Layout.** Pages are set in Andika at 8.5 × 8.5 in with bleed: a screen PDF for reading and a print PDF for the printer. Every text check must pass before the proof is shown. **Gate:** the owner approves the proof.
+6. **Print files.** Only after proof approval are files called final. Nothing is uploaded to a printer or store, published or sent to anyone without the owner's explicit go.
+
+## What is in this repository
+
+| Path | What it is | Changed by |
+|---|---|---|
+| `rizdviane-dyvo.md` | The author's story, as delivered | Nobody |
+| `source/original.md` | Byte-for-byte copy of the story | Nobody (made once by the lock step) |
+| `source/locked.md` | The locked text: paragraphs, title and bold vocabulary marks | Nobody (made once by the lock step) |
+| `source/locked.json` | Fingerprint and counts for the locked text | Nobody (made once by the lock step) |
+| `settings.json` | Title, edition, page size, age, font, art style, credits | Production lead |
+| `storyboard.json` | Page breaks, page text, picture briefs, characters and places | Storyboard |
+| `translation.json` | English per page, English title, glossary, review status | Translation |
+| `art/`, `art.json` | Character sheets, page art, cover, and how each was made | Illustration |
+| `build/` | Layout HTML, PDFs, page map, proof notes | Layout |
+| `log.md` | One dated line per hand-off, with its check result. Append only | Everyone |
+
+Each file has one owner. If something in a file looks wrong, tell its owner (or open an issue) rather than editing it.
+
+## Checking the text yourself
+
+You can confirm the locked text has not changed since it was locked:
+
+```bash
+shasum -a 256 source/locked.md
+# expected: 4fcb0672f39f6d62ed0b0d65df916624989ceccb0d077cda6abe4a8417f86942
+```
+
+And that the original copy matches the author's file:
+
+```bash
+cmp rizdviane-dyvo.md source/original.md && echo identical
+```
+
+During production the page plan, the layout HTML and every PDF are compared to `source/locked.md` with whitespace treated as a single space; the result line of each check is recorded in `log.md`.
+
+## Contributing
+
+Help is welcome, especially from people who read both Ukrainian and English.
+
+- **Typos or questions about the Ukrainian:** open an issue. Never edit the story text.
+- **Translation feedback:** comment on `translation.json` in an issue: page number, the current English, your suggestion and why. Read-aloud rhythm matters as much as accuracy: these sentences are spoken to four-year-olds.
+- **Art feedback:** name the page number and what you see (a character looks different, a detail contradicts the story, something isn't right for the age group).
+- **Cultural details:** Ukrainian Christmas customs, foods, carols and decorations should be shown accurately. If something in a picture brief or an illustration looks off, please say so.
+- **Pull requests:** keep them to one file and its owner's area, and say in the description what you checked. Pull requests that touch `rizdviane-dyvo.md` or anything in `source/` will be closed.
+
+## Credits
+
+- **Story:** [author name]
+- **Illustrations:** [to be added]
+- **Translation:** [to be added]
+- **Font:** Andika, by SIL International, under the SIL Open Font License 1.1
+
+## License
+
+**All rights reserved** for now. A license for the story, the translation and the art has not been chosen yet. Until one is added here, please do not copy, reprint or redistribute the text or images. You are welcome to read the files, open issues and suggest changes.
+
+The Andika font is © SIL International and is used under the [SIL Open Font License 1.1](https://openfontlicense.org/).

@@ -28,7 +28,7 @@ The story also teaches holiday vocabulary: 23 words and phrases are set in **bol
 |---|---|
 | 1. Story locked, settings written | ✅ Done (2026-12-08) |
 | 2. Page plan and picture briefs | ✅ Approved (2026-12-08). Visual storyboard in Paper |
-| 3. English translation | Ready to start |
+| 3. English translation | ⏳ Draft written and checked, waiting for a fluent reviewer |
 | 4. Character sheet, then page art | Waiting for the art style |
 | 5. Proof PDF | Not started |
 | 6. Final print files | Not started |

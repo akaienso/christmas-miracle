@@ -1,0 +1,179 @@
+{
+  "title_en": "A Christmas Miracle",
+  "pages": [
+    {
+      "n": 1,
+      "en": "🎄 A Christmas Miracle"
+    },
+    {
+      "n": 2,
+      "en": "One winter evening, the town was covered in white **snow**. Little **snowflakes** sparkled on the trees, and a light **frost** drew patterns on the windows."
+    },
+    {
+      "n": 3,
+      "en": "A special **holiday spirit** filled the air. People hurried to the **Christmas market**, where **garlands** and Christmas lights glowed everywhere. It smelled of hot tea, cinnamon, and **gingerbread cookies**."
+    },
+    {
+      "n": 4,
+      "en": "Olena walked through the market, and suddenly she felt that she was back in her **childhood**."
+    },
+    {
+      "n": 5,
+      "en": "She remembered how, when she was a child, she and her parents decorated the Christmas tree, built a **snowman**, and waited for a Christmas miracle."
+    },
+    {
+      "n": 6,
+      "en": "She bought a few juicy **tangerines**, and then she went into a little shop."
+    },
+    {
+      "n": 7,
+      "en": "The shop sold beautiful **presents**, wrapped in bright paper and tied with **ribbons**.\n\n“This is probably the best place for a Christmas present,” Olena thought."
+    },
+    {
+      "n": 8,
+      "en": "In the evening, she came back home. A **Christmas tree** was already standing in the room, decorated with shiny **ornaments** and colorful **Christmas lights**. A beautiful **Christmas wreath** hung on the door, and **candles** burned on the table."
+    },
+    {
+      "n": 9,
+      "en": "Olena put on her favorite **Christmas sweater** and got the **holiday table** ready. On it were tangerines, gingerbread cookies, and homemade **Christmas pastries**."
+    },
+    {
+      "n": 10,
+      "en": "By the fireplace hung a Christmas **stocking**, and she put a little present for her mama inside it."
+    },
+    {
+      "n": 11,
+      "en": "Everyone sat down at the table in their best **holiday clothes**. Outside the window, snow was falling, and somewhere far away, you could hear **carols**."
+    }
+  ],
+  "glossary": [
+    {
+      "uk": "снігом",
+      "en": "snow",
+      "uk_base": "сніг"
+    },
+    {
+      "uk": "сніжинки",
+      "en": "snowflakes",
+      "uk_base": "сніжинка"
+    },
+    {
+      "uk": "мороз",
+      "en": "frost"
+    },
+    {
+      "uk": "святковий настрій",
+      "en": "holiday spirit"
+    },
+    {
+      "uk": "різдвяний ярмарок",
+      "en": "Christmas market"
+    },
+    {
+      "uk": "гірлянди",
+      "en": "garlands (strings of lights)",
+      "uk_base": "гірлянда"
+    },
+    {
+      "uk": "імбирним печивом",
+      "en": "gingerbread cookies",
+      "uk_base": "імбирне печиво"
+    },
+    {
+      "uk": "дитинство",
+      "en": "childhood"
+    },
+    {
+      "uk": "сніговика",
+      "en": "snowman",
+      "uk_base": "сніговик"
+    },
+    {
+      "uk": "мандаринів",
+      "en": "tangerines",
+      "uk_base": "мандарин"
+    },
+    {
+      "uk": "подарунки",
+      "en": "presents",
+      "uk_base": "подарунок"
+    },
+    {
+      "uk": "стрічками",
+      "en": "ribbons",
+      "uk_base": "стрічка"
+    },
+    {
+      "uk": "ялинка",
+      "en": "Christmas tree"
+    },
+    {
+      "uk": "ялинковими прикрасами",
+      "en": "ornaments (for the Christmas tree)",
+      "uk_base": "ялинкові прикраси"
+    },
+    {
+      "uk": "різдвяними вогниками",
+      "en": "Christmas lights",
+      "uk_base": "різдвяні вогники"
+    },
+    {
+      "uk": "різдвяний вінок",
+      "en": "Christmas wreath"
+    },
+    {
+      "uk": "свічки",
+      "en": "candles",
+      "uk_base": "свічка"
+    },
+    {
+      "uk": "різдвяний светр",
+      "en": "Christmas sweater"
+    },
+    {
+      "uk": "святковий стіл",
+      "en": "holiday table"
+    },
+    {
+      "uk": "різдвяна випічка",
+      "en": "Christmas pastries"
+    },
+    {
+      "uk": "панчоха",
+      "en": "stocking"
+    },
+    {
+      "uk": "святкових вбраннях",
+      "en": "holiday clothes",
+      "uk_base": "святкове вбрання"
+    },
+    {
+      "uk": "колядки",
+      "en": "carols (koliadky)",
+      "uk_base": "колядка"
+    }
+  ],
+  "notes": [
+    "DRAFT. Needs a fluent Ukrainian-English reader before print; the owner will name one later.",
+    "Title: 'A Christmas Miracle' (natural English needs the article; Ukrainian has none). settings.json title_en currently says 'Christmas Miracle'. Owner to choose; the Producer owns settings.json.",
+    "Glossary 'uk' is exactly the bold form in the story (owner: bold = the vocabulary-list form). 'uk_base' gives the dictionary form for 13 inflected terms; Layout prints it only if the owner wants it.",
+    "Page 3: 'гірлянди' in a Ukrainian Christmas setting usually means strings of lights, while American 'garlands' suggests greenery or tinsel. Kept 'garlands' in the story, glossed 'strings of lights' in the dictionary. Alternative: 'string lights'.",
+    "Page 3 plain 'різдвяні вогники' -> plain 'Christmas lights'; page 8 bold 'різдвяними вогниками' -> bold 'Christmas lights'. Mirrors the owner's case-form rule.",
+    "Page 5 plain 'ялинку' -> plain 'Christmas tree'; page 8 bold 'ялинка' -> bold 'Christmas tree'. Same rule. Page 9 plain 'мандарини', 'імбирне печиво' and page 10 'подарунок' stay plain in English too.",
+    "Page 8: 'ялинковими прикрасами' -> 'ornaments' in the story (the tree is already named in the sentence), 'ornaments (for the Christmas tree)' in the dictionary.",
+    "Page 9: 'різдвяна випічка' -> 'Christmas pastries'. Alternatives: 'Christmas baking', 'Christmas baked goods'. 'приготувала святковий стіл' -> 'got the holiday table ready' (covers both cooking and setting).",
+    "'святковий' -> 'holiday' throughout (holiday spirit, holiday table, holiday clothes) for one consistent, child-friendly word. Alternative: 'festive'.",
+    "'подарунок/подарунки' -> 'present(s)', the word American children use. Alternative: 'gift(s)'.",
+    "'мандарини' -> 'tangerines' (matches the storyboard). Alternative: 'mandarins'.",
+    "Page 10: 'мама' -> 'her mama', keeping the Ukrainian word for the character. Alternative: 'her mom'.",
+    "Page 11: 'колядки' -> 'carols' in the story, 'carols (koliadky)' in the dictionary to keep the Ukrainian custom visible.",
+    "Page 7: the Ukrainian dash dialogue became English quotation marks, as the translation rule asks. 'Мабуть' -> 'probably' (not 'must be', which is stronger).",
+    "Names: Олена -> Olena (national transliteration).",
+    "No suspected typos found in the Ukrainian. Nothing in the Ukrainian was touched."
+  ],
+  "review": {
+    "status": "draft",
+    "by": "",
+    "date": ""
+  }
+}

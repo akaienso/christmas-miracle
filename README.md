@@ -27,7 +27,7 @@ The story also teaches holiday vocabulary: 23 words and phrases are set in **bol
 | Stage | State |
 |---|---|
 | 1. Story locked, settings written | ✅ Done (2026-12-08) |
-| 2. Page plan and picture briefs | ⏳ In progress |
+| 2. Page plan and picture briefs | ⏳ Written and checked, waiting for approval |
 | 3. English translation | Waiting for stage 2 approval |
 | 4. Character sheet, then page art | Waiting for stage 2 approval |
 | 5. Proof PDF | Not started |

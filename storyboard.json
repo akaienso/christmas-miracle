@@ -1,0 +1,441 @@
+{
+  "book": "rizdviane-dyvo",
+  "notes": [
+    "Page text is cut from source/locked.md by script, never retyped. Breaks only at sentence or paragraph ends; no bold term is split.",
+    "Art style is PENDING in settings.json; briefs are style-neutral.",
+    "Every look detail in the bible is marked 'text' (stated or plainly implied by the story) or 'design choice' (the Storyboarder's suggestion, open to change).",
+    "11 pages carry text: 1 title + 10 story pages."
+  ],
+  "characters": [
+    {
+      "id": "olena",
+      "name_uk": "Олена",
+      "name_en": "Olena",
+      "role": "main character",
+      "look": "A grown woman, about 30; long dark-blond hair in one braid; at the market a long dark-green winter coat, cream knitted hat, scarf and mittens; at home her favorite red Christmas sweater with a white snowflake pattern (signature item from page 9 on).",
+      "source": "text + design choice (see details)",
+      "details": [
+        {
+          "detail": "Grown-up who remembers her childhood as past (p4-5)",
+          "source": "text"
+        },
+        {
+          "detail": "Has parents in her childhood memory and a mama she gives a gift to (p5, p10)",
+          "source": "text"
+        },
+        {
+          "detail": "Wears her favorite Christmas sweater at home (p9)",
+          "source": "text"
+        },
+        {
+          "detail": "Buys tangerines and visits a gift shop (p6-7)",
+          "source": "text"
+        },
+        {
+          "detail": "Age about 30",
+          "source": "design choice"
+        },
+        {
+          "detail": "Long dark-blond hair in one braid; brown eyes",
+          "source": "design choice"
+        },
+        {
+          "detail": "Long dark-green winter coat, cream knitted hat, scarf, mittens",
+          "source": "design choice"
+        },
+        {
+          "detail": "Sweater is red with a white snowflake knit pattern",
+          "source": "design choice"
+        },
+        {
+          "detail": "Carries a small cloth shopping bag (for the tangerines)",
+          "source": "design choice"
+        }
+      ]
+    },
+    {
+      "id": "olena-child",
+      "name_uk": "Олена (у дитинстві)",
+      "name_en": "Olena as a child",
+      "role": "memory only (p5)",
+      "look": "Girl about 6, same dark-blond braid as grown Olena, red mittens and a knitted hat.",
+      "source": "text + design choice (see details)",
+      "details": [
+        {
+          "detail": "Olena as a child decorating the tree, building a snowman, waiting for a miracle",
+          "source": "text"
+        },
+        {
+          "detail": "Age about 6; braid matches grown Olena so children recognize her; red mittens, knitted hat",
+          "source": "design choice"
+        }
+      ]
+    },
+    {
+      "id": "parents-young",
+      "name_uk": "батьки",
+      "name_en": "her parents (in the memory)",
+      "role": "memory only (p5)",
+      "look": "Mama and tato in their thirties, in warm home clothes.",
+      "source": "text + design choice (see details)",
+      "details": [
+        {
+          "detail": "Her parents decorated the tree with her",
+          "source": "text"
+        },
+        {
+          "detail": "Both shown; ages and clothes",
+          "source": "design choice"
+        },
+        {
+          "detail": "Young mama has the face of present-day mama, younger, for continuity",
+          "source": "design choice"
+        }
+      ]
+    },
+    {
+      "id": "mama",
+      "name_uk": "мама",
+      "name_en": "her mama",
+      "role": "present day (p11)",
+      "look": "Woman about 60, grey-streaked hair in a bun, festive embroidered blouse (vyshyvanka) on the last page.",
+      "source": "text + design choice (see details)",
+      "details": [
+        {
+          "detail": "Olena puts a small gift for her mama in the stocking",
+          "source": "text"
+        },
+        {
+          "detail": "Mama sits at the table on the last page",
+          "source": "design choice (text says only 'everyone'; see open questions)"
+        },
+        {
+          "detail": "About 60, grey-streaked hair in a bun, embroidered blouse",
+          "source": "design choice"
+        }
+      ]
+    },
+    {
+      "id": "family",
+      "name_uk": "усі",
+      "name_en": "everyone at the table",
+      "role": "p11",
+      "look": "A few family members or guests of mixed ages in festive clothes (some in embroidered shirts).",
+      "source": "text + design choice (see details)",
+      "details": [
+        {
+          "detail": "Everyone sits at the table in their best festive clothes",
+          "source": "text"
+        },
+        {
+          "detail": "Who they are and how many (for example tato, a grandparent, a child)",
+          "source": "design choice"
+        }
+      ]
+    },
+    {
+      "id": "townspeople",
+      "name_uk": "люди",
+      "name_en": "people at the market",
+      "role": "background (p3, p4, p6)",
+      "look": "Townspeople of all ages in winter coats, hats and scarves, some carrying cups of tea or parcels.",
+      "source": "text + design choice (see details)",
+      "details": [
+        {
+          "detail": "People hurry to the Christmas market",
+          "source": "text"
+        },
+        {
+          "detail": "Their clothes and number",
+          "source": "design choice"
+        }
+      ]
+    },
+    {
+      "id": "shopkeeper",
+      "name_uk": "продавець",
+      "name_en": "shopkeeper",
+      "role": "background (p7)",
+      "look": "Kind older shopkeeper behind a wooden counter.",
+      "source": "design choice (text says only that gifts were sold there)",
+      "details": [
+        {
+          "detail": "Gifts were sold in the little shop",
+          "source": "text"
+        },
+        {
+          "detail": "A shopkeeper is shown at all, and how they look",
+          "source": "design choice"
+        }
+      ]
+    }
+  ],
+  "places": [
+    {
+      "id": "town",
+      "name_uk": "місто",
+      "name_en": "the town",
+      "look": "A snowy Ukrainian town on a winter evening: white snow everywhere, snowflakes glittering on trees, frost patterns on windows. Low old buildings with pitched roofs, street lamps, a square; a church with a Ukrainian baroque dome in the distance.",
+      "source": "text + design choice (see details)",
+      "details": [
+        {
+          "detail": "A town (місто), not a village; winter evening; white snow; glittering snowflakes on trees; frost patterns on windows",
+          "source": "text"
+        },
+        {
+          "detail": "Building style, street lamps, square, Ukrainian baroque church dome",
+          "source": "design choice"
+        }
+      ]
+    },
+    {
+      "id": "market",
+      "name_uk": "різдвяний ярмарок",
+      "name_en": "the Christmas market",
+      "look": "Rows of small wooden stalls with snowy pitched roofs on the town square; garlands and Christmas lights everywhere; steaming tea, cinnamon, gingerbread; a tangerine stall; a big decorated tree in the square.",
+      "source": "text + design choice (see details)",
+      "details": [
+        {
+          "detail": "Christmas market; garlands and Christmas lights shining everywhere; smell of hot tea, cinnamon and gingerbread; tangerines bought there",
+          "source": "text"
+        },
+        {
+          "detail": "Wooden stalls on the town square, big tree, a tangerine stall",
+          "source": "design choice"
+        }
+      ]
+    },
+    {
+      "id": "shop",
+      "name_uk": "крамничка",
+      "name_en": "the little shop",
+      "look": "A small, warm shop off the market with wooden shelves full of gifts in bright paper tied with ribbons; a small bell over the door.",
+      "source": "text + design choice (see details)",
+      "details": [
+        {
+          "detail": "Little shop selling beautiful gifts wrapped in bright paper and tied with ribbons",
+          "source": "text"
+        },
+        {
+          "detail": "Wooden shelves, counter, bell over the door, position off the market",
+          "source": "design choice"
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "name_uk": "дім",
+      "name_en": "Olena's home",
+      "look": "One warm room: decorated Christmas tree with shiny ornaments and multicolored lights; a door with a Christmas wreath; a table with burning candles that becomes the festive table; a fireplace with a Christmas stocking; a large window onto the snowy street. Optional Ukrainian touches: a didukh in a corner and an embroidered table runner.",
+      "source": "text + design choice (see details)",
+      "details": [
+        {
+          "detail": "Tree with shiny ornaments and multicolored Christmas lights; wreath on the door; candles burning on the table; fireplace with a stocking; window with snow falling outside; festive table with tangerines, gingerbread, homemade Christmas baking",
+          "source": "text"
+        },
+        {
+          "detail": "All in one room; large window; didukh in a corner; embroidered table runner",
+          "source": "design choice"
+        }
+      ]
+    },
+    {
+      "id": "childhood-home",
+      "name_uk": "дім дитинства",
+      "name_en": "Olena's childhood home (memory)",
+      "look": "A smaller, older family room with a decorated tree and a window onto a snowy yard where a snowman stands.",
+      "source": "text + design choice (see details)",
+      "details": [
+        {
+          "detail": "Decorating the tree, building a snowman, waiting for a Christmas miracle",
+          "source": "text"
+        },
+        {
+          "detail": "The room and yard, snowman seen through the window",
+          "source": "design choice"
+        }
+      ]
+    }
+  ],
+  "pages": [
+    {
+      "n": 1,
+      "kind": "title",
+      "uk": "🎄 Різдвяне диво",
+      "words": 3,
+      "art": {
+        "moment": "Opening view of the story's world: a small snowy Ukrainian town at winter dusk, with the warm glow of a Christmas market and a decorated Christmas tree beyond the roofs.",
+        "characters": [],
+        "place": "town",
+        "mood": "Hushed, expectant, blue evening light with warm golden lights in the distance; gentle snowfall.",
+        "composition": "Wide, calm view. Upper area holds the picture; leave a large quiet sky or snowfield where the bilingual title is set by layout. Stacked bilingual page: art fills the top 58 percent; the bottom 42 percent stays quiet (plain snow, floor, tablecloth or soft sky) for the Ukrainian text with the English below it. Keep faces and key objects above that line and inside the 0.125 in bleed safety margin.",
+        "avoid": "Do not draw the title or the 🎄 emoji as lettering. Do not introduce Olena's face yet (optional: a tiny figure from behind). No letters, words, numbers or signs drawn anywhere in the picture (text is set by layout). No Soviet or Russian holiday imagery: no Ded Moroz or Snegurochka, no red-star tree topper, no Kremlin or Moscow-style onion domes, no Soviet New Year symbols."
+      }
+    },
+    {
+      "n": 2,
+      "kind": "story",
+      "uk": "Одного зимового вечора місто вкрилося білим **снігом**. На деревах блищали маленькі **сніжинки**, а легкий **мороз** малював візерунки на вікнах.",
+      "words": 19,
+      "art": {
+        "moment": "One winter evening the town is covered in white snow; small snowflakes glitter on the trees and frost draws patterns on the windows.",
+        "characters": [],
+        "place": "town",
+        "mood": "Still, magical, cold evening; blue dusk, snow sparkle, first lit windows.",
+        "composition": "Establishing street view of the town under fresh snow; snow-laden trees; one frosted window in the foreground or a corner with clear frost patterns. Snow-covered ground forms the quiet text area. Stacked bilingual page: art fills the top 58 percent; the bottom 42 percent stays quiet (plain snow, floor, tablecloth or soft sky) for the Ukrainian text with the English below it. Keep faces and key objects above that line and inside the 0.125 in bleed safety margin.",
+        "avoid": "No Christmas market yet (it appears on the next page). No main character needed. Not a village: this is a town (місто). No letters, words, numbers or signs drawn anywhere in the picture (text is set by layout). No Soviet or Russian holiday imagery: no Ded Moroz or Snegurochka, no red-star tree topper, no Kremlin or Moscow-style onion domes, no Soviet New Year symbols."
+      }
+    },
+    {
+      "n": 3,
+      "kind": "story",
+      "uk": "У повітрі панував особливий **святковий настрій**. Люди поспішали на **різдвяний ярмарок**, де всюди сяяли **гірлянди** та різдвяні вогники. Пахло гарячим чаєм, корицею та **імбирним печивом**.",
+      "words": 25,
+      "art": {
+        "moment": "A festive mood is in the air: people hurry to the Christmas market, where garlands and Christmas lights shine everywhere; hot tea, cinnamon and gingerbread fill the air.",
+        "characters": [
+          "townspeople",
+          "olena"
+        ],
+        "place": "market",
+        "mood": "Bustling, joyful, warm lights against the snowy evening; steam rising from tea cups.",
+        "composition": "Street-level view of people walking toward the glowing market; garlands and lights strung over wooden stalls; a gingerbread stall and a steaming tea stall visible. Design choice: Olena is one figure in the crowd, seen from behind in her outdoor clothes, so readers meet her coat before her name. Stacked bilingual page: art fills the top 58 percent; the bottom 42 percent stays quiet (plain snow, floor, tablecloth or soft sky) for the Ukrainian text with the English below it. Keep faces and key objects above that line and inside the 0.125 in bleed safety margin.",
+        "avoid": "Olena is not yet named in the text, so she must not be the focus. No letters, words, numbers or signs drawn anywhere in the picture (text is set by layout). No Soviet or Russian holiday imagery: no Ded Moroz or Snegurochka, no red-star tree topper, no Kremlin or Moscow-style onion domes, no Soviet New Year symbols."
+      }
+    },
+    {
+      "n": 4,
+      "kind": "story",
+      "uk": "Олена гуляла ярмарком і раптом відчула, що повернулася у своє **дитинство**.",
+      "words": 11,
+      "art": {
+        "moment": "Olena walks through the market and suddenly feels she has gone back to her childhood.",
+        "characters": [
+          "olena",
+          "townspeople"
+        ],
+        "place": "market",
+        "mood": "Tender, wistful, a quiet pause inside the bustle; soft glow around her.",
+        "composition": "Medium shot, Olena in the center, stopped in her tracks with a soft, faraway smile. Design choice: something childlike catches her eye (a family with a small child at a stall, or a toy snowman), hinting at the memory on the next page. Stacked bilingual page: art fills the top 58 percent; the bottom 42 percent stays quiet (plain snow, floor, tablecloth or soft sky) for the Ukrainian text with the English below it. Keep faces and key objects above that line and inside the 0.125 in bleed safety margin.",
+        "avoid": "No tangerines or shopping yet. Do not show the memory scene itself here; the page turn opens it. No letters, words, numbers or signs drawn anywhere in the picture (text is set by layout). No Soviet or Russian holiday imagery: no Ded Moroz or Snegurochka, no red-star tree topper, no Kremlin or Moscow-style onion domes, no Soviet New Year symbols."
+      }
+    },
+    {
+      "n": 5,
+      "kind": "story",
+      "uk": "Вона згадала, як у дитинстві разом із батьками прикрашала ялинку, ліпила **сніговика** і чекала на різдвяне диво.",
+      "words": 17,
+      "art": {
+        "moment": "Memory: as a child, Olena decorated the Christmas tree with her parents, built a snowman and waited for a Christmas miracle.",
+        "characters": [
+          "olena-child",
+          "parents-young"
+        ],
+        "place": "childhood-home",
+        "mood": "Warm, golden, dreamlike; the feel of a cherished memory.",
+        "composition": "Mark it clearly as a memory (for example a soft-edged vignette or a lighter palette than the present-day pages, kept within whatever art style is chosen). One picture: inside, little Olena and her parents hang ornaments on the tree; through the window the snowman they built stands in the yard; little Olena gazes out, waiting. Stacked bilingual page: art fills the top 58 percent; the bottom 42 percent stays quiet (plain snow, floor, tablecloth or soft sky) for the Ukrainian text with the English below it. Keep faces and key objects above that line and inside the 0.125 in bleed safety margin.",
+        "avoid": "Adult Olena does not appear inside the memory. No letters, words, numbers or signs drawn anywhere in the picture (text is set by layout). No Soviet or Russian holiday imagery: no Ded Moroz or Snegurochka, no red-star tree topper, no Kremlin or Moscow-style onion domes, no Soviet New Year symbols."
+      }
+    },
+    {
+      "n": 6,
+      "kind": "story",
+      "uk": "Вона купила кілька соковитих **мандаринів**, а потім зайшла до маленької крамнички.",
+      "words": 11,
+      "art": {
+        "moment": "Olena buys a few juicy tangerines, then goes into a little shop.",
+        "characters": [
+          "olena",
+          "townspeople"
+        ],
+        "place": "market",
+        "mood": "Bright, cheerful, a small adventure; orange tangerines glowing in the lights.",
+        "composition": "Tangerine stall in the foreground; Olena holding her bag of tangerines, turning toward the half-open door of a small shop spilling warm light. The open door is the page-turn moment. Stacked bilingual page: art fills the top 58 percent; the bottom 42 percent stays quiet (plain snow, floor, tablecloth or soft sky) for the Ukrainian text with the English below it. Keep faces and key objects above that line and inside the 0.125 in bleed safety margin.",
+        "avoid": "Do not show the inside of the shop yet. No letters, words, numbers or signs drawn anywhere in the picture (text is set by layout). No Soviet or Russian holiday imagery: no Ded Moroz or Snegurochka, no red-star tree topper, no Kremlin or Moscow-style onion domes, no Soviet New Year symbols."
+      }
+    },
+    {
+      "n": 7,
+      "kind": "story",
+      "uk": "Там продавали красиві **подарунки**, загорнуті в яскравий папір і перев’язані **стрічками**.\n\n— Мабуть, це найкраще місце для різдвяного подарунка, — подумала Олена.",
+      "words": 22,
+      "art": {
+        "moment": "Inside the little shop: beautiful gifts wrapped in bright paper and tied with ribbons. Olena thinks this is probably the best place for a Christmas present.",
+        "characters": [
+          "olena",
+          "shopkeeper"
+        ],
+        "place": "shop",
+        "mood": "Cozy, delighted, full of color; a small happy discovery.",
+        "composition": "Olena among shelves of wrapped gifts with bright paper and ribbons, looking around with a pleased, thoughtful smile. Design choice: she picks up one small wrapped gift (this links to the gift she later puts in her mama's stocking). The shopkeeper may be a small background figure. Stacked bilingual page: art fills the top 58 percent; the bottom 42 percent stays quiet (plain snow, floor, tablecloth or soft sky) for the Ukrainian text with the English below it. Keep faces and key objects above that line and inside the 0.125 in bleed safety margin.",
+        "avoid": "No speech or thought bubbles, no writing on gift tags. No letters, words, numbers or signs drawn anywhere in the picture (text is set by layout). No Soviet or Russian holiday imagery: no Ded Moroz or Snegurochka, no red-star tree topper, no Kremlin or Moscow-style onion domes, no Soviet New Year symbols."
+      }
+    },
+    {
+      "n": 8,
+      "kind": "story",
+      "uk": "Увечері вона повернулася додому. У кімнаті вже стояла **ялинка**, прикрашена блискучими **ялинковими прикрасами** та різнокольоровими **різдвяними вогниками**. На дверях висів красивий **різдвяний вінок**, а на столі горіли **свічки**.",
+      "words": 28,
+      "art": {
+        "moment": "In the evening Olena comes home. The Christmas tree is already standing, decorated with shiny ornaments and multicolored Christmas lights; a beautiful Christmas wreath hangs on the door; candles burn on the table.",
+        "characters": [
+          "olena"
+        ],
+        "place": "home",
+        "mood": "Welcoming, warm, glowing; the hush of coming in from the cold.",
+        "composition": "View from inside the room: the door with the wreath, Olena stepping in with snow on her shoulders and her bag of tangerines; the decorated, lit tree and the table with burning candles in view. Stacked bilingual page: art fills the top 58 percent; the bottom 42 percent stays quiet (plain snow, floor, tablecloth or soft sky) for the Ukrainian text with the English below it. Keep faces and key objects above that line and inside the 0.125 in bleed safety margin.",
+        "avoid": "Olena is not yet in her Christmas sweater (she puts it on next page). The table is not set with food yet. Text does not say who else is home: show no other person. No letters, words, numbers or signs drawn anywhere in the picture (text is set by layout). No Soviet or Russian holiday imagery: no Ded Moroz or Snegurochka, no red-star tree topper, no Kremlin or Moscow-style onion domes, no Soviet New Year symbols."
+      }
+    },
+    {
+      "n": 9,
+      "kind": "story",
+      "uk": "Олена одягнула свій улюблений **різдвяний светр** і приготувала **святковий стіл**. На ньому були мандарини, імбирне печиво та домашня **різдвяна випічка**.",
+      "words": 20,
+      "art": {
+        "moment": "Olena puts on her favorite Christmas sweater and sets the festive table: tangerines, gingerbread cookies and homemade Christmas baking.",
+        "characters": [
+          "olena"
+        ],
+        "place": "home",
+        "mood": "Busy, happy, homey; candlelight and tree lights.",
+        "composition": "Olena in her Christmas sweater placing a plate of baking on the table; tangerines and gingerbread already on it; tree glowing behind. Keep the tabletop above the 58 percent line; the front edge of the tablecloth can run into the quiet text area. Stacked bilingual page: art fills the top 58 percent; the bottom 42 percent stays quiet (plain snow, floor, tablecloth or soft sky) for the Ukrainian text with the English below it. Keep faces and key objects above that line and inside the 0.125 in bleed safety margin.",
+        "avoid": "No guests yet. Food on the table follows the text (tangerines, gingerbread, homemade Christmas baking); any extra dishes are a design choice and must stay secondary. No letters, words, numbers or signs drawn anywhere in the picture (text is set by layout). No Soviet or Russian holiday imagery: no Ded Moroz or Snegurochka, no red-star tree topper, no Kremlin or Moscow-style onion domes, no Soviet New Year symbols."
+      }
+    },
+    {
+      "n": 10,
+      "kind": "story",
+      "uk": "Біля каміна висіла різдвяна **панчоха**, у яку вона поклала маленький подарунок для своєї мами.",
+      "words": 14,
+      "art": {
+        "moment": "A Christmas stocking hangs by the fireplace, and Olena slips a small gift for her mama into it.",
+        "characters": [
+          "olena"
+        ],
+        "place": "home",
+        "mood": "Secret, loving, gentle; firelight.",
+        "composition": "Close shot: Olena's hands (and her sweater sleeve) placing the small wrapped gift into the stocking by the fireplace; her face in profile with a small smile. Stacked bilingual page: art fills the top 58 percent; the bottom 42 percent stays quiet (plain snow, floor, tablecloth or soft sky) for the Ukrainian text with the English below it. Keep faces and key objects above that line and inside the 0.125 in bleed safety margin.",
+        "avoid": "Mama is not in this picture (the gift is a surprise). No name or writing on the stocking. No letters, words, numbers or signs drawn anywhere in the picture (text is set by layout). No Soviet or Russian holiday imagery: no Ded Moroz or Snegurochka, no red-star tree topper, no Kremlin or Moscow-style onion domes, no Soviet New Year symbols."
+      }
+    },
+    {
+      "n": 11,
+      "kind": "story",
+      "uk": "Усі сіли за стіл у своїх найкращих **святкових вбраннях**. За вікном падав сніг, а десь далеко було чути **колядки**.",
+      "words": 19,
+      "art": {
+        "moment": "Everyone sits down at the table in their best festive clothes. Outside the window snow is falling, and somewhere far away carols can be heard.",
+        "characters": [
+          "olena",
+          "mama",
+          "family"
+        ],
+        "place": "home",
+        "mood": "Together, peaceful, glowing; the quiet miracle of the evening.",
+        "composition": "The family around the festive table, candles and tree lit; a large window behind them with snow falling. Design choice: tiny distant carolers with a carolers' star on a pole, far down the street, to show the carols. Stacked bilingual page: art fills the top 58 percent; the bottom 42 percent stays quiet (plain snow, floor, tablecloth or soft sky) for the Ukrainian text with the English below it. Keep faces and key objects above that line and inside the 0.125 in bleed safety margin.",
+        "avoid": "Carolers stay small and far away (the text says far away). No letters, words, numbers or signs drawn anywhere in the picture (text is set by layout). No Soviet or Russian holiday imagery: no Ded Moroz or Snegurochka, no red-star tree topper, no Kremlin or Moscow-style onion domes, no Soviet New Year symbols."
+      }
+    }
+  ]
+}

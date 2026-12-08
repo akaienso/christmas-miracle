@@ -27,7 +27,7 @@ The story also teaches holiday vocabulary: 23 words and phrases are set in **bol
 | Stage | State |
 |---|---|
 | 1. Story locked, settings written | ✅ Done (2026-12-08) |
-| 2. Page plan and picture briefs | ✅ Approved (2026-12-08). Visual storyboard in Paper |
+| 2. Page plan and picture briefs | ✅ Text split approved (2026-12-08). Switched to spreads the same day; briefs being redone per spread |
 | 3. English translation | ⏳ Draft written and checked, waiting for a fluent reviewer |
 | 4. Character sheet, then page art | Waiting for the art style |
 | 5. Proof PDF | Not started |
@@ -40,8 +40,9 @@ The work log in [`log.md`](log.md) records every hand-off with its text-check re
 | Setting | Value |
 |---|---|
 | Title | 🎄 Різдвяне диво (Christmas Miracle) |
-| Edition | Bilingual: Ukrainian above English on each page |
-| Page size | 8.5 × 8.5 in square, with 0.125 in bleed on every edge for print |
+| Edition | Bilingual, built as two-page spreads: one picture across both pages, Ukrainian and English each in their own text block |
+| Page size | 8.5 × 8.5 in square. For print, bleed goes on the top, bottom and outside edge only (8.625 × 8.75 in per page) |
+| Authors | Two: the Ukrainian language tutor who wrote the story, and the English-speaking American who worked with the author on the English |
 | Readers | Ages 4 to 7, read aloud by a grown-up |
 | Font | [Andika](https://software.sil.org/andika/) (SIL), designed for beginning readers, with full Cyrillic |
 | Back matter | Picture dictionary: *Словничок · Little Dictionary* |
@@ -49,6 +50,37 @@ The work log in [`log.md`](log.md) records every hand-off with its text-check re
 | Story length | A title and 9 paragraphs, 189 words in all (title included) |
 
 All of these live in [`settings.json`](settings.json), which every later step reads.
+
+## Layout: spreads, picture first
+
+Decided by the project owner on 2026-12-08:
+
+- **The whole book is spreads.** Each story page becomes one picture across two facing pages.
+- **The picture tells the story.** Text is placed where it fits the picture. The picture is never squeezed around a fixed text box.
+- **Every spread is different.** Text position, text area and composition change from spread to spread.
+- **Both languages are equal.** Ukrainian and English each get their own block on the same spread, Ukrainian first in reading order, same size, no italics.
+- **The fold is off limits.** No faces, hands, text or key objects within 0.75 in of the fold, because a glued paperback hides part of the middle.
+- **Spreads start on a left-hand (even) page**, as the printer requires.
+
+### Pages in the book
+
+Every page below is required. The order is the Producer's working draft; the Storyboarder and Layout & Publisher set the final order within the rules above.
+
+| Pages | Content |
+|---|---|
+| 1 | Opening pattern: a traditional Ukrainian holiday embroidery design |
+| 2 | Copyright and credits |
+| 3 | Title page |
+| 4–5 | Dedication · How to read this book together |
+| 6–25 | The story: 10 spreads |
+| 26–27 | Wordless spread: the town at night under the first star |
+| 28–31 | Two coloring and activity spreads (reserved, brief to come) |
+| 32–33 | Словничок · Little Dictionary |
+| 34–35 | About Свят Вечір · Free language tools in both directions |
+| 36–37 | About the authors: one page each, with a headshot |
+| 38 | Closing pattern, matching the opening |
+
+38 pages in all, above the printer's 24-page minimum, with no blank or filler pages.
 
 ## The one rule: the story text never changes
 
@@ -141,9 +173,9 @@ Help is welcome, especially from people who read both Ukrainian and English.
 
 ## Credits
 
-- **Story:** [author name]
+- **Story:** [author name], Ukrainian language tutor
+- **English text:** [co-author name], with the author
 - **Illustrations:** [to be added]
-- **Translation:** [to be added]
 - **Font:** Andika, by SIL International, under the SIL Open Font License 1.1
 
 ## License

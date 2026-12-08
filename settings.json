@@ -2,7 +2,7 @@
   "slug": "rizdviane-dyvo",
   "title_uk": "🎄 Різдвяне диво",
   "title_en": "Christmas Miracle",
-  "edition": "bilingual-stacked",
+  "edition": "bilingual-spread",
   "trim_in": [8.5, 8.5],
   "bleed_in": 0.125,
   "age": "4-7",
@@ -11,6 +11,48 @@
   "art_style": "PENDING: waiting for the art style from the project owner",
   "glossary_page": true,
   "glossary_title": "Словничок · Little Dictionary",
-  "credits": "Story: [author name]\n\nIllustrations: [illustrator]\n\nTranslation: [translator]",
+  "layout_direction": {
+    "decided": "2026-12-08 by the project owner",
+    "spreads": "The whole book is built as two-page spreads. Each story page is one picture across both facing pages.",
+    "picture_first": "The picture tells the story. The text goes where it fits the picture, not in a fixed box the picture has to work around.",
+    "unique_folds": "Every spread gets its own layout: text position, size of the text area and composition change from spread to spread.",
+    "languages": "Ukrainian and English each get their own text block on the same spread, Ukrainian first in reading order. Neither language is set smaller or in italics.",
+    "fold_safe_zone_in": 0.75,
+    "fold_rule": "No faces, hands, text or key objects within 0.75 in of the fold.",
+    "spread_start": "Every spread starts on an even (left-hand) page."
+  },
+  "authors": [
+    {
+      "role": "Story (Ukrainian)",
+      "about": "Ukrainian language tutor who wrote the story",
+      "name": "[author name]",
+      "bio": "[bio not ready]",
+      "headshot": "placeholder"
+    },
+    {
+      "role": "English text, with the author",
+      "about": "English-speaking American who worked with the author on the English",
+      "name": "[co-author name]",
+      "bio": "[bio not ready]",
+      "headshot": "placeholder"
+    }
+  ],
+  "credits": "Story: [author name]\n\nEnglish text: [co-author name], with [author name]\n\nIllustrations: [illustrator]",
+  "required_pages": [
+    {"kind": "pattern", "where": "opening", "note": "Traditional Ukrainian holiday embroidery pattern, original drawing, kept subtle"},
+    {"kind": "title"},
+    {"kind": "copyright_credits", "text": "[Copyright and credits: text not ready]"},
+    {"kind": "dedication", "text": "[Dedication: text not ready]"},
+    {"kind": "how_to_read", "text": "[How to read this book together: text not ready]"},
+    {"kind": "story_spreads", "count": 10},
+    {"kind": "wordless_spread", "note": "The town at night under the first star"},
+    {"kind": "activity_spread", "count": 2, "text": "[Reserved: coloring and activity spread, brief to come from the project owner]"},
+    {"kind": "glossary", "pages": 2},
+    {"kind": "sviat_vechir", "text": "[About Свят Вечір: text not ready]"},
+    {"kind": "language_tools", "text": "[Free language tools, Ukrainian to English and English to Ukrainian: links to be checked]"},
+    {"kind": "about_authors", "pages": 2, "note": "One page per author, each with a headshot placeholder"},
+    {"kind": "pattern", "where": "closing", "note": "Traditional Ukrainian holiday embroidery pattern, matching the opening"}
+  ],
+  "page_order": "Final order is set by the Storyboarder and Layout & Publisher within the rules above. Producer's working draft (38 pages) is in the README.",
   "translation_reviewer": "ask the project owner later"
 }

@@ -53,6 +53,23 @@
     {"kind": "about_authors", "pages": 2, "note": "One page per author, each with a headshot placeholder"},
     {"kind": "pattern", "where": "closing", "note": "Traditional Ukrainian holiday embroidery pattern, matching the opening"}
   ],
-  "page_order": "Final order is set by the Storyboarder and Layout & Publisher within the rules above. Producer's working draft (38 pages) is in the README.",
+  "page_order": "Final order is set by the Storyboarder and Layout & Publisher within the rules above. Plan Y, 40 pages, chosen by the project owner 2026-12-08; the page table is in the README.",
+  "page_count": 40,
+  "owner_decisions_2026_12_08": {
+    "plan": "Plan Y: activity spreads keep the title, the find-all-8 line and 8 riddle+checklist cards; intro paragraphs, cultural notes and the mini-glossary move to pages 34-36",
+    "activity_art": {
+      "angel": "halo",
+      "snowman": "embroidered scarf",
+      "bunny": "ears showing",
+      "supper_floor": "hay",
+      "kolach": "braided Christmas kolach with a candle",
+      "supper_family": "the story's own family",
+      "church": "OPEN: owner asked which roof a Ukrainian village is most likely to have",
+      "goat_at_window": "OPEN"
+    },
+    "paper_budget_units": "about 36 approved in total",
+    "brief_wording": "OPEN: owner wants a side-by-side Ukrainian/English view before deciding",
+    "layout_sketches": "not until the art style is chosen"
+  },
   "translation_reviewer": "ask the project owner later"
 }

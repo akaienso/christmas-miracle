@@ -77,11 +77,13 @@ Every page below is required. This is the working order the Storyboarder, Layout
 | 28–29 | Словничок · Little Dictionary |
 | 30–31 | Activity spread 1: *Знайди та розфарбуй: Свята Вечеря!* · Find & Color: Holy Supper! |
 | 32–33 | Activity spread 2: *Знайди та розфарбуй: Різдвяна коляда!* · Find & Color: Christmas Caroling! |
-| 34–35 | About Свят Вечір · Free language tools in both directions |
-| 36–37 | About the authors: one page each, with a headshot |
-| 38 | Closing pattern, matching the opening |
+| 34–35 | About Свят Вечір: the intro paragraph and 6 cultural notes from activity brief 1, plus its mini-glossary |
+| 36 | The intro paragraph and 4 cultural notes from activity brief 2 |
+| 37 | Free language tools in both directions |
+| 38–39 | About the authors: one page each, with a headshot |
+| 40 | Closing pattern, matching the opening |
 
-38 pages in all, above the printer's 24-page minimum, with no blank or filler pages.
+40 pages in all (Plan Y, chosen by the owner on 2026-12-08), above the printer's 24-page minimum, with no blank or filler pages.
 
 ### The two activity spreads
 
@@ -89,6 +91,10 @@ The owner wrote both activity spreads: headers, intro, rhyming riddles, a pictur
 
 - [`1. rizdvyana-shukalka.md`](<1. rizdvyana-shukalka.md>): Свята Вечеря (Holy Supper), an indoor seek-and-find with 8 hidden objects
 - [`2. rizdvyana-shukalka.md`](<2. rizdvyana-shukalka.md>): Коляда (caroling), an outdoor village seek-and-find with 8 hidden objects
+
+Each activity spread carries the title, the "find all 8" line and 8 cards, one per hidden object, each with its picture, a checkbox, the label and the riddle in both languages. The intro paragraphs, cultural notes and mini-glossary print on pages 34–36, so the coloring picture keeps about 60% of the spread.
+
+Owner's art choices (2026-12-08): the angel has a halo, the snowman wears an embroidered scarf, the bunny's ears show, there is hay on the floor under the supper table, the kolach is the braided Christmas kolach, and the story's own family sits at the Holy Supper table. The church roof and the goat at the window are still open.
 
 These are the owner's own text, in both languages. The team does not edit them. Anything that looks off (a clue that differs between the languages, a line that doesn't rhyme, a cultural detail worth checking) is reported to the owner, who decides.
 

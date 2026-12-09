@@ -67,7 +67,9 @@
       "church": "OPEN: owner asked which roof a Ukrainian village is most likely to have",
       "goat_at_window": "OPEN"
     },
-    "paper_budget_units": "about 36 approved in total",
+    "paper_budget_units": "50 approved in total (owner, 2026-12-08, replaces the earlier 36); when more is needed, raise it 10 units at a time and tell the owner at each raise",
+    "image_engine": "Paper only, for the whole book; no switching engines (owner, 2026-12-08: consistency)",
+    "paper_account": "the owner's own personal Paper Pro (annual) account, paid by the owner; its team name is only a label; approved for this book",
     "brief_wording": "OPEN: owner wants a side-by-side Ukrainian/English view before deciding",
     "layout_sketches": "not until the art style is chosen"
   },

@@ -1,4 +1,4 @@
-# 🎄 Різдвяне диво · Christmas Miracle
+# Різдвяне диво · Christmas Miracle
 
 A bilingual Ukrainian–English picture book for children aged 4 to 7, made to be read aloud by a grown-up.
 
@@ -25,7 +25,7 @@ The story also teaches holiday vocabulary: 23 words and phrases are set in **bol
 
 ## Status
 
-*Last updated 2026-12-10.* **Where it stands:** all art is drawn and approved, and a full draft proof of the 40-page book is built and passes every text check. It is waiting for the owner's review. Nothing has been uploaded, published, printed or sent.
+*Last updated 2026-12-10.* **Where it stands:** all art is drawn and approved. Draft proof v3 (screen edition) is built and passes every text check: the title no longer carries the 🎄, and the English on pp. 22–23 now sits on a soft panel. A typeface specimen with three handwriting-style candidates is waiting for the owner's pick; the print edition is rebuilt after that choice. Nothing has been uploaded, published, printed or sent.
 
 | Stage | State |
 |---|---|
@@ -33,27 +33,31 @@ The story also teaches holiday vocabulary: 23 words and phrases are set in **bol
 | 2. Page plan and picture briefs | ✅ Done. The 40-page spread plan (Plan Y) was approved on 2026-12-08. The activity spreads (pp. 30–33) were updated with the owner's decisions on 2026-12-09 |
 | 3. English translation | ⏳ The story English is still a **draft**, waiting for a fluent reviewer and the owner's word choices (see open items). On the activity pages, a fluent reader approved all 10 Ukrainian items the owner sent for review (2026-12-09) |
 | 4. Character sheets and art | ✅ Approved. Art style 9 is locked: Ukrainian naive art, a tribute to Maria Prymachenko, not a copy. Approved art: the characters, story spreads pp. 6–25, cover, title spot (p. 3), wordless spread (pp. 26–27), activity spreads (pp. 30–33, as originally drawn) and the pattern pages (pp. 1 and 40) with 16 checklist icons. All 17 pictures have 300 dpi print files, made with the upscale method the owner chose (2026-12-09) |
-| 5. Proof PDF | ⏳ **Draft proof v2** built 2026-12-09: screen edition 41 pp., print edition 40 pp. All text checks pass. The owner is reviewing the text placement. pp. 2, 4–5 and 34–39 are still placeholders |
+| 5. Proof PDF | ⏳ **Draft proof v3** built 2026-12-10, screen edition 41 pp.: title without the 🎄 (owner's ruling), English on pp. 22–23 made legible, darker patches on pp. 16–17. All text checks pass. The print edition waits for the owner's typeface choice. pp. 2, 4–5 and 34–39 are still placeholders. Proof v2 (2026-12-09) is kept for comparison |
 | 6. Final print files | Not started. They wait for the owner to approve the proof. The cover wrap size waits for the final page count |
 
-### Latest text check (2026-12-10, on proof v2)
+### Latest text check (2026-12-10, on proof v3)
 
 ```
 PASS storyboard: 189 words identical to the locked original
 PASS translation: all 11 pages have English text
-PASS html: 189 words identical to the locked original
+NOTE html: owner-approved omission from the printed title: '🎄' (approved by Rob, 2026-12-10)
+PASS html: 188 words identical to the locked original
 PASS pdf (screen edition): 41 pages, every Ukrainian page complete
-PASS pdf (print edition): 40 pages, every Ukrainian page complete
 ```
+
+The html count is 188 because the 🎄 counts as a "word" in the locked text and the owner ruled it out of the printed title. The check allows exactly that one omission (recorded in `settings.json` as `print_omissions`) and fails on any other change. The locked source and `storyboard.json` still keep the 🎄.
 
 ### Next steps
 
-1. The owner reviews draft proof v2 and names any pages where the text placement doesn't work.
-2. Layout moves the English on pp. 22–23 off the fireplace and fixes any page the owner names, then the text check runs again.
-3. The front and back matter text is written (see open items), then a new proof goes to the owner for approval.
+1. The owner picks a typeface from the specimen (Andika, Playpen Sans, Shantell Sans or Balsamiq Sans).
+2. Layout sets the book in that typeface, adjusts any text box that needs it, and rebuilds both editions; the text check runs again.
+3. The owner reviews the proof and names any pages that still don't work.
+4. The front and back matter text is written (see open items), then a new proof goes to the owner for approval.
 
 ### Open items (owner's decisions)
 
+- The typeface: Andika (current) or one of the three handwriting-style candidates in the v3 specimen
 - Names, credits, bios, headshots, dedication, how-to-read and copyright text for pp. 2, 4–5 and 38–39
 - English word choices: the English title (*Christmas Miracle* or *A Christmas Miracle*), гірлянди, святковий, різдвяна випічка, мама, колядки, presents or gifts, tangerines or mandarins
 - A fluent reviewer for the story English
@@ -68,12 +72,12 @@ Proofs, art and print files are kept outside this public repository. The work lo
 
 | Setting | Value |
 |---|---|
-| Title | 🎄 Різдвяне диво (Christmas Miracle) |
+| Title | Різдвяне диво (Christmas Miracle). The 🎄 in the source document is not part of the printed title (owner's ruling, 2026-12-10) |
 | Edition | Bilingual, built as two-page spreads: one picture across both pages, Ukrainian and English each in their own text block |
 | Page size | 8.5 × 8.5 in square. For print, bleed goes on the top, bottom and outside edge only (8.625 × 8.75 in per page) |
 | Authors | Two: the Ukrainian language tutor who wrote the story, and the English-speaking American who worked with the author on the English |
 | Readers | Ages 4 to 7, read aloud by a grown-up |
-| Font | [Andika](https://software.sil.org/andika/) (SIL), designed for beginning readers, with full Cyrillic |
+| Font | [Andika](https://software.sil.org/andika/) (SIL), designed for beginning readers, with full Cyrillic. Under review: the owner asked for something closer to handwriting; candidates are Playpen Sans, Shantell Sans and Balsamiq Sans (all SIL OFL, full Ukrainian checked in the font files) |
 | Back matter | Picture dictionary: *Словничок · Little Dictionary* |
 | Art style | Style 9: Ukrainian naive art, a tribute to Maria Prymachenko, not a copy (locked by the owner) |
 | Story length | A title and 9 paragraphs, 189 words in all (title included) |

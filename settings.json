@@ -1,6 +1,11 @@
 {
   "slug": "rizdviane-dyvo",
-  "title_uk": "🎄 Різдвяне диво",
+  "title_uk": "Різдвяне диво",
+  "title_uk_source": "🎄 Різдвяне диво",
+  "title_note": "The 🎄 before the title belongs to the source document only. Owner's ruling (Rob, 2026-12-10): it is not part of the title in the printed book, in either language. source/ and storyboard.json keep the full locked text.",
+  "print_omissions": [
+    {"where": "title", "text": "🎄 ", "approved_by": "Rob", "date": "2026-12-10", "message": "channel message 15b2cdb0"}
+  ],
   "title_en": "Christmas Miracle",
   "edition": "bilingual-spread",
   "trim_in": [8.5, 8.5],

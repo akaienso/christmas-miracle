@@ -1,5 +1,5 @@
 {
- "note": "PROOF PLAN, NOT FINAL. Layout & Publisher, 2026-12-09. Activity spreads pp. 30-33 follow Rob's approved title band (full-width band under the picture, cards lower); the 16 checklist icons are placed on the cards. Story boxes are set on calm areas of the final upscaled art (v2, 2026-12-09); where no calm area fits the text at full size, a soft feathered panel or a darker soft patch (\"shade\") sits behind it. build_book.py draws activity items that have a 'template' (picture, title band, cards) with the text taken verbatim from the brief named in 'brief'.",
+ "note": "PROOF PLAN, NOT FINAL. Layout & Publisher, 2026-12-09. Activity spreads pp. 30-33 follow Rob's approved title band (full-width band under the picture, cards lower); the 16 checklist icons are placed on the cards. Story boxes are set on calm areas of the final upscaled art (v2, 2026-12-09; v3, 2026-12-10: pp. 22-23 English moved off the fire onto a soft cream panel, pp. 16-17 patch darkened); where no calm area fits the text at full size, a soft feathered panel or a darker soft patch (\"shade\") sits behind it. build_book.py draws activity items that have a 'template' (picture, title band, cards) with the text taken verbatim from the brief named in 'brief'.",
  "art": {
   "base": "/Users/rmoore/OpenBot/Shared/picture-book-previews/rizdviane-dyvo",
   "print_subdir": "print",
@@ -238,7 +238,8 @@
     "at": "bottom-center",
     "w": 5.8,
     "h": 2.8,
-    "tone": "light"
+    "tone": "light",
+    "shade": 0.45
    },
    "en": {
     "at": "bottom-inner",
@@ -246,7 +247,8 @@
     "y": 4.42,
     "w": 2.75,
     "h": 3.7,
-    "tone": "light"
+    "tone": "light",
+    "shade": 0.45
    }
   },
   {
@@ -312,9 +314,12 @@
     "align": "center"
    },
    "en": {
-    "at": "bottom-inner",
-    "w": 3.8,
-    "h": 2.4
+    "x": 0.8,
+    "y": 6.6,
+    "w": 5.1,
+    "h": 1.525,
+    "panel": true,
+    "align": "left"
    }
   },
   {

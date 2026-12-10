@@ -1,5 +1,5 @@
 {
- "note": "PROOF PLAN, NOT FINAL. Layout & Publisher, 2026-12-09. Activity spreads pp. 30-33 follow Rob's approved title band (full-width band under the picture, cards lower); the 16 checklist icons are placed on the cards. Story boxes are still placeholders until they are set on the upscaled art. build_book.py draws activity items that have a 'template' (picture, title band, cards) with the text taken verbatim from the brief named in 'brief'.",
+ "note": "PROOF PLAN, NOT FINAL. Layout & Publisher, 2026-12-09. Activity spreads pp. 30-33 follow Rob's approved title band (full-width band under the picture, cards lower); the 16 checklist icons are placed on the cards. Story boxes are set on calm areas of the final upscaled art (v2, 2026-12-09); where no calm area fits the text at full size, a soft feathered panel or a darker soft patch (\"shade\") sits behind it. build_book.py draws activity items that have a 'template' (picture, title band, cards) with the text taken verbatim from the brief named in 'brief'.",
  "art": {
   "base": "/Users/rmoore/OpenBot/Shared/picture-book-previews/rizdviane-dyvo",
   "print_subdir": "print",
@@ -112,13 +112,18 @@
    "n": 2,
    "uk": {
     "at": "top-outer",
-    "w": 3.8,
-    "h": 3.0
+    "x": 1.5,
+    "y": 0.45,
+    "w": 6.1,
+    "h": 1.65,
+    "tone": "light"
    },
    "en": {
-    "at": "bottom-center",
-    "w": 4.2,
-    "h": 2.6
+    "at": "bottom-outer",
+    "x": 1.3,
+    "y": 6.4,
+    "w": 6.6,
+    "h": 1.7
    }
   },
   {
@@ -130,16 +135,20 @@
    "n": 3,
    "uk": {
     "at": "top-center",
-    "y": 1.4,
-    "w": 4.8,
-    "h": 3.2,
-    "tone": "light"
+    "x": 2.0,
+    "y": 1.2,
+    "w": 4.6,
+    "h": 2.75,
+    "tone": "light",
+    "shade": 0.6
    },
    "en": {
-    "x": 1.1,
-    "y": 1.0,
-    "w": 4.4,
-    "h": 3.2
+    "at": "top-outer",
+    "x": 1.85,
+    "y": 0.42,
+    "w": 5.5,
+    "h": 2.6,
+    "panel": true
    }
   },
   {
@@ -150,16 +159,22 @@
    "kind": "story",
    "n": 4,
    "uk": {
-    "at": "middle-center",
-    "w": 3.6,
-    "h": 2.0,
-    "align": "center"
+    "at": "top-center",
+    "x": 2.7,
+    "y": 0.7,
+    "w": 4.9,
+    "h": 1.8,
+    "align": "center",
+    "tone": "light"
    },
    "en": {
     "at": "top-outer",
-    "w": 3.4,
-    "h": 1.9,
-    "align": "right"
+    "x": 4.55,
+    "y": 0.42,
+    "w": 3.35,
+    "h": 2.3,
+    "panel": true,
+    "tone": "light"
    }
   },
   {
@@ -171,14 +186,19 @@
    "n": 5,
    "uk": {
     "at": "top-outer",
-    "w": 3.4,
-    "h": 2.6
+    "x": 0.45,
+    "y": 0.38,
+    "w": 5.0,
+    "h": 1.75,
+    "panel": true
    },
    "en": {
-    "at": "bottom-outer",
-    "w": 3.4,
-    "h": 2.6,
-    "align": "right"
+    "at": "top-outer",
+    "x": 2.6,
+    "y": 0.38,
+    "w": 5.3,
+    "h": 1.9,
+    "panel": true
    }
   },
   {
@@ -189,16 +209,22 @@
    "kind": "story",
    "n": 6,
    "uk": {
-    "at": "bottom-outer",
-    "w": 3.6,
-    "h": 2.0
+    "at": "bottom-inner",
+    "x": 3.45,
+    "y": 6.35,
+    "w": 4.15,
+    "h": 1.75,
+    "panel": true
    },
    "en": {
     "at": "top-center",
-    "w": 3.8,
-    "h": 1.9,
+    "x": 0.8,
+    "y": 0.4,
+    "w": 5.2,
+    "h": 0.85,
     "align": "center",
-    "tone": "light"
+    "tone": "light",
+    "shade": 0.45
    }
   },
   {
@@ -211,12 +237,16 @@
    "uk": {
     "at": "bottom-center",
     "w": 5.8,
-    "h": 2.8
+    "h": 2.8,
+    "tone": "light"
    },
    "en": {
-    "at": "bottom-center",
-    "w": 5.8,
-    "h": 2.8
+    "at": "bottom-inner",
+    "x": 0.8,
+    "y": 4.42,
+    "w": 2.75,
+    "h": 3.7,
+    "tone": "light"
    }
   },
   {
@@ -227,15 +257,20 @@
    "kind": "story",
    "n": 8,
    "uk": {
-    "at": "top-center",
-    "w": 5.2,
-    "h": 3.4
+    "at": "bottom-outer",
+    "x": 0.45,
+    "y": 5.95,
+    "w": 7.25,
+    "h": 2.15,
+    "panel": true
    },
    "en": {
-    "at": "top-inner",
-    "w": 4.6,
-    "h": 3.6,
-    "tone": "light"
+    "at": "bottom-inner",
+    "x": 0.8,
+    "y": 4.75,
+    "w": 4.5,
+    "h": 3.35,
+    "panel": true
    }
   },
   {
@@ -246,15 +281,20 @@
    "kind": "story",
    "n": 9,
    "uk": {
-    "at": "middle-outer",
+    "at": "top-inner",
+    "x": 3.9,
+    "y": 0.38,
     "w": 3.8,
-    "h": 3.2
+    "h": 2.95,
+    "panel": true
    },
    "en": {
-    "at": "middle-outer",
-    "w": 3.8,
-    "h": 3.2,
-    "align": "right"
+    "at": "middle-inner",
+    "x": 0.8,
+    "y": 3.0,
+    "w": 3.45,
+    "h": 3.3,
+    "panel": true
    }
   },
   {
@@ -285,16 +325,22 @@
    "kind": "story",
    "n": 11,
    "uk": {
-    "at": "top-center",
-    "w": 4.4,
-    "h": 3.0,
-    "tone": "light"
+    "at": "top-inner",
+    "x": 3.95,
+    "y": 0.38,
+    "w": 3.75,
+    "h": 1.95,
+    "tone": "light",
+    "shade": 0.6
    },
    "en": {
-    "at": "top-center",
-    "w": 4.4,
-    "h": 3.0,
-    "tone": "light"
+    "at": "top-inner",
+    "x": 0.78,
+    "y": 0.38,
+    "w": 4.1,
+    "h": 1.95,
+    "tone": "light",
+    "shade": 0.6
    }
   },
   {

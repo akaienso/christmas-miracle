@@ -9,7 +9,8 @@
     "Owner decision 2026-12-08: the whole book is two-page spreads; each spread gets its own layout, with the text placed where it fits the picture rather than in a fixed spot. 40 printed pages (owner chose Plan Y on 2026-12-08; it was 38), see 'flatplan'.",
     "Spread rules (all story spreads): one picture runs across both facing pages, 17.25 x 8.75 in with bleed, about 2:1. Ukrainian is always set on the left page and English on the right page, so a reader always knows where to look; where on the page, and in what shape, changes from spread to spread and follows the picture. The text sits in a calm part of the picture (sky, wall, snow, tablecloth) that the picture is drawn to leave open; avoid boxes laid over busy art. Keep faces, hands and key objects at least 0.75 in from the fold (a glued paperback swallows the middle); keep text 0.75 in from the fold and 0.375 in from the trim. Each zone below is a design choice for the Illustrator and Layout to refine together; the story is told by the picture first.",
     "extra_pages and flatplan carry no locked text. They sit outside 'pages' so the text checks do not change; Layout places them.",
-    "Activity spreads (pages 30-33), added 2026-12-08 from the owner's two briefs; Plan Y applied the same day: Layout's card template (title panel, 8 riddle cards, picture about 60%) and the owner's art choices. Each has a scene, a composition, a place for each of the 8 hidden objects, text zones and a line-art note. All their words stay in Rob's two files; this file only points to them. Their intro paragraphs, notes and mini-glossary are on pages 34-36. Revised 2026-12-09 to the briefs as changed for Rob's 26 decisions: card names from the briefs, the church allowed on pp. 32-33, and each card on the same page as its object (Producer's default)."
+    "Activity spreads (pages 30-33), added 2026-12-08 from the owner's two briefs; Plan Y applied the same day: Layout's card template (title panel, 8 riddle cards, picture about 60%) and the owner's art choices. Each has a scene, a composition, a place for each of the 8 hidden objects, text zones and a line-art note. All their words stay in Rob's two files; this file only points to them. Their intro paragraphs, notes and mini-glossary are on pages 34-36. Revised 2026-12-09 to the briefs as changed for Rob's 26 decisions: card names from the briefs, the church allowed on pp. 32-33, and each card on the same page as its object (Producer's default).",
+    "Owner's rule 2026-12-09 (msg 4b2b501e), in his words: \"The story is the source of truth. If the story says town, then it's okay to leave it that way. We do not change a word of the story.\" So the story pages (and the wordless spread that grows out of them) stay a town (місто); the approved activity spreads pp. 30-33 stay a village scene."
   ],
   "extra_pages": [
     {
@@ -55,9 +56,10 @@
         26,
         27
       ],
-      "status": "owner approved",
+      "status": "owner approved; drawn art approved 2026-12-09 (\"7. yes\": his cover OK covers it, msg 4b2b501e)",
       "carries_locked_text": false,
-      "content": "Wordless spread after the last story spread: the view pulls out of the family's window to the whole town at night under the first star. The family's window glows (one of many); tiny carolers with their star walk down the street; the snow has stopped; the first star sits high in the left page sky, well clear of the fold. No text, no faces large enough to need detail. Design choice: it echoes the faint star in the memory window (spread 12-13) and the first star that by custom opens Sviat Vechir."
+      "content": "Wordless spread after the last story spread: the view pulls out of the family's window to the whole town at night under the first star. The family's window glows (one of many); tiny carolers with their star walk down the street; the snow has stopped; the first star sits high in the left page sky, well clear of the fold. No text, no faces large enough to need detail. Design choice: it echoes the faint star in the memory window (spread 12-13) and the first star that by custom opens Sviat Vechir.",
+      "place_rule": "Stays a town, like the story pages. Owner's rule 2026-12-09 (msg 4b2b501e), in his words: \"The story is the source of truth. If the story says town, then it's okay to leave it that way. We do not change a word of the story.\" So the story pages (and the wordless spread that grows out of them) stay a town (місто); the approved activity spreads pp. 30-33 stay a village scene."
     },
     {
       "id": "glossary",
@@ -75,11 +77,11 @@
         30,
         31
       ],
-      "status": "brief from the owner, revised to the owner's 26 decisions on 2026-12-09; Plan Y template; not approved",
+      "status": "owner approved 2026-12-09 (\"1. approved\", msg 4b2b501e): brief, plan and drawn art; Plan Y template",
       "carries_locked_text": false,
       "source": "1. rizdvyana-shukalka.md",
       "content": "Coloring seek-and-find spread 1: the Holy Supper (Свята Вечеря), indoors.",
-      "scene": "Inside a house in a Ukrainian village (село, not a town) on Christmas Eve, the moment the first star is up: the story's own family (the same characters as story page 11: olena, mama, tato and the wider family; see characters) at a long wooden table laid for the Holy Supper, in the setting 1. rizdvyana-shukalka.md §5 describes: painted clay stove (pich) with Petrykivka motifs, cross-stitch tablecloth and rushnyk, Kosiv-patterned bowls, the kutia bowl, a platter of varenyky, the braided kolach with a candle and no dough birds, the didukh as a sheaf of wheat (not braided) standing in the corner, and the frost-framed window onto snowy village houses with wattle fences and carolers holding an 8-pointed star. Clothes as §5 says: vyshyvankas and kersetky (design choice: kersetky on the women and girls). Hay on the floor under the table (owner's choice 2026-12-08; §5 still names a kylym rug, see open_questions). No caption and no new story event; it is simply the family at supper. Seen at the children's eye level so the floor under the table stays in view.",
+      "scene": "Inside a house in a Ukrainian village (село, not a town) on Christmas Eve, the moment the first star is up: the story's own family (the same characters as story page 11: olena, mama, tato and the wider family; see characters) at a long wooden table laid for the Holy Supper, in the setting 1. rizdvyana-shukalka.md §5 describes: painted clay stove (pich) with Petrykivka motifs, cross-stitch tablecloth and rushnyk, Kosiv-patterned bowls, the kutia bowl, a platter of varenyky, the braided kolach with a candle and no dough birds, the didukh as a sheaf of wheat (not braided) standing in the corner, and the frost-framed window onto snowy village houses with wattle fences and carolers holding an 8-pointed star. Clothes as §5 says: vyshyvankas and kersetky (design choice: kersetky on the women and girls). Hay on the floor under the table (owner's choice 2026-12-08, confirmed 2026-12-09; §5 now says hay too). No caption and no new story event; it is simply the family at supper. Seen at the children's eye level so the floor under the table stays in view.",
       "composition": "Activity template (Layout's plan, adopted by the owner with Plan Y on 2026-12-08; the same on both activity spreads so the game reads as a set): the picture runs full bleed across both pages; a title panel sits top left on the left page; 8 cards run along the bottom, 4 per page, each card on the same page as its hidden object (see card_placement). Both languages sit together, in the panel and on every card, because the child matches a picture to a card. The intro paragraph, the cultural notes and the mini-glossary are on the grown-up pages 34-36. Open picture: the band above the cards (top 56% of the spread) minus the title panel; every hidden object, face and key prop sits there, clear of the panel. Fold rule: no face, hand or hidden object within 0.75 in of the fold, which is x 45.65-54.35% of the 17.25 in spread (0.75 in = 4.35%). Scene (design choice): the painted stove on the left page under the title panel; the long table across the fold with its top at about 39-46% of the height and the hay under it just above the cards; the family seated along the far side, heads below the panel on the left page and freer on the right page, with nobody seated at the fold; the kolach with its lit candle on the right part of the table; the frosted window in the upper right with the village outside; the didukh sheaf in the right corner. At the fold only tablecloth embroidery, bowls and hay, as §5 asks.",
       "text_zones": [
         {
@@ -249,7 +251,7 @@
           "level": "medium (Playful Surprises)",
           "card_name": {
             "uk": "Різні шкарпетки",
-            "en": "Silly Socks",
+            "en": "Mismatched Socks",
             "source": "1. rizdvyana-shukalka.md §4 label (= §3 riddle title), copied exactly; the brief is the source"
           },
           "card_page": "right"
@@ -299,15 +301,12 @@
       ],
       "placement_note": "Placements follow §5 of the revised brief (left page, centre table, right page), moved into the open picture of the card template. Four objects on each page; the central coin sits on the right page. Riddle numbers are the §3 order; checklist rows and card names are the §4 order.",
       "line_art": "Coloring page: black outlines on white paper only. No gray, no shading, no solid black fills, no printed text in the picture. Bold, clean outlines with big closed shapes for ages 4-5 to color inside; finer geometric pattern detail only in backgrounds, borders and cloth (ages 6-7), as the brief's §5 asks. Hidden objects use the same line weight as everything around them, so a bolder outline never gives them away. Night sky drawn as outlined swirls and stars, not filled. Full-spread art 5175 x 2625 px (17.25 x 8.75 in at 300 dpi), line art kept sharp. The checklist icons are drawn first, so each hidden object in the scene matches its icon.",
-      "open_questions": [
-        "§5 of the revised brief still says 'Woven kylym rug under the table'; the art keeps hay, Rob's choice of 2026-12-08, which cultural note 3 also describes. Rob's words are unchanged; he may want that §5 line changed to match.",
-        "Place: the locked story says the family lives in a town (місто, page 2), and the story pages and wordless spread show a town. This spread and the caroling spread are a village, as the briefs and Rob's decisions say. Fine as a separate game scene, or should the activity house read as, say, babusia's village house? Owner's call; nothing in the story changes."
-      ],
+      "open_questions": [],
       "owner_choices": [
         {
           "what": "floor under the table",
-          "choice": "hay (not the kylym rug)",
-          "source": "Owner's choice 2026-12-08 (msg 0c86ceb2)"
+          "choice": "hay; the brief §5 now says hay too",
+          "source": "Owner's choice 2026-12-08 (msg 0c86ceb2); confirmed Rob 2026-12-09 (msg 4b2b501e), \"5. Hay\""
         },
         {
           "what": "bread",
@@ -353,6 +352,16 @@
           "what": "card order",
           "choice": "each card on the same page as its object",
           "source": "Producer's default 2026-12-09 (msg dd21fe02); Rob did not answer card order and can reverse it"
+        },
+        {
+          "what": "socks card name",
+          "choice": "Mismatched Socks, the English that matches Різні шкарпетки",
+          "source": "Rob 2026-12-09 (msg 4b2b501e), \"3. The English\""
+        },
+        {
+          "what": "place",
+          "choice": "the activity spreads stay a village scene; the story pages stay a town",
+          "source": "Rob 2026-12-09 (msg 4b2b501e), answer 6"
         }
       ],
       "text_rule": "All printed words come from 1. rizdvyana-shukalka.md exactly as written there. This storyboard points to them; the card names are copied only so the Illustrator and Layout can match objects to cards.",
@@ -400,10 +409,14 @@
           {
             "riddle": 8,
             "object": "socks",
-            "card": "Silly Socks"
+            "card": "Mismatched Socks"
           }
         ]
-      }
+      },
+      "closed_questions": [
+        "Rug or hay: hay. Rob 2026-12-09 (msg 4b2b501e), \"5. Hay\"; the brief §5 now says hay.",
+        "Town or village: Owner's rule 2026-12-09 (msg 4b2b501e), in his words: \"The story is the source of truth. If the story says town, then it's okay to leave it that way. We do not change a word of the story.\" So the story pages (and the wordless spread that grows out of them) stay a town (місто); the approved activity spreads pp. 30-33 stay a village scene."
+      ]
     },
     {
       "id": "activity-2",
@@ -411,7 +424,7 @@
         32,
         33
       ],
-      "status": "brief from the owner, revised to the owner's 26 decisions on 2026-12-09; Plan Y template; not approved",
+      "status": "owner approved 2026-12-09 (\"1. approved\", msg 4b2b501e): brief, plan and drawn art; Plan Y template",
       "carries_locked_text": false,
       "source": "2. rizdvyana-shukalka.md",
       "text_rule": "All printed words come from 2. rizdvyana-shukalka.md exactly as written there. This storyboard points to them; the card names are copied only so the Illustrator and Layout can match objects to cards.",
@@ -523,7 +536,8 @@
           "level": "easy (Clever Folklore)",
           "card_name": {
             "uk": "Міхоноша",
-            "en": "Sack Carrier",
+            "en": "Mikhonosha",
+            "en_style": "italic, a Ukrainian word in Latin letters, as set in the brief",
             "source": "2. rizdvyana-shukalka.md §4 label (= §3 riddle title), copied exactly; the brief is the source"
           },
           "card_page": "right"
@@ -637,8 +651,7 @@
       "placement_note": "Placements follow the §5 placement guide of the revised brief (upper sky, left page, right page), moved into the open picture of the card template. Four objects on each page. Riddle numbers are the §3 order; checklist rows and card names are the §4 order.",
       "line_art": "Coloring page: black outlines on white paper only. No gray, no shading, no solid black fills, no printed text in the picture. Bold, clean outlines with big closed shapes for ages 4-5 to color inside; finer geometric pattern detail only in backgrounds, borders and cloth (ages 6-7), as the brief's §5 asks. Hidden objects use the same line weight as everything around them, so a bolder outline never gives them away. Night sky drawn as outlined swirls and stars, not filled. Full-spread art 5175 x 2625 px (17.25 x 8.75 in at 300 dpi), line art kept sharp. The checklist icons are drawn first, so each hidden object in the scene matches its icon.",
       "open_questions": [
-        "Are the story's two children among the carolers? Until Rob says, the carolers are village children and adults, not the story's characters (design choice).",
-        "Place: the story pages are a town (locked text: місто), this spread is a village; see activity-1 open_questions."
+        "Are the story's two children among the carolers? Until Rob says, the carolers are village children and adults, not the story's characters (design choice)."
       ],
       "owner_choices": [
         {
@@ -680,6 +693,16 @@
           "what": "card order",
           "choice": "each card on the same page as its object",
           "source": "Producer's default 2026-12-09 (msg dd21fe02); Rob did not answer card order and can reverse it"
+        },
+        {
+          "what": "sack carrier card name",
+          "choice": "Mikhonosha, the Ukrainian word (Міхоноша), not an English name",
+          "source": "Rob 2026-12-09 (msg 4b2b501e), \"4. The Ukrainian word\""
+        },
+        {
+          "what": "place",
+          "choice": "the activity spreads stay a village scene; the story pages stay a town",
+          "source": "Rob 2026-12-09 (msg 4b2b501e), answer 6"
         }
       ],
       "card_placement": {
@@ -716,7 +739,7 @@
           {
             "riddle": 3,
             "object": "mekhonosha",
-            "card": "Sack Carrier"
+            "card": "Mikhonosha"
           },
           {
             "riddle": 4,
@@ -729,7 +752,10 @@
             "card": "Trident in the Star"
           }
         ]
-      }
+      },
+      "closed_questions": [
+        "Town or village: Owner's rule 2026-12-09 (msg 4b2b501e), in his words: \"The story is the source of truth. If the story says town, then it's okay to leave it that way. We do not change a word of the story.\" So the story pages (and the wordless spread that grows out of them) stay a town (місто); the approved activity spreads pp. 30-33 stay a village scene."
+      ]
     },
     {
       "id": "sviat-vechir-note",
@@ -1480,7 +1506,8 @@
       ],
       "content": "Title page",
       "kind": "title",
-      "note": "Story page 1 (locked title) with the English title under it."
+      "note": "Story page 1 (locked title) with the English title under it.",
+      "art_status": "title spot drawn; approved 2026-12-09 (\"7. yes\": his cover OK covers it, msg 4b2b501e)"
     },
     {
       "pages": [
@@ -1585,7 +1612,8 @@
       ],
       "content": "Wordless: the town at night under the first star",
       "kind": "wordless",
-      "note": "See extra_pages: wordless-first-star."
+      "note": "See extra_pages: wordless-first-star.",
+      "art_status": "drawn; approved 2026-12-09 (\"7. yes\", msg 4b2b501e)"
     },
     {
       "pages": [
@@ -1603,7 +1631,8 @@
       ],
       "content": "Find & color: Holy Supper",
       "kind": "activity",
-      "note": "Coloring seek-and-find, indoors in a village house, 8 hidden objects. Title panel top left, 8 riddle cards along the bottom, each on the same page as its object (Producer's default), picture about 60%. Words: 1. rizdvyana-shukalka.md. Plan: extra_pages activity-1."
+      "note": "Coloring seek-and-find, indoors in a village house, 8 hidden objects. Title panel top left, 8 riddle cards along the bottom, each on the same page as its object (Producer's default), picture about 60%. Words: 1. rizdvyana-shukalka.md. Plan: extra_pages activity-1.",
+      "art_status": "drawn; approved 2026-12-09 (\"1. approved\", msg 4b2b501e)"
     },
     {
       "pages": [
@@ -1612,7 +1641,8 @@
       ],
       "content": "Find & color: caroling",
       "kind": "activity",
-      "note": "Coloring seek-and-find, snowy village with wattle fences and a wooden tiered-roof church, 8 hidden objects. Same template; cards on the same page as their objects. Words: 2. rizdvyana-shukalka.md. Plan: extra_pages activity-2."
+      "note": "Coloring seek-and-find, snowy village with wattle fences and a wooden tiered-roof church, 8 hidden objects. Same template; cards on the same page as their objects. Words: 2. rizdvyana-shukalka.md. Plan: extra_pages activity-2.",
+      "art_status": "drawn; approved 2026-12-09 (\"1. approved\", msg 4b2b501e)"
     },
     {
       "pages": [

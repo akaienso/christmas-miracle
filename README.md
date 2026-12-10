@@ -12,6 +12,7 @@ The story also teaches holiday vocabulary: 23 words and phrases are set in **bol
 
 - [Status](#status)
 - [The book at a glance](#the-book-at-a-glance)
+- [Layout: spreads, picture first](#layout-spreads-picture-first)
 - [The one rule: the story text never changes](#the-one-rule-the-story-text-never-changes)
 - [How the book is made](#how-the-book-is-made)
 - [What is in this repository](#what-is-in-this-repository)
@@ -24,16 +25,44 @@ The story also teaches holiday vocabulary: 23 words and phrases are set in **bol
 
 ## Status
 
+*Last updated 2026-12-10.* **Where it stands:** all art is drawn and approved, and a full draft proof of the 40-page book is built and passes every text check. It is waiting for the owner's review. Nothing has been uploaded, published, printed or sent.
+
 | Stage | State |
 |---|---|
 | 1. Story locked, settings written | ✅ Done (2026-12-08) |
-| 2. Page plan and picture briefs | ✅ Text split approved (2026-12-08). Switched to spreads the same day; briefs being redone per spread |
-| 3. English translation | ⏳ Draft written and checked, waiting for a fluent reviewer |
-| 4. Character sheet, then page art | Waiting for the art style |
-| 5. Proof PDF | Not started |
-| 6. Final print files | Not started |
+| 2. Page plan and picture briefs | ✅ Done. The 40-page spread plan (Plan Y) was approved on 2026-12-08. The activity spreads (pp. 30–33) were updated with the owner's decisions on 2026-12-09 |
+| 3. English translation | ⏳ The story English is still a **draft**, waiting for a fluent reviewer and the owner's word choices (see open items). On the activity pages, a fluent reader approved all 10 Ukrainian items the owner sent for review (2026-12-09) |
+| 4. Character sheets and art | ✅ Approved. Art style 9 is locked: Ukrainian naive art, a tribute to Maria Prymachenko, not a copy. Approved art: the characters, story spreads pp. 6–25, cover, title spot (p. 3), wordless spread (pp. 26–27), activity spreads (pp. 30–33, as originally drawn) and the pattern pages (pp. 1 and 40) with 16 checklist icons. All 17 pictures have 300 dpi print files, made with the upscale method the owner chose (2026-12-09) |
+| 5. Proof PDF | ⏳ **Draft proof v2** built 2026-12-09: screen edition 41 pp., print edition 40 pp. All text checks pass. The owner is reviewing the text placement. pp. 2, 4–5 and 34–39 are still placeholders |
+| 6. Final print files | Not started. They wait for the owner to approve the proof. The cover wrap size waits for the final page count |
 
-The work log in [`log.md`](log.md) records every hand-off with its text-check result.
+### Latest text check (2026-12-10, on proof v2)
+
+```
+PASS storyboard: 189 words identical to the locked original
+PASS translation: all 11 pages have English text
+PASS html: 189 words identical to the locked original
+PASS pdf (screen edition): 41 pages, every Ukrainian page complete
+PASS pdf (print edition): 40 pages, every Ukrainian page complete
+```
+
+### Next steps
+
+1. The owner reviews draft proof v2 and names any pages where the text placement doesn't work.
+2. Layout moves the English on pp. 22–23 off the fireplace and fixes any page the owner names, then the text check runs again.
+3. The front and back matter text is written (see open items), then a new proof goes to the owner for approval.
+
+### Open items (owner's decisions)
+
+- Names, credits, bios, headshots, dedication, how-to-read and copyright text for pp. 2, 4–5 and 38–39
+- English word choices: the English title (*Christmas Miracle* or *A Christmas Miracle*), гірлянди, святковий, різдвяна випічка, мама, колядки, presents or gifts, tangerines or mandarins
+- A fluent reviewer for the story English
+- Olena's age (drawn at about 26; the storyboard says about 30) and the spelling Olena or Elena
+- Premium color ink for print, and whether the activity answer keys are printed
+- Links for the free language tools page (p. 37)
+- The license, and whether this repository stays public
+
+Proofs, art and print files are kept outside this public repository. The work log in [`log.md`](log.md) records every hand-off with its text-check result.
 
 ## The book at a glance
 
@@ -46,7 +75,7 @@ The work log in [`log.md`](log.md) records every hand-off with its text-check re
 | Readers | Ages 4 to 7, read aloud by a grown-up |
 | Font | [Andika](https://software.sil.org/andika/) (SIL), designed for beginning readers, with full Cyrillic |
 | Back matter | Picture dictionary: *Словничок · Little Dictionary* |
-| Art style | To be decided |
+| Art style | Style 9: Ukrainian naive art, a tribute to Maria Prymachenko, not a copy (locked by the owner) |
 | Story length | A title and 9 paragraphs, 189 words in all (title included) |
 
 All of these live in [`settings.json`](settings.json), which every later step reads.
@@ -94,7 +123,7 @@ The owner wrote both activity spreads: headers, intro, rhyming riddles, a pictur
 
 Each activity spread carries the title, the "find all 8" line and 8 cards, one per hidden object, each with its picture, a checkbox, the label and the riddle in both languages. The intro paragraphs, cultural notes and mini-glossary print on pages 34–36, so the coloring picture keeps about 60% of the spread.
 
-Owner's art choices (2026-12-08): the angel has a halo, the snowman wears an embroidered scarf, the bunny's ears show, there is hay on the floor under the supper table, the kolach is the braided Christmas kolach, and the story's own family sits at the Holy Supper table. The church roof and the goat at the window are still open.
+Owner's art choices (2026-12-08): the angel has a halo, the snowman wears an embroidered scarf, the bunny's ears show, there is hay on the floor under the supper table, the kolach is the braided Christmas kolach, and the story's own family sits at the Holy Supper table. Settled on 2026-12-09: a wooden church with a tiered roof, the goat at the window, and the card names *Mismatched Socks* and *Mikhonosha*. The full list of the owner's 26 activity decisions is in [`Activity Brief decisions.md`](<Activity Brief decisions.md>).
 
 These are the owner's own text, in both languages. The team does not edit them. Anything that looks off (a clue that differs between the languages, a line that doesn't rhyme, a cultural detail worth checking) is reported to the owner, who decides.
 
@@ -154,8 +183,10 @@ flowchart TD
 | `settings.json` | Title, edition, page size, age, font, art style, credits | Production lead |
 | `storyboard.json` | Page breaks, page text, picture briefs, characters and places | Storyboard |
 | `translation.json` | English per page, English title, glossary, review status | Translation |
-| `art/`, `art.json` | Character sheets, page art, cover, and how each was made | Illustration |
-| `build/` | Layout HTML, PDFs, page map, proof notes | Layout |
+| `1. rizdvyana-shukalka.md`, `2. rizdvyana-shukalka.md` | The owner's two activity-spread briefs | The owner (the Translator applies the owner's decisions) |
+| `Activity Brief decisions.md` | The owner's 26 decisions on the activity briefs | The owner |
+| `art.json` | Record of every picture: status, approvals, how it was made, print size and checksums. The picture files themselves are kept outside this public repository | Illustration |
+| `build/` | Layout plan (`layout.json`), the book HTML, and the page map. PDFs and fonts are kept outside git | Layout |
 | `log.md` | One dated line per hand-off, with its check result. Append only | Everyone |
 
 Each file has one owner. If something in a file looks wrong, tell its owner (or open an issue) rather than editing it.

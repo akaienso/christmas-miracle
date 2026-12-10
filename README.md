@@ -25,7 +25,7 @@ The story also teaches holiday vocabulary: 23 words and phrases are set in **bol
 
 ## Status
 
-*Last updated 2026-12-10.* **Where it stands:** all art is drawn and approved. Draft proof v3 (screen edition) is built and passes every text check: the title no longer carries the 🎄, and the English on pp. 22–23 now sits on a soft panel. A typeface specimen with three handwriting-style candidates is waiting for the owner's pick; the print edition is rebuilt after that choice. Nothing has been uploaded, published, printed or sent.
+*Last updated 2026-12-10.* **Where it stands:** all art is drawn and approved. The owner picked **Shantell Sans** as the book's typeface, and draft proof v4 is built in both editions (screen and print) at unchanged type sizes. Every text check passes. Proof v4 is waiting for the owner's review. Nothing has been uploaded, published, printed or sent.
 
 | Stage | State |
 |---|---|
@@ -33,10 +33,10 @@ The story also teaches holiday vocabulary: 23 words and phrases are set in **bol
 | 2. Page plan and picture briefs | ✅ Done. The 40-page spread plan (Plan Y) was approved on 2026-12-08. The activity spreads (pp. 30–33) were updated with the owner's decisions on 2026-12-09 |
 | 3. English translation | ⏳ The story English is still a **draft**, waiting for a fluent reviewer and the owner's word choices (see open items). On the activity pages, a fluent reader approved all 10 Ukrainian items the owner sent for review (2026-12-09) |
 | 4. Character sheets and art | ✅ Approved. Art style 9 is locked: Ukrainian naive art, a tribute to Maria Prymachenko, not a copy. Approved art: the characters, story spreads pp. 6–25, cover, title spot (p. 3), wordless spread (pp. 26–27), activity spreads (pp. 30–33, as originally drawn) and the pattern pages (pp. 1 and 40) with 16 checklist icons. All 17 pictures have 300 dpi print files, made with the upscale method the owner chose (2026-12-09) |
-| 5. Proof PDF | ⏳ **Draft proof v3** built 2026-12-10, screen edition 41 pp.: title without the 🎄 (owner's ruling), English on pp. 22–23 made legible, darker patches on pp. 16–17. All text checks pass. The print edition waits for the owner's typeface choice. pp. 2, 4–5 and 34–39 are still placeholders. Proof v2 (2026-12-09) is kept for comparison |
+| 5. Proof PDF | ⏳ **Draft proof v4** built 2026-12-10 in both editions (screen 41 pp., print 40 pp.), set in Shantell Sans at unchanged type sizes. Some text boxes were widened or moved to fit. On pp. 32–33 the coloring picture is scaled to 90% (no crop, no art change) so all 8 riddle cards keep 12 pt. All text checks pass. pp. 2, 4–5 and 34–39 are still placeholders. Proofs v2 and v3 are kept for comparison |
 | 6. Final print files | Not started. They wait for the owner to approve the proof. The cover wrap size waits for the final page count |
 
-### Latest text check (2026-12-10, on proof v3)
+### Latest text check (2026-12-10, on proof v4)
 
 ```
 PASS storyboard: 189 words identical to the locked original
@@ -44,20 +44,19 @@ PASS translation: all 11 pages have English text
 NOTE html: owner-approved omission from the printed title: '🎄' (approved by Rob, 2026-12-10)
 PASS html: 188 words identical to the locked original
 PASS pdf (screen edition): 41 pages, every Ukrainian page complete
+PASS pdf (print edition): 40 pages, every Ukrainian page complete
 ```
 
 The html count is 188 because the 🎄 counts as a "word" in the locked text and the owner ruled it out of the printed title. The check allows exactly that one omission (recorded in `settings.json` as `print_omissions`) and fails on any other change. The locked source and `storyboard.json` still keep the 🎄.
 
 ### Next steps
 
-1. The owner picks a typeface from the specimen (Andika, Playpen Sans, Shantell Sans or Balsamiq Sans).
-2. Layout sets the book in that typeface, adjusts any text box that needs it, and rebuilds both editions; the text check runs again.
-3. The owner reviews the proof and names any pages that still don't work.
-4. The front and back matter text is written (see open items), then a new proof goes to the owner for approval.
+1. The owner reviews proof v4, including the layout changes on pp. 32–33 and the English box on p. 17, and names any pages that still don't work.
+2. The front and back matter text is written (see open items), then a new proof goes to the owner for approval.
 
 ### Open items (owner's decisions)
 
-- The typeface: Andika (current) or one of the three handwriting-style candidates in the v3 specimen
+- Proof v4 review: the 90% coloring picture on pp. 32–33, and the English on p. 17 now touching the edge of Olena's coat
 - Names, credits, bios, headshots, dedication, how-to-read and copyright text for pp. 2, 4–5 and 38–39
 - English word choices: the English title (*Christmas Miracle* or *A Christmas Miracle*), гірлянди, святковий, різдвяна випічка, мама, колядки, presents or gifts, tangerines or mandarins
 - A fluent reviewer for the story English
@@ -77,7 +76,7 @@ Proofs, art and print files are kept outside this public repository. The work lo
 | Page size | 8.5 × 8.5 in square. For print, bleed goes on the top, bottom and outside edge only (8.625 × 8.75 in per page) |
 | Authors | Two: the Ukrainian language tutor who wrote the story, and the English-speaking American who worked with the author on the English |
 | Readers | Ages 4 to 7, read aloud by a grown-up |
-| Font | [Andika](https://software.sil.org/andika/) (SIL), designed for beginning readers, with full Cyrillic. Under review: the owner asked for something closer to handwriting; candidates are Playpen Sans, Shantell Sans and Balsamiq Sans (all SIL OFL, full Ukrainian checked in the font files) |
+| Font | [Shantell Sans](https://shantellsans.com/), a warm, marker-style hand by artist Shantell Martin with Arrow Type (Stephen Nixon); Cyrillic credited to Anya Danilova. SIL OFL 1.1, full Ukrainian checked in the font files. The owner's pick (2026-12-10), replacing Andika |
 | Back matter | Picture dictionary: *Словничок · Little Dictionary* |
 | Art style | Style 9: Ukrainian naive art, a tribute to Maria Prymachenko, not a copy (locked by the owner) |
 | Story length | A title and 9 paragraphs, 189 words in all (title included) |
@@ -173,7 +172,7 @@ flowchart TD
 2. **Page plan.** The story is split into read-aloud pages, a few sentences each, at natural pauses for a young listener. Each page gets a picture brief: the moment to show, who is in it, the place, the mood and the composition. A character and place list keeps Olena, her family, the market and the house looking the same on every page. **Gate:** the owner approves the plan before any art is made, because art costs money.
 3. **Translation.** A faithful, read-aloud American English version is written page by page, with the matching vocabulary words in bold and a glossary for the Little Dictionary. It stays marked **draft** until a fluent Ukrainian–English reader named by the owner approves it. A bilingual book does not go to print with a draft translation.
 4. **Art.** First a cost estimate, then the main character sheet, approved before any page art, so Olena looks the same throughout. Then the page art and the cover.
-5. **Layout.** Pages are set in Andika at 8.5 × 8.5 in with bleed: a screen PDF for reading and a print PDF for the printer. Every text check must pass before the proof is shown. **Gate:** the owner approves the proof.
+5. **Layout.** Pages are set in Shantell Sans at 8.5 × 8.5 in with bleed: a screen PDF for reading and a print PDF for the printer. Every text check must pass before the proof is shown. **Gate:** the owner approves the proof.
 6. **Print files.** Only after proof approval are files called final. Nothing is uploaded to a printer or store, published or sent to anyone without the owner's explicit go.
 
 ## What is in this repository
@@ -227,10 +226,10 @@ Help is welcome, especially from people who read both Ukrainian and English.
 - **Story:** [author name], Ukrainian language tutor
 - **English text:** [co-author name], with the author
 - **Illustrations:** [to be added]
-- **Font:** Andika, by SIL International, under the SIL Open Font License 1.1
+- **Font:** Shantell Sans, by Shantell Martin with Arrow Type (Cyrillic credited to Anya Danilova), under the SIL Open Font License 1.1
 
 ## License
 
 **All rights reserved** for now. A license for the story, the translation and the art has not been chosen yet. Until one is added here, please do not copy, reprint or redistribute the text or images. You are welcome to read the files, open issues and suggest changes.
 
-The Andika font is © SIL International and is used under the [SIL Open Font License 1.1](https://openfontlicense.org/).
+The Shantell Sans font is © 2022 The Shantell Sans Project Authors and is used under the [SIL Open Font License 1.1](https://openfontlicense.org/).

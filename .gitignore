@@ -2,3 +2,6 @@
 __pycache__/
 *.pyc
 .venv/
+
+# Art and PDFs never go in this public repo
+*.pdf

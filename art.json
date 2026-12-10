@@ -7,8 +7,8 @@
   "files_location": "Art is kept OUT of this public repo, in /Users/rmoore/OpenBot/Shared/picture-book-previews/rizdviane-dyvo/ (owner rule: no art in the repo).",
   "budget": {
     "approved_paper_units": 70,
-    "used": 68,
-    "left": 2,
+    "used": 69,
+    "left": 1,
     "rule": "Raise by 10 at a time when needed; stay in Paper, no engine switch (owner, msg c11defcf, 2026-12-08)",
     "raises": [
       "2026-12-09: 50 to 60 for the village cover redraw (standing rule: raise by 10 with a note for the owner)",
@@ -606,6 +606,48 @@
       "answer_key": "/Users/rmoore/OpenBot/Shared/picture-book-previews/rizdviane-dyvo/pages/p32-33-answer-key.png",
       "note": "Third try: same strip method as pp. 30-31. Hand fix in pages/ only: picture moved 12 px right so the angel's face clears the fold band. Open: the title panel covers the moon-stealing imp and the roof cat. Boyko-style tiered wooden church, no domes.",
       "approved": "Rob, 2026-12-09 (\"1. approved\", msg 4b2b501e): as in pages/"
+    },
+    {
+      "id": "pattern-p01",
+      "kind": "pattern",
+      "pages": "1",
+      "file": "/Users/rmoore/OpenBot/Shared/picture-book-previews/rizdviane-dyvo/pages/p01.png",
+      "model": "openai-gpt-image-2-6",
+      "reference_nodes": [],
+      "units": 1,
+      "prompt": "A full-page endpaper pattern for a Ukrainian picture book: traditional Ukrainian vyshyvka cross-stitch embroidery, covering the whole square edge to edge as an all-over repeating pattern, like a wide embroidered rushnyk cloth seen flat from above. Geometric counted cross-stitch built from small square stitches, in two colors only, deep red and black, on warm off-white linen with a faint woven texture. Motifs in neat rows: large eight-pointed stars, the tree of life with symmetrical branches and little birds, small rhombuses with hooks, and narrow border bands of zigzags between the rows. Holiday-friendly and festive, calm and balanced, symmetrical. Hand-made feel: slightly uneven stitches and a softly painted, hand-done quality, matching a bright naive Ukrainian village-painting picture book. The pattern runs off all four edges so the page can be trimmed anywhere; no frame, no border box, no empty middle. Only traditional Ukrainian cross-stitch motifs. No people, no faces, no animals other than tiny geometric stitched birds. No text, letters, numbers or signs anywhere in the image.",
+      "shows": "Opening endpaper: all-over vyshyvka cross-stitch in red and black on linen; rows of eight-pointed stars, tree of life with paired birds, rhombus and zigzag bands; no text.",
+      "status": "draft",
+      "date": "2026-12-09",
+      "note": "1024 px square, not upscaled. Motif needs a Ukrainian speaker's OK (storyboard pattern-pages). Contact image: pattern-pages-contact.png."
+    },
+    {
+      "id": "pattern-p40",
+      "kind": "pattern",
+      "pages": "40",
+      "file": "/Users/rmoore/OpenBot/Shared/picture-book-previews/rizdviane-dyvo/pages/p40.png",
+      "model": "none",
+      "reference_nodes": [],
+      "units": 0,
+      "prompt": "",
+      "shows": "Closing endpaper: the page 1 embroidery, mirrored left to right.",
+      "status": "draft",
+      "date": "2026-12-09",
+      "note": "mirrored copy of p01, by hand. The pattern is nearly symmetric, so it looks almost the same as page 1."
+    },
+    {
+      "id": "activity-icons",
+      "kind": "icons",
+      "pages": "30-33",
+      "file": "/Users/rmoore/OpenBot/Shared/picture-book-previews/rizdviane-dyvo/pages/icons/",
+      "model": "none",
+      "reference_nodes": [],
+      "units": 0,
+      "prompt": "",
+      "shows": "16 checklist icons, one per hidden object, black line on transparent background, cut by hand from the approved spreads p30-31.png and p32-33.png; contact sheet icons-contact.png.",
+      "status": "draft",
+      "date": "2026-12-09",
+      "note": "Files in icons/: christmas-spider.png, mischievous-imp.png, goat-caroler.png, sneaky-cat.png, happy-spoon.png, mismatched-socks.png, lucky-coin.png, hidden-star.png, vertep-angel.png, moon-stealing-imp.png, mikhonosha.png, snowman-in-an-embroidered-scarf.png, bunny-in-the-snowdrift.png, cat-on-the-thatched-roof.png, heart-in-the-snow.png, trident-in-the-star.png. 512 px each, not upscaled. lucky-coin is soft: the coin is about 20 px wide in the spread."
     }
   ],
   "olena_look": "Changed by the owner on 2026-12-08 (msg cbe1173c): Olena is 26, abstractly reminiscent of the author, not a portrait. Dark chestnut-brown hair in one long braid, grey-green eyes with long dark lashes, strong dark brows, gentle close-lipped smile that opens into a wide laugh, and freckles that are very very faint or absent (owner, msg 921e6343): if shown, only a barely visible light dusting high on her RIGHT cheek, never dark dots. Page prompts must say this, and any dark freckles get softened by hand. The author's photos were described in words only; they were never sent to Paper or any other service and are not stored in the book folder. Little Olena (age 6) should share the same dark chestnut braid, eyes and freckles.",

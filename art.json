@@ -617,9 +617,10 @@
       "units": 1,
       "prompt": "A full-page endpaper pattern for a Ukrainian picture book: traditional Ukrainian vyshyvka cross-stitch embroidery, covering the whole square edge to edge as an all-over repeating pattern, like a wide embroidered rushnyk cloth seen flat from above. Geometric counted cross-stitch built from small square stitches, in two colors only, deep red and black, on warm off-white linen with a faint woven texture. Motifs in neat rows: large eight-pointed stars, the tree of life with symmetrical branches and little birds, small rhombuses with hooks, and narrow border bands of zigzags between the rows. Holiday-friendly and festive, calm and balanced, symmetrical. Hand-made feel: slightly uneven stitches and a softly painted, hand-done quality, matching a bright naive Ukrainian village-painting picture book. The pattern runs off all four edges so the page can be trimmed anywhere; no frame, no border box, no empty middle. Only traditional Ukrainian cross-stitch motifs. No people, no faces, no animals other than tiny geometric stitched birds. No text, letters, numbers or signs anywhere in the image.",
       "shows": "Opening endpaper: all-over vyshyvka cross-stitch in red and black on linen; rows of eight-pointed stars, tree of life with paired birds, rhombus and zigzag bands; no text.",
-      "status": "draft",
+      "status": "approved",
       "date": "2026-12-09",
-      "note": "1024 px square, not upscaled. Motif needs a Ukrainian speaker's OK (storyboard pattern-pages). Contact image: pattern-pages-contact.png."
+      "note": "1024 px square, not upscaled. Approved by the owner as drawn, with the tree-of-life birds. Contact image: pattern-pages-contact.png.",
+      "approved": "Rob, 2026-12-09 (\"OK to the Patterns Pages, OK to the Icons.\", msg 28424092)"
     },
     {
       "id": "pattern-p40",
@@ -631,9 +632,10 @@
       "units": 0,
       "prompt": "",
       "shows": "Closing endpaper: the page 1 embroidery, mirrored left to right.",
-      "status": "draft",
+      "status": "approved",
       "date": "2026-12-09",
-      "note": "mirrored copy of p01, by hand. The pattern is nearly symmetric, so it looks almost the same as page 1."
+      "note": "mirrored copy of p01, by hand. The pattern is nearly symmetric, so it looks almost the same as page 1.",
+      "approved": "Rob, 2026-12-09 (\"OK to the Patterns Pages, OK to the Icons.\", msg 28424092)"
     },
     {
       "id": "activity-icons",
@@ -645,9 +647,10 @@
       "units": 0,
       "prompt": "",
       "shows": "16 checklist icons, one per hidden object, black line on transparent background, cut by hand from the approved spreads p30-31.png and p32-33.png; contact sheet icons-contact.png.",
-      "status": "draft",
+      "status": "approved",
       "date": "2026-12-09",
-      "note": "Files in icons/: christmas-spider.png, mischievous-imp.png, goat-caroler.png, sneaky-cat.png, happy-spoon.png, mismatched-socks.png, lucky-coin.png, hidden-star.png, vertep-angel.png, moon-stealing-imp.png, mikhonosha.png, snowman-in-an-embroidered-scarf.png, bunny-in-the-snowdrift.png, cat-on-the-thatched-roof.png, heart-in-the-snow.png, trident-in-the-star.png. 512 px each, not upscaled. lucky-coin is soft: the coin is about 20 px wide in the spread."
+      "note": "Files in icons/: christmas-spider.png, mischievous-imp.png, goat-caroler.png, sneaky-cat.png, happy-spoon.png, mismatched-socks.png, lucky-coin.png, hidden-star.png, vertep-angel.png, moon-stealing-imp.png, mikhonosha.png, snowman-in-an-embroidered-scarf.png, bunny-in-the-snowdrift.png, cat-on-the-thatched-roof.png, heart-in-the-snow.png, trident-in-the-star.png. 512 px each, not upscaled. lucky-coin is soft: the coin is about 20 px wide in the spread. The heart, hidden star and happy spoon are slightly soft too (small in the spread); mikhonosha.png includes part of the girl beside him, as they overlap in the spread. The owner approved all 16 as they are.",
+      "approved": "Rob, 2026-12-09 (\"OK to the Patterns Pages, OK to the Icons.\", msg 28424092)"
     }
   ],
   "olena_look": "Changed by the owner on 2026-12-08 (msg cbe1173c): Olena is 26, abstractly reminiscent of the author, not a portrait. Dark chestnut-brown hair in one long braid, grey-green eyes with long dark lashes, strong dark brows, gentle close-lipped smile that opens into a wide laugh, and freckles that are very very faint or absent (owner, msg 921e6343): if shown, only a barely visible light dusting high on her RIGHT cheek, never dark dots. Page prompts must say this, and any dark freckles get softened by hand. The author's photos were described in words only; they were never sent to Paper or any other service and are not stored in the book folder. Little Olena (age 6) should share the same dark chestnut braid, eyes and freckles.",
@@ -663,5 +666,384 @@
     "sister_daughter": 5,
     "note": "Approved by the owner (msg 83984ba3). The storyboard bible still says a younger sister about 30; Storyboarder to update it."
   },
-  "olena_child_hair": "two dark chestnut braids with red ribbons (owner, msg 83984ba3); grown Olena has one braid"
+  "olena_child_hair": "two dark chestnut braids with red ribbons (owner, msg 83984ba3); grown Olena has one braid",
+  "upscale_list": {
+    "status": "planned, nothing upscaled yet",
+    "source": "Layout box sizes (msg channel-result-8b1e3dd3, part 3), adopted by the Producer (msg f5a0063f)",
+    "basis": "Each box is the size the whole file is drawn at on the page (art filled to the 8.75 in bleed height with no stretch); targets are that box at 300 dpi. Trim 8.5 x 8.5 in, bleed 0.125 in on top, bottom and outside edge.",
+    "files": [
+      {
+        "file": "pages/cover.png",
+        "pages": "cover",
+        "kind": "cover",
+        "current_px": "1456 x 720",
+        "box_in": "17.694 x 8.75",
+        "target_px_300dpi": "5309 x 2625",
+        "scale_needed": "x3.65",
+        "what_shows": "17.344 x 8.75 in wrap (40 pp), 0.175 in trimmed off each outer side",
+        "note": "Recheck when the interior is final: the spine width follows the page count."
+      },
+      {
+        "file": "pages/p01.png",
+        "pages": "1",
+        "kind": "pattern",
+        "current_px": "1024 x 1024",
+        "box_in": "8.75 x 8.75",
+        "target_px_300dpi": "2625 x 2625",
+        "scale_needed": "x2.56",
+        "what_shows": "8.625 x 8.75 in page"
+      },
+      {
+        "file": "pages/p03-title-spot.png",
+        "pages": "3",
+        "kind": "title spot",
+        "current_px": "1024 x 1024",
+        "box_in": "4.25 x 4.25",
+        "target_px_300dpi": "1275 x 1275",
+        "scale_needed": "x1.25",
+        "what_shows": "whole file"
+      },
+      {
+        "file": "pages/p06-07.png",
+        "pages": "6-7",
+        "kind": "story spread",
+        "current_px": "1456 x 720",
+        "box_in": "17.694 x 8.75",
+        "target_px_300dpi": "5309 x 2625",
+        "scale_needed": "x3.65",
+        "what_shows": "17.25 x 8.75 in spread, 0.222 in trimmed off each outer side"
+      },
+      {
+        "file": "pages/p08-09.png",
+        "pages": "8-9",
+        "kind": "story spread",
+        "current_px": "1456 x 720",
+        "box_in": "17.694 x 8.75",
+        "target_px_300dpi": "5309 x 2625",
+        "scale_needed": "x3.65",
+        "what_shows": "17.25 x 8.75 in spread, 0.222 in trimmed off each outer side"
+      },
+      {
+        "file": "pages/p10-11.png",
+        "pages": "10-11",
+        "kind": "story spread",
+        "current_px": "1456 x 720",
+        "box_in": "17.694 x 8.75",
+        "target_px_300dpi": "5309 x 2625",
+        "scale_needed": "x3.65",
+        "what_shows": "17.25 x 8.75 in spread, 0.222 in trimmed off each outer side"
+      },
+      {
+        "file": "pages/p12-13.png",
+        "pages": "12-13",
+        "kind": "story spread",
+        "current_px": "1456 x 720",
+        "box_in": "17.694 x 8.75",
+        "target_px_300dpi": "5309 x 2625",
+        "scale_needed": "x3.65",
+        "what_shows": "17.25 x 8.75 in spread, 0.222 in trimmed off each outer side"
+      },
+      {
+        "file": "pages/p14-15.png",
+        "pages": "14-15",
+        "kind": "story spread",
+        "current_px": "1456 x 720",
+        "box_in": "17.694 x 8.75",
+        "target_px_300dpi": "5309 x 2625",
+        "scale_needed": "x3.65",
+        "what_shows": "17.25 x 8.75 in spread, 0.222 in trimmed off each outer side"
+      },
+      {
+        "file": "pages/p16-17.png",
+        "pages": "16-17",
+        "kind": "story spread",
+        "current_px": "1456 x 720",
+        "box_in": "17.694 x 8.75",
+        "target_px_300dpi": "5309 x 2625",
+        "scale_needed": "x3.65",
+        "what_shows": "17.25 x 8.75 in spread, 0.222 in trimmed off each outer side"
+      },
+      {
+        "file": "pages/p18-19.png",
+        "pages": "18-19",
+        "kind": "story spread",
+        "current_px": "1456 x 720",
+        "box_in": "17.694 x 8.75",
+        "target_px_300dpi": "5309 x 2625",
+        "scale_needed": "x3.65",
+        "what_shows": "17.25 x 8.75 in spread, 0.222 in trimmed off each outer side"
+      },
+      {
+        "file": "pages/p20-21.png",
+        "pages": "20-21",
+        "kind": "story spread",
+        "current_px": "1456 x 720",
+        "box_in": "17.694 x 8.75",
+        "target_px_300dpi": "5309 x 2625",
+        "scale_needed": "x3.65",
+        "what_shows": "17.25 x 8.75 in spread, 0.222 in trimmed off each outer side"
+      },
+      {
+        "file": "pages/p22-23.png",
+        "pages": "22-23",
+        "kind": "story spread",
+        "current_px": "1456 x 720",
+        "box_in": "17.694 x 8.75",
+        "target_px_300dpi": "5309 x 2625",
+        "scale_needed": "x3.65",
+        "what_shows": "17.25 x 8.75 in spread, 0.222 in trimmed off each outer side"
+      },
+      {
+        "file": "pages/p24-25.png",
+        "pages": "24-25",
+        "kind": "story spread",
+        "current_px": "1456 x 720",
+        "box_in": "17.694 x 8.75",
+        "target_px_300dpi": "5309 x 2625",
+        "scale_needed": "x3.65",
+        "what_shows": "17.25 x 8.75 in spread, 0.222 in trimmed off each outer side"
+      },
+      {
+        "file": "pages/p26-27.png",
+        "pages": "26-27",
+        "kind": "wordless spread",
+        "current_px": "1456 x 720",
+        "box_in": "17.694 x 8.75",
+        "target_px_300dpi": "5309 x 2625",
+        "scale_needed": "x3.65",
+        "what_shows": "17.25 x 8.75 in spread, 0.222 in trimmed off each outer side"
+      },
+      {
+        "file": "pages/p30-31.png",
+        "pages": "30-31",
+        "kind": "activity line art",
+        "current_px": "1456 x 720",
+        "box_in": "16.103 x 7.963",
+        "target_px_300dpi": "4831 x 2389",
+        "scale_needed": "x3.32",
+        "what_shows": "whole file, at 91% above the title band and cards",
+        "note": "Line art: upscale with a sharp, line-preserving method; it must stay pure black on white."
+      },
+      {
+        "file": "pages/p30-31-answer-key.png",
+        "pages": "no page yet",
+        "kind": "answer key line art",
+        "current_px": "1456 x 720",
+        "box_in": "none",
+        "target_px_300dpi": "none",
+        "scale_needed": "none",
+        "what_shows": "not placed in the 40-page plan",
+        "note": "No page yet, not upscaled. Line art: upscale with a sharp, line-preserving method; it must stay pure black on white. If it gets a page, Layout gives its box."
+      },
+      {
+        "file": "pages/p32-33.png",
+        "pages": "32-33",
+        "kind": "activity line art",
+        "current_px": "1456 x 720",
+        "box_in": "14.863 x 7.35",
+        "target_px_300dpi": "4459 x 2205",
+        "scale_needed": "x3.06",
+        "what_shows": "whole file, at 84% above the title band and cards",
+        "note": "Line art: upscale with a sharp, line-preserving method; it must stay pure black on white."
+      },
+      {
+        "file": "pages/p32-33-answer-key.png",
+        "pages": "no page yet",
+        "kind": "answer key line art",
+        "current_px": "1456 x 720",
+        "box_in": "none",
+        "target_px_300dpi": "none",
+        "scale_needed": "none",
+        "what_shows": "not placed in the 40-page plan",
+        "note": "No page yet, not upscaled. Line art: upscale with a sharp, line-preserving method; it must stay pure black on white. If it gets a page, Layout gives its box."
+      },
+      {
+        "file": "pages/p40.png",
+        "pages": "40",
+        "kind": "pattern",
+        "current_px": "1024 x 1024",
+        "box_in": "8.75 x 8.75",
+        "target_px_300dpi": "2625 x 2625",
+        "scale_needed": "x2.56",
+        "what_shows": "8.625 x 8.75 in page",
+        "note": "Mirror of p01; same treatment."
+      },
+      {
+        "file": "pages/icons/bunny-in-the-snowdrift.png",
+        "pages": "30-33",
+        "kind": "checklist icon",
+        "current_px": "512 x 512",
+        "box_in": "0.55 x 0.55",
+        "target_px_300dpi": "none",
+        "scale_needed": "none",
+        "what_shows": "whole file on its riddle card",
+        "note": "No upscale: 512 px in a 0.55 in box is 930 dpi already. Detail is limited because they were cut from 1456 px spreads."
+      },
+      {
+        "file": "pages/icons/cat-on-the-thatched-roof.png",
+        "pages": "30-33",
+        "kind": "checklist icon",
+        "current_px": "512 x 512",
+        "box_in": "0.55 x 0.55",
+        "target_px_300dpi": "none",
+        "scale_needed": "none",
+        "what_shows": "whole file on its riddle card",
+        "note": "No upscale: 512 px in a 0.55 in box is 930 dpi already. Detail is limited because they were cut from 1456 px spreads."
+      },
+      {
+        "file": "pages/icons/christmas-spider.png",
+        "pages": "30-33",
+        "kind": "checklist icon",
+        "current_px": "512 x 512",
+        "box_in": "0.55 x 0.55",
+        "target_px_300dpi": "none",
+        "scale_needed": "none",
+        "what_shows": "whole file on its riddle card",
+        "note": "No upscale: 512 px in a 0.55 in box is 930 dpi already. Detail is limited because they were cut from 1456 px spreads."
+      },
+      {
+        "file": "pages/icons/goat-caroler.png",
+        "pages": "30-33",
+        "kind": "checklist icon",
+        "current_px": "512 x 512",
+        "box_in": "0.55 x 0.55",
+        "target_px_300dpi": "none",
+        "scale_needed": "none",
+        "what_shows": "whole file on its riddle card",
+        "note": "No upscale: 512 px in a 0.55 in box is 930 dpi already. Detail is limited because they were cut from 1456 px spreads."
+      },
+      {
+        "file": "pages/icons/happy-spoon.png",
+        "pages": "30-33",
+        "kind": "checklist icon",
+        "current_px": "512 x 512",
+        "box_in": "0.55 x 0.55",
+        "target_px_300dpi": "none",
+        "scale_needed": "none",
+        "what_shows": "whole file on its riddle card",
+        "note": "No upscale: 512 px in a 0.55 in box is 930 dpi already. Detail is limited because they were cut from 1456 px spreads."
+      },
+      {
+        "file": "pages/icons/heart-in-the-snow.png",
+        "pages": "30-33",
+        "kind": "checklist icon",
+        "current_px": "512 x 512",
+        "box_in": "0.55 x 0.55",
+        "target_px_300dpi": "none",
+        "scale_needed": "none",
+        "what_shows": "whole file on its riddle card",
+        "note": "No upscale: 512 px in a 0.55 in box is 930 dpi already. Detail is limited because they were cut from 1456 px spreads."
+      },
+      {
+        "file": "pages/icons/hidden-star.png",
+        "pages": "30-33",
+        "kind": "checklist icon",
+        "current_px": "512 x 512",
+        "box_in": "0.55 x 0.55",
+        "target_px_300dpi": "none",
+        "scale_needed": "none",
+        "what_shows": "whole file on its riddle card",
+        "note": "No upscale: 512 px in a 0.55 in box is 930 dpi already. Detail is limited because they were cut from 1456 px spreads."
+      },
+      {
+        "file": "pages/icons/lucky-coin.png",
+        "pages": "30-33",
+        "kind": "checklist icon",
+        "current_px": "512 x 512",
+        "box_in": "0.55 x 0.55",
+        "target_px_300dpi": "none",
+        "scale_needed": "none",
+        "what_shows": "whole file on its riddle card",
+        "note": "No upscale: 512 px in a 0.55 in box is 930 dpi already. Detail is limited because they were cut from 1456 px spreads."
+      },
+      {
+        "file": "pages/icons/mikhonosha.png",
+        "pages": "30-33",
+        "kind": "checklist icon",
+        "current_px": "512 x 512",
+        "box_in": "0.55 x 0.55",
+        "target_px_300dpi": "none",
+        "scale_needed": "none",
+        "what_shows": "whole file on its riddle card",
+        "note": "No upscale: 512 px in a 0.55 in box is 930 dpi already. Detail is limited because they were cut from 1456 px spreads."
+      },
+      {
+        "file": "pages/icons/mischievous-imp.png",
+        "pages": "30-33",
+        "kind": "checklist icon",
+        "current_px": "512 x 512",
+        "box_in": "0.55 x 0.55",
+        "target_px_300dpi": "none",
+        "scale_needed": "none",
+        "what_shows": "whole file on its riddle card",
+        "note": "No upscale: 512 px in a 0.55 in box is 930 dpi already. Detail is limited because they were cut from 1456 px spreads."
+      },
+      {
+        "file": "pages/icons/mismatched-socks.png",
+        "pages": "30-33",
+        "kind": "checklist icon",
+        "current_px": "512 x 512",
+        "box_in": "0.55 x 0.55",
+        "target_px_300dpi": "none",
+        "scale_needed": "none",
+        "what_shows": "whole file on its riddle card",
+        "note": "No upscale: 512 px in a 0.55 in box is 930 dpi already. Detail is limited because they were cut from 1456 px spreads."
+      },
+      {
+        "file": "pages/icons/moon-stealing-imp.png",
+        "pages": "30-33",
+        "kind": "checklist icon",
+        "current_px": "512 x 512",
+        "box_in": "0.55 x 0.55",
+        "target_px_300dpi": "none",
+        "scale_needed": "none",
+        "what_shows": "whole file on its riddle card",
+        "note": "No upscale: 512 px in a 0.55 in box is 930 dpi already. Detail is limited because they were cut from 1456 px spreads."
+      },
+      {
+        "file": "pages/icons/sneaky-cat.png",
+        "pages": "30-33",
+        "kind": "checklist icon",
+        "current_px": "512 x 512",
+        "box_in": "0.55 x 0.55",
+        "target_px_300dpi": "none",
+        "scale_needed": "none",
+        "what_shows": "whole file on its riddle card",
+        "note": "No upscale: 512 px in a 0.55 in box is 930 dpi already. Detail is limited because they were cut from 1456 px spreads."
+      },
+      {
+        "file": "pages/icons/snowman-in-an-embroidered-scarf.png",
+        "pages": "30-33",
+        "kind": "checklist icon",
+        "current_px": "512 x 512",
+        "box_in": "0.55 x 0.55",
+        "target_px_300dpi": "none",
+        "scale_needed": "none",
+        "what_shows": "whole file on its riddle card",
+        "note": "No upscale: 512 px in a 0.55 in box is 930 dpi already. Detail is limited because they were cut from 1456 px spreads."
+      },
+      {
+        "file": "pages/icons/trident-in-the-star.png",
+        "pages": "30-33",
+        "kind": "checklist icon",
+        "current_px": "512 x 512",
+        "box_in": "0.55 x 0.55",
+        "target_px_300dpi": "none",
+        "scale_needed": "none",
+        "what_shows": "whole file on its riddle card",
+        "note": "No upscale: 512 px in a 0.55 in box is 930 dpi already. Detail is limited because they were cut from 1456 px spreads."
+      },
+      {
+        "file": "pages/icons/vertep-angel.png",
+        "pages": "30-33",
+        "kind": "checklist icon",
+        "current_px": "512 x 512",
+        "box_in": "0.55 x 0.55",
+        "target_px_300dpi": "none",
+        "scale_needed": "none",
+        "what_shows": "whole file on its riddle card",
+        "note": "No upscale: 512 px in a 0.55 in box is 930 dpi already. Detail is limited because they were cut from 1456 px spreads."
+      }
+    ]
+  }
 }

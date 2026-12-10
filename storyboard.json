@@ -9,7 +9,7 @@
     "Owner decision 2026-12-08: the whole book is two-page spreads; each spread gets its own layout, with the text placed where it fits the picture rather than in a fixed spot. 40 printed pages (owner chose Plan Y on 2026-12-08; it was 38), see 'flatplan'.",
     "Spread rules (all story spreads): one picture runs across both facing pages, 17.25 x 8.75 in with bleed, about 2:1. Ukrainian is always set on the left page and English on the right page, so a reader always knows where to look; where on the page, and in what shape, changes from spread to spread and follows the picture. The text sits in a calm part of the picture (sky, wall, snow, tablecloth) that the picture is drawn to leave open; avoid boxes laid over busy art. Keep faces, hands and key objects at least 0.75 in from the fold (a glued paperback swallows the middle); keep text 0.75 in from the fold and 0.375 in from the trim. Each zone below is a design choice for the Illustrator and Layout to refine together; the story is told by the picture first.",
     "extra_pages and flatplan carry no locked text. They sit outside 'pages' so the text checks do not change; Layout places them.",
-    "Activity spreads (pages 30-33), added 2026-12-08 from the owner's two briefs; Plan Y applied the same day: Layout's card template (title panel, 8 riddle cards, picture about 60%) and the owner's art choices. Each has a scene, a composition, a place for each of the 8 hidden objects, text zones and a line-art note. All their words stay in Rob's two files; this file only points to them. Their intro paragraphs, notes and mini-glossary are on pages 34-36. Revised 2026-12-09 to the briefs as changed for Rob's 26 decisions: card names from the briefs, the church allowed on pp. 32-33, and each card on the same page as its object (Producer's default).",
+    "Activity spreads (pages 30-33), added 2026-12-08 from the owner's two briefs; Plan Y applied the same day: Layout's card template (at first a title panel top left, 8 riddle cards, picture about 60%) and the owner's art choices. Each has a scene, a composition, a place for each of the 8 hidden objects, text zones and a line-art note. All their words stay in Rob's two files; this file only points to them. Their intro paragraphs, notes and mini-glossary are on pages 34-36. Revised 2026-12-09 to the briefs as changed for Rob's 26 decisions: card names from the briefs, the church allowed on pp. 32-33, and each card on the same page as its object (Producer's default). Revised again 2026-12-09 to Layout's title band, which the owner approved (build/layout.json): the picture on white at the top at 91% (pp. 30-31) and 84% (pp. 32-33), a full-width title band under it, the cards below in the order the objects stand in the picture, a 0.55 in icon with a tick circle on each card; the answer keys have no page in the 40-page plan for now.",
     "Owner's rule 2026-12-09 (msg 4b2b501e), in his words: \"The story is the source of truth. If the story says town, then it's okay to leave it that way. We do not change a word of the story.\" So the story pages (and the wordless spread that grows out of them) stay a town (місто); the approved activity spreads pp. 30-33 stay a village scene."
   ],
   "extra_pages": [
@@ -82,51 +82,62 @@
       "source": "1. rizdvyana-shukalka.md",
       "content": "Coloring seek-and-find spread 1: the Holy Supper (Свята Вечеря), indoors.",
       "scene": "Inside a house in a Ukrainian village (село, not a town) on Christmas Eve, the moment the first star is up: the story's own family (the same characters as story page 11: olena, mama, tato and the wider family; see characters) at a long wooden table laid for the Holy Supper, in the setting 1. rizdvyana-shukalka.md §5 describes: painted clay stove (pich) with Petrykivka motifs, cross-stitch tablecloth and rushnyk, Kosiv-patterned bowls, the kutia bowl, a platter of varenyky, the braided kolach with a candle and no dough birds, the didukh as a sheaf of wheat (not braided) standing in the corner, and the frost-framed window onto snowy village houses with woven fences and carolers holding an 8-pointed star. Clothes as §5 says: vyshyvankas and kersetky (design choice: kersetky on the women and girls). Hay on the floor under the table (owner's choice 2026-12-08, confirmed 2026-12-09; §5 now says hay too). No caption and no new story event; it is simply the family at supper. Seen at the children's eye level so the floor under the table stays in view.",
-      "composition": "Activity template (Layout's plan, adopted by the owner with Plan Y on 2026-12-08; the same on both activity spreads so the game reads as a set): the picture runs full bleed across both pages; a title panel sits top left on the left page; 8 cards run along the bottom, 4 per page, each card on the same page as its hidden object (see card_placement). Both languages sit together, in the panel and on every card, because the child matches a picture to a card. The intro paragraph, the cultural notes and the mini-glossary are on the grown-up pages 34-36. Open picture: the band above the cards (top 56% of the spread) minus the title panel; every hidden object, face and key prop sits there, clear of the panel. Fold rule: no face, hand or hidden object within 0.75 in of the fold, which is x 45.65-54.35% of the 17.25 in spread (0.75 in = 4.35%). Scene (design choice): the painted stove on the left page under the title panel; the long table across the fold with its top at about 39-46% of the height and the hay under it just above the cards; the family seated along the far side, heads below the panel on the left page and freer on the right page, with nobody seated at the fold; the kolach with its lit candle on the right part of the table; the frosted window in the upper right with the village outside; the didukh sheaf in the right corner. At the fold only tablecloth embroidery, bowls and hay, as §5 asks.",
+      "composition": "Activity template (Layout's title-band plan, build/layout.json (Layout msg channel-result-8b1e3dd3, part 1; Producer msg 361a7ae6); the owner approved the title band; the same on both activity spreads so the game reads as a set): the picture sits on white paper at the top of the spread, scaled to 91% of full bleed (16.103 x 7.963 in), its top edge at the bleed line so the spider's thread and the window run off the top as drawn, centred on the fold; its drawn part fills x 3.32-96.68%, y 0.0-49.04% of the spread. A full-width title band sits under it, one per page: Ukrainian on the left page, English on the right. Below the band, 4 riddle cards per page, each on the same page as its hidden object, in the order the objects stand in the picture (see card_placement); each card has a 0.55 in checklist icon with a tick circle and both languages, because the child matches a picture to a card. Riddle numbers are not printed. The intro paragraph, the cultural notes and the mini-glossary are on the grown-up pages 34-36. The answer key (p30-31-answer-key.png) has no page in the 40-page plan for now. Fold rule: no face, hand or hidden object within 0.75 in of the fold, which is x 45.65-54.35% of the 17.25 in spread (0.75 in = 4.35%); no card enters that zone. Scene as drawn and approved (design choice): the painted stove at the far left, the spider on its thread above it and the imp peeking round its right edge; the long table across the fold with the hay under it; the family seated along the far side, two on the left page and four on the right, nobody seated at the fold; the platter of varenyky just right of the fold and the kolach with its lit candle on the right part of the table; the frosted window in the upper right with the village outside and the goat caroler at the glass; the didukh sheaf at the right edge. At the fold only tablecloth embroidery, bowls and hay, as §5 asks. Layout flag for Rob: the spider and the goat's horns sit about 0.21 in and 0.12 in inside the top trim, closer than KDP's 0.375 in safe margin (the Illustrator adds sky or moves them lower, or Rob accepts it).",
       "text_zones": [
         {
-          "zone": "title-panel",
+          "zone": "title-band-left",
           "page": "left",
           "area": [
-            3,
-            41,
-            6,
-            28
+            2.9,
+            45.65,
+            50.91,
+            60.01
           ],
-          "holds": "1. rizdvyana-shukalka.md §1 main title and subtitle, Ukrainian and English, and only the last line of §2 (the 'colour and find all 8' line), Ukrainian and English, as written. Layout decides which bracketed transliterations print."
+          "holds": "Ukrainian: the §1 main title (20 pt bold), the §1 subtitle (13 pt, italic as written) and only the last line of §2 (the 'colour and find all 8' line, 13 pt, bold as written), all as written in 1. rizdvyana-shukalka.md. The bracketed transliterations are not printed (Layout's call); the rest of §2 goes on the grown-up pages."
+        },
+        {
+          "zone": "title-band-right",
+          "page": "right",
+          "area": [
+            54.35,
+            97.1,
+            50.91,
+            60.01
+          ],
+          "holds": "English: the §1 main title (20 pt bold), the §1 subtitle (13 pt, italic as written) and only the last line of §2 (the 'colour and find all 8' line, 13 pt, bold as written), all as written in 1. rizdvyana-shukalka.md. The bracketed transliterations are not printed (Layout's call); the rest of §2 goes on the grown-up pages."
         },
         {
           "zone": "cards-left",
           "page": "left",
           "area": [
-            3,
-            45.5,
-            58,
-            94
+            2.9,
+            45.65,
+            61.73,
+            94.29
           ],
-          "holds": "The 4 cards whose hidden objects are on the left page (p. 30): riddles 1, 2, 4, 7, see card_placement. Each card: the §4 checklist icon, a circle to tick, the one card name (§4 label) in Ukrainian and English, and the §3 riddle in Ukrainian and English, all as written in 1. rizdvyana-shukalka.md, 12 pt."
+          "holds": "The 4 cards whose hidden objects are on the left page (p. 30): riddles 1, 2, 4, 7, see card_placement. Each card: the §4 checklist icon (0.55 in) with a circle to tick, the one card name (§4 label) in Ukrainian and English, and the §3 riddle in Ukrainian then English, all as written in 1. rizdvyana-shukalka.md, 12 pt. No card enters the 0.75 in fold zone."
         },
         {
           "zone": "cards-right",
           "page": "right",
           "area": [
-            54.5,
-            97,
-            58,
-            94
+            54.35,
+            97.1,
+            61.73,
+            94.29
           ],
-          "holds": "The 4 cards whose hidden objects are on the right page (p. 31): riddles 3, 5, 6, 8, see card_placement. Same make-up as the left cards, from 1. rizdvyana-shukalka.md."
+          "holds": "The 4 cards whose hidden objects are on the right page (p. 31): riddles 3, 5, 6, 8, see card_placement. Each card: the §4 checklist icon (0.55 in) with a circle to tick, the one card name (§4 label) in Ukrainian and English, and the §3 riddle in Ukrainian then English, all as written in 1. rizdvyana-shukalka.md, 12 pt. No card enters the 0.75 in fold zone."
         },
         {
           "zone": "picture",
           "page": "both",
           "area": [
-            0,
-            100,
-            0,
-            100
+            3.32,
+            96.68,
+            0.0,
+            49.04
           ],
-          "holds": "The coloring picture, full bleed. It runs on behind the panel and the cards, but nothing a child must find is drawn there: about 60% of the spread stays open picture. No printed text inside it."
+          "holds": "The coloring picture on white paper, scaled to 91% of full bleed (file box 16.103 x 7.963 in, 4831 x 2389 px at 300 dpi). This area is its drawn part; the title band and the cards sit on white below it, so nothing covers the picture. No printed text inside it."
         }
       ],
       "hidden_objects": [
@@ -141,7 +152,7 @@
             30,
             38
           ],
-          "where": "upper left corner of the room, just under the title panel: it hangs on its thread from the ceiling corner (which sits behind the panel), above the stove. Moved down from the ceiling corner, which the panel now covers",
+          "where": "upper left of the room, above the stove: it hangs on its thread from the top edge of the picture, just above the imp (as drawn). The title is now in the band under the picture, so nothing covers this corner. Layout flag: it sits about 0.21 in inside the top trim, closer than KDP's 0.375 in safe margin; Rob decides",
           "shows": "whole, small, on its thread",
           "level": "easy (Clever Folklore)",
           "card_name": {
@@ -299,8 +310,8 @@
           "card_page": "right"
         }
       ],
-      "placement_note": "Placements follow §5 of the revised brief (left page, centre table, right page), moved into the open picture of the card template. Four objects on each page; the central coin sits on the right page. Riddle numbers are the §3 order; checklist rows and card names are the §4 order.",
-      "line_art": "Coloring page: black outlines on white paper only. No gray, no shading, no solid black fills, no printed text in the picture. Bold, clean outlines with big closed shapes for ages 4-5 to color inside; finer geometric pattern detail only in backgrounds, borders and cloth (ages 6-7), as the brief's §5 asks. Hidden objects use the same line weight as everything around them, so a bolder outline never gives them away. Night sky drawn as outlined swirls and stars, not filled. Full-spread art 5175 x 2625 px (17.25 x 8.75 in at 300 dpi), line art kept sharp. The checklist icons are drawn first, so each hidden object in the scene matches its icon.",
+      "placement_note": "Placements follow §5 of the revised brief (left page, centre table, right page), moved into the open picture of the card template. Four objects on each page; the central coin sits on the right page. Riddle numbers are the §3 order; checklist rows and card names are the §4 order. The area boxes are the planning boxes, in % of the full-bleed spread from before the art was drawn; the drawn, approved art and its answer key are the record of where each object sits.",
+      "line_art": "Coloring page: black outlines on white paper only. No gray, no shading, no solid black fills, no printed text in the picture. Bold, clean outlines with big closed shapes for ages 4-5 to color inside; finer geometric pattern detail only in backgrounds, borders and cloth (ages 6-7), as the brief's §5 asks. Hidden objects use the same line weight as everything around them, so a bolder outline never gives them away. Night sky drawn as outlined swirls and stars, not filled. Printed at 91% of full bleed: upscale to 4831 x 2389 px (16.103 x 7.963 in at 300 dpi; Layout's box, Producer msg f5a0063f), line art kept sharp. The checklist icons are drawn first, so each hidden object in the scene matches its icon.",
       "open_questions": [],
       "owner_choices": [
         {
@@ -367,17 +378,17 @@
       "text_rule": "All printed words come from 1. rizdvyana-shukalka.md exactly as written there. This storyboard points to them; the card names are copied only so the Illustrator and Layout can match objects to cards.",
       "card_placement": {
         "rule": "Each riddle card sits on the same page as its hidden object; no card crosses the fold. Producer's default 2026-12-09 (msg dd21fe02); Rob did not answer card order and can reverse it.",
-        "order_on_page": "Left to right in riddle (§3) order. Design choice; Layout may reorder within a page.",
+        "order_on_page": "On each page, left to right in the order the objects stand in the picture, not riddle order (Layout's title-band plan, build/layout.json (Layout msg channel-result-8b1e3dd3, part 1; Producer msg 361a7ae6)).",
         "page_30_left": [
-          {
-            "riddle": 1,
-            "object": "spider",
-            "card": "Christmas Spider"
-          },
           {
             "riddle": 2,
             "object": "chort",
             "card": "Mischievous Imp"
+          },
+          {
+            "riddle": 1,
+            "object": "spider",
+            "card": "Christmas Spider"
           },
           {
             "riddle": 4,
@@ -392,27 +403,29 @@
         ],
         "page_31_right": [
           {
-            "riddle": 3,
-            "object": "goat-caroller",
-            "card": "Goat Caroler"
-          },
-          {
             "riddle": 5,
             "object": "coin",
             "card": "Lucky Coin"
           },
           {
-            "riddle": 6,
-            "object": "star",
-            "card": "Hidden Star"
-          },
-          {
             "riddle": 8,
             "object": "socks",
             "card": "Mismatched Socks"
+          },
+          {
+            "riddle": 3,
+            "object": "goat-caroller",
+            "card": "Goat Caroler"
+          },
+          {
+            "riddle": 6,
+            "object": "star",
+            "card": "Hidden Star"
           }
         ],
-        "riddle_numbers": "Not printed on the cards (Producer's call 2026-12-09, msg 3462aa69). The riddle numbers here are only for matching objects to riddles, so cards out of number order on a page are fine."
+        "riddle_numbers": "Not printed on the cards (Producer's call 2026-12-09, msg 3462aa69). The riddle numbers here are only for matching objects to riddles, so cards out of number order on a page are fine.",
+        "icon": "A 0.55 in checklist icon with a 0.18 in tick circle on each card (owner approved the 16 icons, msg 28424092).",
+        "answer_key": "p30-31-answer-key.png is drawn and approved but has no page in the 40-page plan for now (Producer msg 361a7ae6); it is not upscaled."
       },
       "closed_questions": [
         "Rug or hay: hay. Rob 2026-12-09 (msg 4b2b501e), \"5. Hay\"; the brief §5 now says hay.",
@@ -431,51 +444,62 @@
       "text_rule": "All printed words come from 2. rizdvyana-shukalka.md exactly as written there. This storyboard points to them; the card names are copied only so the Illustrator and Layout can match objects to cards.",
       "content": "Coloring seek-and-find spread 2: caroling (Коляда) in the village, outdoors.",
       "scene": "The same Christmas Eve, later: a snowy Ukrainian village (село, not a town) after the Holy Supper, carolers walking from house to house under a starry sky with the big star. Every Ukrainian detail as written in 2. rizdvyana-shukalka.md §5: whitewashed khaty with Petrykivka murals, thick snowy thatched roofs (strikha), carved shutters, woven fences (tyn) with clay jugs upside down on the posts, kozhukhy, kyptaryky, krayka belts, fringed khustky, the 8-pointed Zirka with vytynanky, ribbons and bells, and the wooden vertep box. On a snowy hill in the upper right: a wooden church (tserkva) with stepped, tiered roofs in the Boyko, Hutsul or Lemko style, with no onion or pear-shaped domes (Rob's decision, Activity Brief decisions.md (2026-12-09, commit 40d9462), flag 24). Design choice: one style, not a mix; a Boyko church, three log frames each under a stepped shingled tiered roof, small and far off, with plain crosses. The church is on this spread only; the approved story pages stay as they are. A wide, slightly high view so the path, the fences and the roofs are all in reach.",
-      "composition": "Activity template (Layout's plan, adopted by the owner with Plan Y on 2026-12-08; the same on both activity spreads so the game reads as a set): the picture runs full bleed across both pages; a title panel sits top left on the left page; 8 cards run along the bottom, 4 per page, each card on the same page as its hidden object (see card_placement). Both languages sit together, in the panel and on every card. The intro paragraph and the cultural notes are on the grown-up page 36. Open picture: the band above the cards (top 56% of the spread) minus the title panel; every hidden object, face and key prop sits there, clear of the panel. Fold rule: no face, hand or hidden object within 0.75 in of the fold, which is x 45.65-54.35% of the 17.25 in spread (0.75 in = 4.35%). Scene (design choice): the starry sky across the top of the right page and above the cottage on the left; the cottage with glowing windows on the left page under the title panel, smoke from its chimney drifting into open sky; the woven fence low on the left; the snowy path and the procession of carolers running across the fold just above the cards, with a natural gap in the group at the fold so no face or hidden object sits within 0.75 in of it; the group arriving on the right page with the big star held high; the wooden tiered-roof church on its hill in the upper right; the snowman at the far right edge.",
+      "composition": "Activity template (Layout's title-band plan, build/layout.json (Layout msg channel-result-8b1e3dd3, part 1; Producer msg 361a7ae6); the owner approved the title band; the same on both activity spreads so the game reads as a set): the picture sits on white paper at the top of the spread, scaled to 84% of full bleed (14.863 x 7.35 in), set 0.306 in below the bleed edge so the moon-stealing imp sits 0.375 in inside the trim, centred on the fold; its drawn part fills x 6.92-93.08%, y 3.5-49.23% of the spread. A full-width title band sits under it, one per page: Ukrainian on the left page, English on the right. Below the band, 4 riddle cards per page, each on the same page as its hidden object, in the order the objects stand in the picture (see card_placement); each card has a 0.55 in checklist icon with a tick circle and both languages, because the child matches a picture to a card. Riddle numbers are not printed. The intro paragraph and the cultural notes are on the grown-up page 36. The answer key (p32-33-answer-key.png) has no page in the 40-page plan for now. Fold rule: no face, hand or hidden object within 0.75 in of the fold, which is x 45.65-54.35% of the 17.25 in spread (0.75 in = 4.35%); no card enters that zone. Scene as drawn and approved (design choice): the starry sky with swirls across the top; the thatched cottage on the left page, the moon-stealing imp in the sky above it and the cat on its roof by the smoking chimney; the woven fence with clay jugs low on the left, the bunny's ears in the snowdrift at its left end; the snowy path with footprints and the heart below the fence; the carolers walking left to right with a natural gap at the fold; the vertep angel peeking over a little woven fence just right of the fold; the 8-pointed star held high with the trident at its centre; Mikhonosha with the sack in the group; the wooden tiered-roof church on its hill in the upper right; the snowman at the far right edge. Layout flag for Rob: the angel's wing tips reach about 0.4 in into the fold zone and its face sits right at the zone's edge.",
       "text_zones": [
         {
-          "zone": "title-panel",
+          "zone": "title-band-left",
           "page": "left",
           "area": [
-            3,
-            41,
-            6,
-            28
+            2.9,
+            45.65,
+            50.91,
+            60.01
           ],
-          "holds": "2. rizdvyana-shukalka.md §1 main title and subtitle, Ukrainian and English, and only the last line of §2 (the 'colour and find all 8' line), Ukrainian and English, as written. Layout decides which bracketed transliterations print."
+          "holds": "Ukrainian: the §1 main title (20 pt bold), the §1 subtitle (13 pt, italic as written) and only the last line of §2 (the 'colour and find all 8' line, 13 pt, bold as written), all as written in 2. rizdvyana-shukalka.md. The bracketed transliterations are not printed (Layout's call); the rest of §2 goes on the grown-up pages."
+        },
+        {
+          "zone": "title-band-right",
+          "page": "right",
+          "area": [
+            54.35,
+            97.1,
+            50.91,
+            60.01
+          ],
+          "holds": "English: the §1 main title (20 pt bold), the §1 subtitle (13 pt, italic as written) and only the last line of §2 (the 'colour and find all 8' line, 13 pt, bold as written), all as written in 2. rizdvyana-shukalka.md. The bracketed transliterations are not printed (Layout's call); the rest of §2 goes on the grown-up pages."
         },
         {
           "zone": "cards-left",
           "page": "left",
           "area": [
-            3,
-            45.5,
-            58,
-            94
+            2.9,
+            45.65,
+            61.73,
+            94.29
           ],
-          "holds": "The 4 cards whose hidden objects are on the left page (p. 32): riddles 2, 5, 6, 7, see card_placement. Each card: the §4 checklist icon, a circle to tick, the one card name (§4 label) in Ukrainian and English, and the §3 riddle in Ukrainian and English, all as written in 2. rizdvyana-shukalka.md, 12 pt."
+          "holds": "The 4 cards whose hidden objects are on the left page (p. 32): riddles 2, 5, 6, 7, see card_placement. Each card: the §4 checklist icon (0.55 in) with a circle to tick, the one card name (§4 label) in Ukrainian and English, and the §3 riddle in Ukrainian then English, all as written in 2. rizdvyana-shukalka.md, 12 pt. No card enters the 0.75 in fold zone."
         },
         {
           "zone": "cards-right",
           "page": "right",
           "area": [
-            54.5,
-            97,
-            58,
-            94
+            54.35,
+            97.1,
+            61.73,
+            94.29
           ],
-          "holds": "The 4 cards whose hidden objects are on the right page (p. 33): riddles 1, 3, 4, 8, see card_placement. Same make-up as the left cards, from 2. rizdvyana-shukalka.md."
+          "holds": "The 4 cards whose hidden objects are on the right page (p. 33): riddles 1, 3, 4, 8, see card_placement. Each card: the §4 checklist icon (0.55 in) with a circle to tick, the one card name (§4 label) in Ukrainian and English, and the §3 riddle in Ukrainian then English, all as written in 2. rizdvyana-shukalka.md, 12 pt. No card enters the 0.75 in fold zone."
         },
         {
           "zone": "picture",
           "page": "both",
           "area": [
-            0,
-            100,
-            0,
-            100
+            6.92,
+            93.08,
+            3.5,
+            49.23
           ],
-          "holds": "The coloring picture, full bleed. It runs on behind the panel and the cards, but nothing a child must find is drawn there: about 60% of the spread stays open picture. No printed text inside it."
+          "holds": "The coloring picture on white paper, scaled to 84% of full bleed (file box 14.863 x 7.35 in, 4459 x 2205 px at 300 dpi). This area is its drawn part; the title band and the cards sit on white below it, so nothing covers the picture. No printed text inside it."
         }
       ],
       "hidden_objects": [
@@ -511,7 +535,7 @@
             30,
             39
           ],
-          "where": "upper left sky, just under the title panel, holding the crescent moon, with little twinkling stars around him (the moon-stealing imp)",
+          "where": "upper left sky above the cottage, holding the crescent moon, with little twinkling stars around him (the moon-stealing imp). The title is now in the band under the picture, so nothing covers the sky; Layout set the picture 0.306 in lower so he sits 0.375 in inside the top trim",
           "shows": "whole",
           "level": "easy (Clever Folklore)",
           "card_name": {
@@ -649,8 +673,8 @@
           "card_page": "right"
         }
       ],
-      "placement_note": "Placements follow the §5 placement guide of the revised brief (upper sky, left page, right page), moved into the open picture of the card template. Four objects on each page. Riddle numbers are the §3 order; checklist rows and card names are the §4 order.",
-      "line_art": "Coloring page: black outlines on white paper only. No gray, no shading, no solid black fills, no printed text in the picture. Bold, clean outlines with big closed shapes for ages 4-5 to color inside; finer geometric pattern detail only in backgrounds, borders and cloth (ages 6-7), as the brief's §5 asks. Hidden objects use the same line weight as everything around them, so a bolder outline never gives them away. Night sky drawn as outlined swirls and stars, not filled. Full-spread art 5175 x 2625 px (17.25 x 8.75 in at 300 dpi), line art kept sharp. The checklist icons are drawn first, so each hidden object in the scene matches its icon.",
+      "placement_note": "Placements follow the §5 placement guide of the revised brief (upper sky, left page, right page), moved into the open picture of the card template. Four objects on each page. Riddle numbers are the §3 order; checklist rows and card names are the §4 order. The area boxes are the planning boxes, in % of the full-bleed spread from before the art was drawn; the drawn, approved art and its answer key are the record of where each object sits.",
+      "line_art": "Coloring page: black outlines on white paper only. No gray, no shading, no solid black fills, no printed text in the picture. Bold, clean outlines with big closed shapes for ages 4-5 to color inside; finer geometric pattern detail only in backgrounds, borders and cloth (ages 6-7), as the brief's §5 asks. Hidden objects use the same line weight as everything around them, so a bolder outline never gives them away. Night sky drawn as outlined swirls and stars, not filled. Printed at 84% of full bleed: upscale to 4459 x 2205 px (14.863 x 7.35 in at 300 dpi; Layout's box, Producer msg f5a0063f), line art kept sharp. The checklist icons are drawn first, so each hidden object in the scene matches its icon.",
       "open_questions": [],
       "owner_choices": [
         {
@@ -711,17 +735,17 @@
       ],
       "card_placement": {
         "rule": "Each riddle card sits on the same page as its hidden object; no card crosses the fold. Producer's default 2026-12-09 (msg dd21fe02); Rob did not answer card order and can reverse it.",
-        "order_on_page": "Left to right in riddle (§3) order. Design choice; Layout may reorder within a page.",
+        "order_on_page": "On each page, left to right in the order the objects stand in the picture, not riddle order (Layout's title-band plan, build/layout.json (Layout msg channel-result-8b1e3dd3, part 1; Producer msg 361a7ae6)).",
         "page_32_left": [
-          {
-            "riddle": 2,
-            "object": "imp-with-moon",
-            "card": "Moon-Stealing Imp"
-          },
           {
             "riddle": 5,
             "object": "snow-bunny",
             "card": "Bunny in the Snowdrift"
+          },
+          {
+            "riddle": 2,
+            "object": "imp-with-moon",
+            "card": "Moon-Stealing Imp"
           },
           {
             "riddle": 6,
@@ -741,6 +765,11 @@
             "card": "Vertep Angel"
           },
           {
+            "riddle": 8,
+            "object": "trident-in-star",
+            "card": "Trident in the Star"
+          },
+          {
             "riddle": 3,
             "object": "mekhonosha",
             "card": "Mikhonosha"
@@ -749,14 +778,11 @@
             "riddle": 4,
             "object": "folk-snowman",
             "card": "Snowman in an Embroidered Scarf"
-          },
-          {
-            "riddle": 8,
-            "object": "trident-in-star",
-            "card": "Trident in the Star"
           }
         ],
-        "riddle_numbers": "Not printed on the cards (Producer's call 2026-12-09, msg 3462aa69). The riddle numbers here are only for matching objects to riddles, so cards out of number order on a page are fine."
+        "riddle_numbers": "Not printed on the cards (Producer's call 2026-12-09, msg 3462aa69). The riddle numbers here are only for matching objects to riddles, so cards out of number order on a page are fine.",
+        "icon": "A 0.55 in checklist icon with a 0.18 in tick circle on each card (owner approved the 16 icons, msg 28424092).",
+        "answer_key": "p32-33-answer-key.png is drawn and approved but has no page in the 40-page plan for now (Producer msg 361a7ae6); it is not upscaled."
       },
       "closed_questions": [
         "Town or village: Owner's rule 2026-12-09 (msg 4b2b501e), in his words: \"The story is the source of truth. If the story says town, then it's okay to leave it that way. We do not change a word of the story.\" So the story pages (and the wordless spread that grows out of them) stay a town (місто); the approved activity spreads pp. 30-33 stay a village scene.",
@@ -776,7 +802,7 @@
       ],
       "status": "owner approved (Plan Y); words from Rob's brief 1",
       "carries_locked_text": false,
-      "content": "About Sviat Vechir (Свят Вечір), grown-up pages, one spread: the intro paragraph of 1. rizdvyana-shukalka.md §2 (all of it except its last line, which stays in the activity title panel), the brief's 6 cultural notes and its Quick Mini-Glossary, exactly as Rob wrote them. 12 pt, Layout's Plan Y.",
+      "content": "About Sviat Vechir (Свят Вечір), grown-up pages, one spread: the intro paragraph of 1. rizdvyana-shukalka.md §2 (all of it except its last line, which stays in the activity title band), the brief's 6 cultural notes and its Quick Mini-Glossary, exactly as Rob wrote them. 12 pt, Layout's Plan Y.",
       "source": "1. rizdvyana-shukalka.md",
       "text_rule": "Points to 1. rizdvyana-shukalka.md; never retyped or edited."
     },
@@ -788,7 +814,7 @@
       "status": "owner approved (Plan Y); words from Rob's brief 2",
       "carries_locked_text": false,
       "source": "2. rizdvyana-shukalka.md",
-      "content": "Grown-up page for the caroling spread: the intro paragraph of 2. rizdvyana-shukalka.md §2 (all of it except its last line, which stays in the activity title panel) and the brief's 4 cultural notes for parents, exactly as Rob wrote them. 12 pt, Layout's Plan Y. It faces the language-tools page.",
+      "content": "Grown-up page for the caroling spread: the intro paragraph of 2. rizdvyana-shukalka.md §2 (all of it except its last line, which stays in the activity title band) and the brief's 4 cultural notes for parents, exactly as Rob wrote them. 12 pt, Layout's Plan Y. It faces the language-tools page.",
       "text_rule": "Points to 2. rizdvyana-shukalka.md; never retyped or edited.",
       "note_titles": {
         "note_4": "The Night Before Christmas (*Ніч перед Різдвом*)",
@@ -1647,7 +1673,7 @@
       ],
       "content": "Find & color: Holy Supper",
       "kind": "activity",
-      "note": "Coloring seek-and-find, indoors in a village house, 8 hidden objects. Title panel top left, 8 riddle cards along the bottom, each on the same page as its object (Producer's default), picture about 60%. Words: 1. rizdvyana-shukalka.md. Plan: extra_pages activity-1.",
+      "note": "Coloring seek-and-find, indoors in a village house, 8 hidden objects. Picture on white at the top (91% of full bleed), a full-width title band under it (Ukrainian on the left page, English on the right), 4 riddle cards per page below, each on the same page as its object and in the order the objects stand in the picture, with a 0.55 in icon and tick circle. The answer key has no page in the 40-page plan for now. Words: 1. rizdvyana-shukalka.md. Plan: extra_pages activity-1; boxes: build/layout.json.",
       "art_status": "drawn; approved 2026-12-09 (\"1. approved\", msg 4b2b501e)"
     },
     {
@@ -1657,7 +1683,7 @@
       ],
       "content": "Find & color: caroling",
       "kind": "activity",
-      "note": "Coloring seek-and-find, snowy village with woven fences and a wooden tiered-roof church, 8 hidden objects. Same template; cards on the same page as their objects. Words: 2. rizdvyana-shukalka.md. Plan: extra_pages activity-2.",
+      "note": "Coloring seek-and-find, snowy village with woven fences and a wooden tiered-roof church, 8 hidden objects. Same title-band template, picture at 84% of full bleed; cards on the same page as their objects. The answer key has no page in the 40-page plan for now. Words: 2. rizdvyana-shukalka.md. Plan: extra_pages activity-2; boxes: build/layout.json.",
       "art_status": "drawn; approved 2026-12-09 (\"1. approved\", msg 4b2b501e)"
     },
     {

@@ -1,6 +1,11 @@
 {
- "note": "PROOF PLAN, NOT FINAL. Layout & Publisher, 2026-12-09. Activity spreads pp. 30-33 follow Rob's approved title band (full-width band under the picture, cards lower); the 16 checklist icons are placed on the cards. Story boxes are still placeholders until they are set on the upscaled art. build_book.py reads only pages/kind/art/label for activity items; 'template' is the spec for the activity renderer used in the proof.",
- "icons_base": "/Users/rmoore/OpenBot/Shared/picture-book-previews/rizdviane-dyvo (art stays out of the public repo; icon paths below are relative to this folder)",
+ "note": "PROOF PLAN, NOT FINAL. Layout & Publisher, 2026-12-09. Activity spreads pp. 30-33 follow Rob's approved title band (full-width band under the picture, cards lower); the 16 checklist icons are placed on the cards. Story boxes are still placeholders until they are set on the upscaled art. build_book.py draws activity items that have a 'template' (picture, title band, cards) with the text taken verbatim from the brief named in 'brief'.",
+ "art": {
+  "base": "/Users/rmoore/OpenBot/Shared/picture-book-previews/rizdviane-dyvo",
+  "print_subdir": "print",
+  "note": "Art stays out of this public repo. Book-relative art paths in this file (activity pictures, icons) are read from 'base'. The proof uses the 300 dpi print copies in pages/print/ (Pillow Lanczos upscale, owner's decision msg 7085b1e3) wherever one exists; icons and answer keys have none and are used as they are."
+ },
+ "icons_base": "/Users/rmoore/OpenBot/Shared/picture-book-previews/rizdviane-dyvo",
  "art_boxes": {
   "basis": "300 dpi. 'file_box_in' is the size the WHOLE image file is drawn at on the page; upscale each file to 'upscale_to_px' (height exact at 300 dpi, width rounded up). 'seen_in' is the part inside the page or spread with bleed; the build crops the rest evenly.",
   "files": [
@@ -478,7 +483,8 @@
      0.0,
      49.04
     ]
-   }
+   },
+   "brief": "1. rizdvyana-shukalka.md"
   },
   {
    "pages": [
@@ -650,7 +656,8 @@
      3.5,
      49.23
     ]
-   }
+   },
+   "brief": "2. rizdvyana-shukalka.md"
   },
   {
    "pages": [

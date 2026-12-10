@@ -5,3 +5,7 @@ __pycache__/
 
 # Art and PDFs never go in this public repo
 *.pdf
+
+# Build by-products: bundled font copies and temporary print chunks
+build/fonts/
+build/.chunk-*

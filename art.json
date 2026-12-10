@@ -535,7 +535,7 @@
       "status": "approved",
       "date": "2026-12-09",
       "answer_key": "/Users/rmoore/OpenBot/Shared/picture-book-previews/rizdviane-dyvo/pages/p30-31-answer-key.png",
-      "note": "Third try: drawn as a wide strip (Paper returned 3:1) of the open picture area, scaled to the top 56 percent and placed on a white 2:1 spread, so nothing sits under the cards. Hand fixes in pages/ only: picture moved 76 px right so the mother's face clears the fold band; coin moved from a dumpling on the fold to one right of it; the face on a second spoon (in the jar) wiped so only the kutia spoon smiles. 2026-12-09 fixes (Rob flag 7 and the decoy stars): the sleeping cat replaced by a sneaky cat in the hay under the near table edge, one paw stretched up over the cloth to the kutia bowl (one Paper patch, see activity-p30-31-cat-patch, masked into the spread by hand; x 23-33 percent, clear of the fold band and of faces); the two other eight-pointed stars on the cloth (about 43 and 65 percent across) replaced by hand with copies of the grape motif, so the corner Hidden Star is the only star; answer key cat circle moved. Title panel: the Producer moved the title into a full-width band under the picture, art unchanged. 2026-12-09 trim fix REJECTED and reverted: a hand edit (spider moved down, goat mummer shrunk to 66 percent; Rob msg 39010ec9) was rejected by Rob (msg bb969774, \"those edits look terrible\"); Producer call (msg 759a9b3d): restore the approved original. p30-31.png and p30-31-answer-key.png are again the approved originals, byte for byte (sha256 83ce55e4... and b055da70...). The spider and the goat's horns stay where they were drawn, above the 0.375 in safe line (spider 0.351 in, horns 0.118 in inside the top trim); Rob accepts that. The top of the wheat sheaf on p. 31 (about 0.01 in past the top trim) is accepted by Rob as is, no change. Rejected edits kept in pages/rejected/ (p30-31-trim-fix-rejected.png, p30-31-answer-key-trim-fix-rejected.png, trim-fix-contact-rejected.png).",
+      "note": "Third try: drawn as a wide strip (Paper returned 3:1) of the open picture area, scaled to the top 56 percent and placed on a white 2:1 spread, so nothing sits under the cards. Hand fixes in pages/ only: picture moved 76 px right so the mother's face clears the fold band; coin moved from a dumpling on the fold to one right of it; the face on a second spoon (in the jar) wiped so only the kutia spoon smiles. 2026-12-09 fixes (Rob flag 7 and the decoy stars): the sleeping cat replaced by a sneaky cat in the hay under the near table edge, one paw stretched up over the cloth to the kutia bowl (one Paper patch, see activity-p30-31-cat-patch, masked into the spread by hand; x 23-33 percent, clear of the fold band and of faces); the two other eight-pointed stars on the cloth (about 43 and 65 percent across) replaced by hand with copies of the grape motif, so the corner Hidden Star is the only star; answer key cat circle moved. Title panel: the Producer moved the title into a full-width band under the picture, art unchanged. 2026-12-09 trim fix REJECTED and reverted: a hand edit (spider moved down, goat mummer shrunk to 66 percent; Rob msg 39010ec9) was rejected by Rob (msg bb969774, \"those edits look terrible\"); Producer call (msg 759a9b3d): restore the approved original. p30-31.png and p30-31-answer-key.png are again the approved originals, byte for byte (sha256 83ce55e46fcaf40d2d369b7da02ecf4ed13fd46d7f1d79c501ea72aab6f4ecc1; answer key b055da7064a63a8cabfb7d7c42e529814be49c0d5b6f2b2076865d6704968510). The spider and the goat's horns stay where they were drawn, above the 0.375 in safe line (spider 0.351 in, horns 0.118 in inside the top trim); Rob accepts that. The top of the wheat sheaf on p. 31 (about 0.01 in past the top trim) is accepted by Rob as is, no change. Rejected edits kept in pages/rejected/ (p30-31-trim-fix-rejected.png, p30-31-answer-key-trim-fix-rejected.png, trim-fix-contact-rejected.png).",
       "approved": "Rob, 2026-12-09 (\"1. approved\", msg 4b2b501e): as in pages/, with the cat fix and the single star; hand trim fix rejected (msg bb969774), original kept"
     },
     {
@@ -604,7 +604,7 @@
       "status": "approved",
       "date": "2026-12-09",
       "answer_key": "/Users/rmoore/OpenBot/Shared/picture-book-previews/rizdviane-dyvo/pages/p32-33-answer-key.png",
-      "note": "Third try: same strip method as pp. 30-31. Hand fix in pages/ only: picture moved 12 px right so the angel's face clears the fold band. Open: the title panel covers the moon-stealing imp and the roof cat. Boyko-style tiered wooden church, no domes. 2026-12-09 fold fix REJECTED and reverted: a hand edit (angel shrunk to 65.5 percent and moved right; Rob msg 39010ec9) was rejected by Rob (msg bb969774, \"those edits look terrible\"); Producer call (msg 759a9b3d): restore the approved original. p32-33.png and p32-33-answer-key.png are again the approved originals, byte for byte (sha256 d77b96be... and a02cf6ba...). The angel stays where it was drawn, its wing tips about 0.4 in into the 0.75 in fold zone; Rob accepts that. The left caroler boy on p. 32 reaching into the fold zone is accepted by Rob as is, no change. Rejected edits kept in pages/rejected/ (p32-33-trim-fix-rejected.png, p32-33-answer-key-trim-fix-rejected.png).",
+      "note": "Third try: same strip method as pp. 30-31. Hand fix in pages/ only: picture moved 12 px right so the angel's face clears the fold band. Open: the title panel covers the moon-stealing imp and the roof cat. Boyko-style tiered wooden church, no domes. 2026-12-09 fold fix REJECTED and reverted: a hand edit (angel shrunk to 65.5 percent and moved right; Rob msg 39010ec9) was rejected by Rob (msg bb969774, \"those edits look terrible\"); Producer call (msg 759a9b3d): restore the approved original. p32-33.png and p32-33-answer-key.png are again the approved originals, byte for byte (sha256 d77b96bceff46bbb39660cbb537a0865950b98037528fc137abdab05b7592378; answer key a02cf6ba12d412866483c068bfdedd4b99a3574a63a871d5dded311afdd9c9b0). The angel stays where it was drawn, its wing tips about 0.4 in into the 0.75 in fold zone; Rob accepts that. The left caroler boy on p. 32 reaching into the fold zone is accepted by Rob as is, no change. Rejected edits kept in pages/rejected/ (p32-33-trim-fix-rejected.png, p32-33-answer-key-trim-fix-rejected.png). Checksum corrected 2026-12-09: an earlier note gave the start of the p32-33 hash as d77b96be; the real sha256 is written in full above.",
       "approved": "Rob, 2026-12-09 (\"1. approved\", msg 4b2b501e): as in pages/; hand angel move rejected (msg bb969774), original kept"
     },
     {
@@ -668,7 +668,7 @@
   },
   "olena_child_hair": "two dark chestnut braids with red ribbons (owner, msg 83984ba3); grown Olena has one braid",
   "upscale_list": {
-    "status": "planned, nothing upscaled yet",
+    "status": "done 2026-12-09: all 17 print files made by Layout with Pillow Lanczos (LANCZOS resize from RGB), no sharpening, no levels, no other edits, PNG tagged 300 dpi; approved by Rob 2026-12-09 (msg 7085b1e3, print test: \"the sharpness is okay\", Layout's upscale best for the colour pages, line-art difference almost undetectable); Producer decision msg 6a0731cd: Layout's upscale for all 17.",
     "source": "Layout box sizes (msg channel-result-8b1e3dd3, part 3), adopted by the Producer (msg f5a0063f)",
     "basis": "Each box is the size the whole file is drawn at on the page (art filled to the 8.75 in bleed height with no stretch); targets are that box at 300 dpi. Trim 8.5 x 8.5 in, bleed 0.125 in on top, bottom and outside edge.",
     "files": [
@@ -681,7 +681,13 @@
         "target_px_300dpi": "5309 x 2625",
         "scale_needed": "x3.65",
         "what_shows": "17.344 x 8.75 in wrap (40 pp), 0.175 in trimmed off each outer side",
-        "note": "Recheck when the interior is final: the spine width follows the page count."
+        "note": "Recheck when the interior is final: the spine width follows the page count.",
+        "print_file": "pages/print/cover.png",
+        "print_px": "5309 x 2625",
+        "print_dpi": 300,
+        "source_sha256": "c13b4719126840fc57345b9e45529102ad45f6a750c67e451bcfd41b4f699fd8",
+        "print_sha256": "9b26c43b0fb3f13c3ecc53566ae66a613138ad45f88106e4a35538c82b768018",
+        "print_status": "done, Layout Lanczos, approved by Rob 2026-12-09"
       },
       {
         "file": "pages/p01.png",
@@ -691,7 +697,13 @@
         "box_in": "8.75 x 8.75",
         "target_px_300dpi": "2625 x 2625",
         "scale_needed": "x2.56",
-        "what_shows": "8.625 x 8.75 in page"
+        "what_shows": "8.625 x 8.75 in page",
+        "print_file": "pages/print/p01.png",
+        "print_px": "2625 x 2625",
+        "print_dpi": 300,
+        "source_sha256": "ecdbf5345925eff1cf093dc48fd28f3bf51dcc1ddb0b68262bb8757914a2098c",
+        "print_sha256": "1cb3c3faa2ee22be5f4d58fd05bd81206e029047b79aeaa185df4623f7ef01b2",
+        "print_status": "done, Layout Lanczos, approved by Rob 2026-12-09"
       },
       {
         "file": "pages/p03-title-spot.png",
@@ -701,7 +713,13 @@
         "box_in": "4.25 x 4.25",
         "target_px_300dpi": "1275 x 1275",
         "scale_needed": "x1.25",
-        "what_shows": "whole file"
+        "what_shows": "whole file",
+        "print_file": "pages/print/p03-title-spot.png",
+        "print_px": "1275 x 1275",
+        "print_dpi": 300,
+        "source_sha256": "dfe8509154a18907dc551faa5e38f18832a6ccc98be7de0776178685eb561c7f",
+        "print_sha256": "b94b079ae8ab5e78d448103831f0f3148f9ae596255ff5a2765bb5d82e90eb9f",
+        "print_status": "done, Layout Lanczos, approved by Rob 2026-12-09"
       },
       {
         "file": "pages/p06-07.png",
@@ -711,7 +729,13 @@
         "box_in": "17.694 x 8.75",
         "target_px_300dpi": "5309 x 2625",
         "scale_needed": "x3.65",
-        "what_shows": "17.25 x 8.75 in spread, 0.222 in trimmed off each outer side"
+        "what_shows": "17.25 x 8.75 in spread, 0.222 in trimmed off each outer side",
+        "print_file": "pages/print/p06-07.png",
+        "print_px": "5309 x 2625",
+        "print_dpi": 300,
+        "source_sha256": "bface42f4c0bf761d619a3eae78ad08253a07aa01819233f1a1d8f30d1a61ad4",
+        "print_sha256": "bcce6ab16759a53fd0a6ee52bbe2cc4b8896607b7e9dc0d378a257ebf803fc1e",
+        "print_status": "done, Layout Lanczos, approved by Rob 2026-12-09"
       },
       {
         "file": "pages/p08-09.png",
@@ -721,7 +745,13 @@
         "box_in": "17.694 x 8.75",
         "target_px_300dpi": "5309 x 2625",
         "scale_needed": "x3.65",
-        "what_shows": "17.25 x 8.75 in spread, 0.222 in trimmed off each outer side"
+        "what_shows": "17.25 x 8.75 in spread, 0.222 in trimmed off each outer side",
+        "print_file": "pages/print/p08-09.png",
+        "print_px": "5309 x 2625",
+        "print_dpi": 300,
+        "source_sha256": "83ab93e5755ed936e2ec506321fb934dfab31e0b53b23db2b45684b14e1b1941",
+        "print_sha256": "5487bf344e48f35473afc431ae80bcee063ce67045bc75750612ec76e1ccbfc7",
+        "print_status": "done, Layout Lanczos, approved by Rob 2026-12-09"
       },
       {
         "file": "pages/p10-11.png",
@@ -731,7 +761,13 @@
         "box_in": "17.694 x 8.75",
         "target_px_300dpi": "5309 x 2625",
         "scale_needed": "x3.65",
-        "what_shows": "17.25 x 8.75 in spread, 0.222 in trimmed off each outer side"
+        "what_shows": "17.25 x 8.75 in spread, 0.222 in trimmed off each outer side",
+        "print_file": "pages/print/p10-11.png",
+        "print_px": "5309 x 2625",
+        "print_dpi": 300,
+        "source_sha256": "124b4ca0a0274eef2956d81de821d2f4396b3c61131c34ca02606d6ba2a08189",
+        "print_sha256": "e0bdd58fdc553e03fb3d47d96f8af5b9697806e3857ac407f538bc62725da6bb",
+        "print_status": "done, Layout Lanczos, approved by Rob 2026-12-09"
       },
       {
         "file": "pages/p12-13.png",
@@ -741,7 +777,13 @@
         "box_in": "17.694 x 8.75",
         "target_px_300dpi": "5309 x 2625",
         "scale_needed": "x3.65",
-        "what_shows": "17.25 x 8.75 in spread, 0.222 in trimmed off each outer side"
+        "what_shows": "17.25 x 8.75 in spread, 0.222 in trimmed off each outer side",
+        "print_file": "pages/print/p12-13.png",
+        "print_px": "5309 x 2625",
+        "print_dpi": 300,
+        "source_sha256": "ea3e6f629585ed0450e5f9a09e70d0f2bb3388e4475292aa5bd9b250d12801cb",
+        "print_sha256": "d3c55226a0536283d804689380d3890efd09b30b0c71d60e8b5716b286705c6b",
+        "print_status": "done, Layout Lanczos, approved by Rob 2026-12-09"
       },
       {
         "file": "pages/p14-15.png",
@@ -751,7 +793,13 @@
         "box_in": "17.694 x 8.75",
         "target_px_300dpi": "5309 x 2625",
         "scale_needed": "x3.65",
-        "what_shows": "17.25 x 8.75 in spread, 0.222 in trimmed off each outer side"
+        "what_shows": "17.25 x 8.75 in spread, 0.222 in trimmed off each outer side",
+        "print_file": "pages/print/p14-15.png",
+        "print_px": "5309 x 2625",
+        "print_dpi": 300,
+        "source_sha256": "19c80edad06921a61659b38e1614be1e4f0f952f435e0b7e0c7a86ca0dfafc66",
+        "print_sha256": "f15694eec89eceddc12d41dbf7b3a1fecbbeb114dc5254710c8ddc5cc441b8e3",
+        "print_status": "done, Layout Lanczos, approved by Rob 2026-12-09"
       },
       {
         "file": "pages/p16-17.png",
@@ -761,7 +809,13 @@
         "box_in": "17.694 x 8.75",
         "target_px_300dpi": "5309 x 2625",
         "scale_needed": "x3.65",
-        "what_shows": "17.25 x 8.75 in spread, 0.222 in trimmed off each outer side"
+        "what_shows": "17.25 x 8.75 in spread, 0.222 in trimmed off each outer side",
+        "print_file": "pages/print/p16-17.png",
+        "print_px": "5309 x 2625",
+        "print_dpi": 300,
+        "source_sha256": "bbcef37847d607a62de942a3dadc937937ae50a0222b472229b98e87117c077d",
+        "print_sha256": "013705a02c66907e0e5254027040db136dc3e9a45befabb3898faa25b03fbd6f",
+        "print_status": "done, Layout Lanczos, approved by Rob 2026-12-09"
       },
       {
         "file": "pages/p18-19.png",
@@ -771,7 +825,13 @@
         "box_in": "17.694 x 8.75",
         "target_px_300dpi": "5309 x 2625",
         "scale_needed": "x3.65",
-        "what_shows": "17.25 x 8.75 in spread, 0.222 in trimmed off each outer side"
+        "what_shows": "17.25 x 8.75 in spread, 0.222 in trimmed off each outer side",
+        "print_file": "pages/print/p18-19.png",
+        "print_px": "5309 x 2625",
+        "print_dpi": 300,
+        "source_sha256": "68fd285a1057dde43e6546140a46baa2627ed990503f0c3fe07a8019b51aef9f",
+        "print_sha256": "6e0687452bdd9317eb98130d986a6ea878f4cd4250089e1bd5ff5ef3797a9963",
+        "print_status": "done, Layout Lanczos, approved by Rob 2026-12-09"
       },
       {
         "file": "pages/p20-21.png",
@@ -781,7 +841,13 @@
         "box_in": "17.694 x 8.75",
         "target_px_300dpi": "5309 x 2625",
         "scale_needed": "x3.65",
-        "what_shows": "17.25 x 8.75 in spread, 0.222 in trimmed off each outer side"
+        "what_shows": "17.25 x 8.75 in spread, 0.222 in trimmed off each outer side",
+        "print_file": "pages/print/p20-21.png",
+        "print_px": "5309 x 2625",
+        "print_dpi": 300,
+        "source_sha256": "c52acb2c13774f6abbe48ea091ff1f81f81196c49ec52f6f7629ea88221cc7c2",
+        "print_sha256": "9a0c9e9baef8c84644b89e266c7590a66976cf8247a265aeee345f3c7e30e8ef",
+        "print_status": "done, Layout Lanczos, approved by Rob 2026-12-09"
       },
       {
         "file": "pages/p22-23.png",
@@ -791,7 +857,13 @@
         "box_in": "17.694 x 8.75",
         "target_px_300dpi": "5309 x 2625",
         "scale_needed": "x3.65",
-        "what_shows": "17.25 x 8.75 in spread, 0.222 in trimmed off each outer side"
+        "what_shows": "17.25 x 8.75 in spread, 0.222 in trimmed off each outer side",
+        "print_file": "pages/print/p22-23.png",
+        "print_px": "5309 x 2625",
+        "print_dpi": 300,
+        "source_sha256": "37541cdf2b19c70860bf967fa626fa1bafb53b6bfbe282549ca82b72f97e8c5e",
+        "print_sha256": "cb274afad3659219a6dc176f772be3d40aed29c156a50de637a883afda25402c",
+        "print_status": "done, Layout Lanczos, approved by Rob 2026-12-09"
       },
       {
         "file": "pages/p24-25.png",
@@ -801,7 +873,13 @@
         "box_in": "17.694 x 8.75",
         "target_px_300dpi": "5309 x 2625",
         "scale_needed": "x3.65",
-        "what_shows": "17.25 x 8.75 in spread, 0.222 in trimmed off each outer side"
+        "what_shows": "17.25 x 8.75 in spread, 0.222 in trimmed off each outer side",
+        "print_file": "pages/print/p24-25.png",
+        "print_px": "5309 x 2625",
+        "print_dpi": 300,
+        "source_sha256": "1da389c0877e8460b5dac0c5aa509d215f77cdd17c843c6692b5e5bdefa95f7a",
+        "print_sha256": "65aa83671cd18d78014e3ce2c30d835a97fa28d6be913eaab318be4b833fe243",
+        "print_status": "done, Layout Lanczos, approved by Rob 2026-12-09"
       },
       {
         "file": "pages/p26-27.png",
@@ -811,7 +889,13 @@
         "box_in": "17.694 x 8.75",
         "target_px_300dpi": "5309 x 2625",
         "scale_needed": "x3.65",
-        "what_shows": "17.25 x 8.75 in spread, 0.222 in trimmed off each outer side"
+        "what_shows": "17.25 x 8.75 in spread, 0.222 in trimmed off each outer side",
+        "print_file": "pages/print/p26-27.png",
+        "print_px": "5309 x 2625",
+        "print_dpi": 300,
+        "source_sha256": "31514879f8ddebdb29a710aa5c1a0fb81dbe2c4cd9485852f85534bc714f41ed",
+        "print_sha256": "2e0e5c963707cb296143d0e93cb816af5fabf96651588ad16d55a4583dfded8d",
+        "print_status": "done, Layout Lanczos, approved by Rob 2026-12-09"
       },
       {
         "file": "pages/p30-31.png",
@@ -822,7 +906,13 @@
         "target_px_300dpi": "4831 x 2389",
         "scale_needed": "x3.32",
         "what_shows": "whole file, at 91% above the title band and cards",
-        "note": "Line art: upscale with a sharp, line-preserving method; it must stay pure black on white."
+        "note": "Line art, upscaled with the same Lanczos method as the colour pages (Rob msg 7085b1e3: the line-art difference was almost undetectable). Made from the restored approved original, not the rejected trim edit.",
+        "print_file": "pages/print/p30-31.png",
+        "print_px": "4831 x 2389",
+        "print_dpi": 300,
+        "source_sha256": "83ce55e46fcaf40d2d369b7da02ecf4ed13fd46d7f1d79c501ea72aab6f4ecc1",
+        "print_sha256": "84b4e06b644716ff8e772ddc23fa1c69667c1f3974c55d4e56daeb39414b46d8",
+        "print_status": "done, Layout Lanczos, approved by Rob 2026-12-09"
       },
       {
         "file": "pages/p30-31-answer-key.png",
@@ -844,7 +934,13 @@
         "target_px_300dpi": "4459 x 2205",
         "scale_needed": "x3.06",
         "what_shows": "whole file, at 84% above the title band and cards",
-        "note": "Line art: upscale with a sharp, line-preserving method; it must stay pure black on white."
+        "note": "Line art, upscaled with the same Lanczos method as the colour pages (Rob msg 7085b1e3: the line-art difference was almost undetectable). Made from the restored approved original, not the rejected trim edit.",
+        "print_file": "pages/print/p32-33.png",
+        "print_px": "4459 x 2205",
+        "print_dpi": 300,
+        "source_sha256": "d77b96bceff46bbb39660cbb537a0865950b98037528fc137abdab05b7592378",
+        "print_sha256": "93a73ff05e3ef2cc7c2d4a961ea960c1d238b3273e0527ef1ded38ae82910da5",
+        "print_status": "done, Layout Lanczos, approved by Rob 2026-12-09"
       },
       {
         "file": "pages/p32-33-answer-key.png",
@@ -866,7 +962,13 @@
         "target_px_300dpi": "2625 x 2625",
         "scale_needed": "x2.56",
         "what_shows": "8.625 x 8.75 in page",
-        "note": "Mirror of p01; same treatment."
+        "note": "Mirror of p01; same treatment.",
+        "print_file": "pages/print/p40.png",
+        "print_px": "2625 x 2625",
+        "print_dpi": 300,
+        "source_sha256": "c2777814fd11ea111b4c0e902631e5b04e94699a4489c8674cf123b3962d460e",
+        "print_sha256": "b95a903e6ec40dc96049b098dab38b6b082069c85c448690c19d8aa5481e4475",
+        "print_status": "done, Layout Lanczos, approved by Rob 2026-12-09"
       },
       {
         "file": "pages/icons/bunny-in-the-snowdrift.png",
@@ -1044,6 +1146,9 @@
         "what_shows": "whole file on its riddle card",
         "note": "No upscale: 512 px in a 0.55 in box is 930 dpi already. Detail is limited because they were cut from 1456 px spreads."
       }
-    ]
+    ],
+    "method": "Layout, Pillow 13.0.0 Image.resize(target, Image.LANCZOS), no sharpening; sizes and checksums from pages/print/manifest.json (checked again by the Illustrator: every source and output sha256, pixel size and 300 dpi tag match).",
+    "print_folder": "/Users/rmoore/OpenBot/Shared/picture-book-previews/rizdviane-dyvo/pages/print/ (manifest.json, print-contact.png)",
+    "superseded": "The Photopea Bench set (bicubic; activity files from the rejected trim edits) is superseded and kept in pages/print/photopea-superseded/ with its manifest.json and print-contact.png."
   }
 }

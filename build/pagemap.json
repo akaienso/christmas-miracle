@@ -3,7 +3,7 @@
     {
       "name": "screen",
       "html": "build/book.html",
-      "pdf": "/Users/rmoore/OpenBot/Shared/picture-book-previews/rizdviane-dyvo/proof/2026-12-10-v5/rizdviane-dyvo-screen.pdf",
+      "pdf": "/Users/rmoore/OpenBot/Shared/picture-book-previews/rizdviane-dyvo/proof/2026-12-10-v6/rizdviane-dyvo-screen.pdf",
       "pages": [
         {
           "pdf_page": 1,
@@ -256,7 +256,7 @@
     {
       "name": "print",
       "html": "build/book-print.html",
-      "pdf": "/Users/rmoore/OpenBot/Shared/picture-book-previews/rizdviane-dyvo/proof/2026-12-10-v5/rizdviane-dyvo-print.pdf",
+      "pdf": "/Users/rmoore/OpenBot/Shared/picture-book-previews/rizdviane-dyvo/proof/2026-12-10-v6/rizdviane-dyvo-print.pdf",
       "pages": [
         {
           "pdf_page": 1,

@@ -4,21 +4,49 @@
   "lettering": {
    "file": "/Users/rmoore/OpenBot/Shared/picture-book-previews/rizdviane-dyvo/title-lettering/final/title-cover.png",
    "content": {
-    "x": 2.17,
+    "x": 1.675,
     "y": 0.375,
-    "w": 4.16
+    "w": 5.15
    },
    "content_px": [
     50,
     40,
     2200,
-    767
+    627.2
    ],
    "image_px": [
     2250,
     807
    ],
-   "why": "largest size that keeps 1/8 in of blue sky between the painted title and the carolers' star (star top 1.889 in); centred on the front cover"
+   "why": "owner's pick (larger mock-up): same painted PNG, English line shown at 90% and moved up between the ribbon tails (scale and position only, no new pixels); centred, top on the 0.375 in margin, about 1/8 in of sky above the carolers' star (star top 1.889 in)",
+   "pieces": [
+    {
+     "crop_px": [
+      50,
+      40,
+      2200,
+      564
+     ],
+     "scale": 1.0,
+     "at_px": [
+      50,
+      40
+     ]
+    },
+    {
+     "crop_px": [
+      283,
+      599,
+      1966,
+      767
+     ],
+     "scale": 0.9,
+     "at_px": [
+      367.65,
+      476
+     ]
+    }
+   ]
   }
  },
  "art": {

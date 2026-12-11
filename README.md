@@ -25,7 +25,7 @@ The story also teaches holiday vocabulary: 23 words and phrases are set in **bol
 
 ## Status
 
-*Last updated 2026-12-10.* **Where it stands:** all art is drawn and approved. The owner picked **Shantell Sans** as the book's typeface, and draft proof v4 is built in both editions (screen and print) at unchanged type sizes. Every text check passes. Proof v4 is waiting for the owner's review. Nothing has been uploaded, published, printed or sent.
+*Last updated 2026-12-10.* **Where it stands:** all art is drawn and approved. The book is set in **Shantell Sans**, the owner's pick. The owner chose the hand-painted **Title C** (ribbon) lettering. Draft proof v5 puts it on the front cover, in the sky above the carolers' star, with *A Christmas Miracle* in gold, and on the title page (p. 3) with the English in blue. Every text check passes. Proof v5 is waiting for the owner's review, including a choice of cover title size. Nothing has been uploaded, published, printed or sent.
 
 | Stage | State |
 |---|---|
@@ -33,10 +33,10 @@ The story also teaches holiday vocabulary: 23 words and phrases are set in **bol
 | 2. Page plan and picture briefs | ✅ Done. The 40-page spread plan (Plan Y) was approved on 2026-12-08. The activity spreads (pp. 30–33) were updated with the owner's decisions on 2026-12-09 |
 | 3. English translation | ⏳ The story English is still a **draft**, waiting for a fluent reviewer and the owner's word choices (see open items). On the activity pages, a fluent reader approved all 10 Ukrainian items the owner sent for review (2026-12-09) |
 | 4. Character sheets and art | ✅ Approved. Art style 9 is locked: Ukrainian naive art, a tribute to Maria Prymachenko, not a copy. Approved art: the characters, story spreads pp. 6–25, cover, title spot (p. 3), wordless spread (pp. 26–27), activity spreads (pp. 30–33, as originally drawn) and the pattern pages (pp. 1 and 40) with 16 checklist icons. All 17 pictures have 300 dpi print files, made with the upscale method the owner chose (2026-12-09) |
-| 5. Proof PDF | ⏳ **Draft proof v4** built 2026-12-10 in both editions (screen 41 pp., print 40 pp.), set in Shantell Sans at unchanged type sizes. Some text boxes were widened or moved to fit. On pp. 32–33 the coloring picture is scaled to 90% (no crop, no art change) so all 8 riddle cards keep 12 pt. All text checks pass. pp. 2, 4–5 and 34–39 are still placeholders. Proofs v2 and v3 are kept for comparison |
+| 5. Proof PDF | ⏳ **Draft proof v5** built 2026-12-10 in both editions (screen 41 pp., print 40 pp.). It is the same as v4 (Shantell Sans, unchanged type sizes, pp. 32–33 coloring picture at 90%) except for the hand-painted Title C. On the cover the title is 4.13 × 1.40 in, 0.13 in above the star; the shallow sky limits it. A larger mock-up (5.15 in wide, English tucked under the ribbon) is a picture only, for the owner's choice. The title lettering is drawn in code from fixed letter shapes, so its spelling cannot drift, and the exact title is also kept as a hidden text layer. All text checks pass. pp. 2, 4–5 and 34–39 are still placeholders. Proofs v2–v4 are kept for comparison |
 | 6. Final print files | Not started. They wait for the owner to approve the proof. The cover wrap size waits for the final page count |
 
-### Latest text check (2026-12-10, on proof v4)
+### Latest text check (2026-12-10, on proof v5)
 
 ```
 PASS storyboard: 189 words identical to the locked original
@@ -51,12 +51,13 @@ The html count is 188 because the 🎄 counts as a "word" in the locked text and
 
 ### Next steps
 
-1. The owner reviews proof v4, including the layout changes on pp. 32–33 and the English box on p. 17, and names any pages that still don't work.
+1. The owner reviews proof v5: the cover title size (keep v5, use the larger mock-up, or paint more sky with the last Paper image unit), the title page, the layout changes on pp. 32–33 and the English box on p. 17.
 2. The front and back matter text is written (see open items), then a new proof goes to the owner for approval.
 
 ### Open items (owner's decisions)
 
-- Proof v4 review: the 90% coloring picture on pp. 32–33, and the English on p. 17 now touching the edge of Olena's coat
+- Proof v5 review: the cover title size (v5 at 4.13 in, the 5.15 in mock-up, or more sky with the last Paper unit), the 90% coloring picture on pp. 32–33, and the English on p. 17 now touching the edge of Olena's coat
+- A native Ukrainian reader to look over the hand-painted letter shapes
 - Names, credits, bios, headshots, dedication, how-to-read and copyright text for pp. 2, 4–5 and 38–39
 - English word choices: the English title (*Christmas Miracle* or *A Christmas Miracle*), гірлянди, святковий, різдвяна випічка, мама, колядки, presents or gifts, tangerines or mandarins
 - A fluent reviewer for the story English
